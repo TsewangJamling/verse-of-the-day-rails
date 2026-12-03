@@ -1,0 +1,30 @@
+# Skills changelog
+
+Record of every change to the three verse-board skills (`theravada-verse-board`, `mahayana-verse-board`, `vajrayana-verse-board`) and to `3-TRANSFORMATIONS/design.md`. Newest on top. Add a line here whenever a rule changes.
+
+## 3 Dec 2026
+
+**All three traditions**
+- Hard rule: Claude only proposes the best candidates; a human alone approves by typing `> Approved`. After a week is built, the next candidates are prepared automatically; extra approved verses carry over.
+- Week names: `Week <number> (<Mon> <YYYY>).md`. 4 to 8 Dec 2026 = Week 49 (Dec 2026), then Week 50 (Dec 2026) and so on. A week across two months takes the month with more of its days; across two years, the year with more of its days, and the number restarts at 1 in the new year. The Theravada script does this (`wlabel`). The old `Week 1.md` files are replaced.
+- The source name is the last line of every verse block (source verse and each translation), never above the verse.
+- No `~` sign and no brackets in source names (plain text on the last line).
+- Every line of the English verse (and the Vietnamese verse) starts with a capital letter. No double quotation marks in English text.
+- The same sūtra (or text) and the same theme never twice in one week. If the pool truly runs out, repeats are allowed only with a gap of at least 3 days, never back to back.
+- Every translation, and the source text, at most 350 characters.
+- `design.md` has a "Naming and layout rules" section as the central reference.
+
+**Theravada**
+- Source names stay as already set (for example `Dīgha Nikāya 31:4`, in each language's script).
+- `build_board.py` writes the source name at the end of each verse, strips “ ” from English, and names weeks with `wlabel`.
+
+**Mahayana**
+- Source names follow the Theravada format with the Taishō number and no brackets: `Dharmapada T210`, `Diamond Sūtra T235`, `Sūtra of Bequeathed Teachings T389`, `Sūtra on the Eight Realizations T779`; Chinese `《法句經》T210`; Vietnamese `Kinh Pháp Cú T210`. English names never start with "Chinese".
+- The Sanskrit-name and short-name scheme does not apply to Mahayana.
+
+**Vajrayana**
+- Candidates carry a `**Tibetan title:**` line (full sūtra title from the colophon) under the Source line.
+- The short Tibetan name is chosen only by Tenzin and reused for every verse of that sūtra. Approved names are kept in a table in the skill (Toh 269, 152, 156, 56, 127, 207, 160).
+- English source name = the Sanskrit equivalent of the short Tibetan name in "X sūtra" style (for example Samādhirāja sūtra), plain text, no links. Other languages transliterate it into their script; Chinese uses the canonical title.
+- Verses may be ཚིགས་བཅད། or ཚིགས་ལྷུག, with 4, 5 or 6 lines (more than 6 is too long). Candidates keep the source punctuation; only in the Week card, after approval, a ཚིགས་བཅད། stanza gets a double shad `།།` at the end of every line.
+- Traditional Chinese: one line per Tibetan line (usually five characters each).
