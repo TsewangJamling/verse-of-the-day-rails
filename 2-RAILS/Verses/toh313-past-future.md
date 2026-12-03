@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text (Degé Kangyur — Public Domain)
-![[1-SOURCES/Text/bo-toh313.md#^p326]]
+![[bo-toh313#^p326]]
 
 **The shipped stanza, verbatim from that block:**
 > འདས་ལ་རྗེས་སུ་ཕྲད་མི་བྱེད། །མ་འོངས་པ་ལ་རེ་བ་མེད། །འདས་པ་གང་ཡིན་དེ་འགགས་ཏེ། །མ་འོངས་དེ་ནི་མ་ཕྱིན་པའོ།

@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text
-![[1-SOURCES/Text/pi-dhammapada.md#^79]]
+![[pi-dhammapada#^79]]
 
 > Dhammapīti sukhaṁ seti, / vippasannena cetasā; / Ariyappavedite dhamme, / sadā ramati paṇḍito.
 

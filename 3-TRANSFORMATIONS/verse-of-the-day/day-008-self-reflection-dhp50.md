@@ -24,7 +24,7 @@ Meaning targeted: *do not look to others' faults or to what they have or haven't
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^50]]
+![[pi-dhammapada#^50]]
 
 ## Renderings (one short line each)
 

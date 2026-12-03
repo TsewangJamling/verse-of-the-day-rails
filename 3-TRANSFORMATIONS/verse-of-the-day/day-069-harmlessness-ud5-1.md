@@ -24,10 +24,10 @@ Short verse, **quoted in full**. Meaning: since everyone holds themselves most d
 
 ## Source (Pali)
 
-![[1-SOURCES/Text/pi-udana.md#^ud5-1-6-1]]
-![[1-SOURCES/Text/pi-udana.md#^ud5-1-6-2]]
-![[1-SOURCES/Text/pi-udana.md#^ud5-1-6-3]]
-![[1-SOURCES/Text/pi-udana.md#^ud5-1-6-4]]
+![[pi-udana#^ud5-1-6-1]]
+![[pi-udana#^ud5-1-6-2]]
+![[pi-udana#^ud5-1-6-3]]
+![[pi-udana#^ud5-1-6-4]]
 
 ## Renderings (one short line each)
 

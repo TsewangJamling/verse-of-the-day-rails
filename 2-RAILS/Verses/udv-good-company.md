@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text (Degé Kangyur — Public Domain)
-![[1-SOURCES/Text/bo-udanavarga.md#^p484]]
+![[bo-udanavarga#^p484]]
 
 **The shipped quatrain, verbatim from that block:**
 > སྐྱེས་བུ་ཅང་ཤེས་དཀོན་པ་སྟེ། །དེ་དག་ཀུན་དུ་འབྱུང་མ་ཡིན། །བརྟན་པ་རྣམས་དང་འགྲོགས་པ་དག །གཉེན་དང་ཕྲད་པ་ལྟ་བུར་བདེ།

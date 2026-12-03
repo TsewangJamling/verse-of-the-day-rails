@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text
-![[1-SOURCES/Text/bo-udanavarga.md#^p491]]
+![[bo-udanavarga#^p491]]
 
 **The shipped verse, verbatim from that block:**
 > མཛའ་བཤེས་ཀུན་དང་གྲོགས་ཀུན་དང་། །འབྱུང་པོ་ཀུན་ལ་བརྩེ་བ་དང་། །བྱམས་པའི་སེམས་ནི་བསྒོམས་བྱས་ན། །བདེ་བ་ཤིན་ཏུ་འཕེལ་བར་འགྱུར།

@@ -25,7 +25,7 @@ Sujato's verse: *"These are not worth a sixteenth part / of the mind developed w
 
 ## Source (Pāli / Itivuttaka)
 
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti27-0]]
+![[pi-itivuttaka#^iti27-0]]
 
 ## Renderings (one short line each)
 

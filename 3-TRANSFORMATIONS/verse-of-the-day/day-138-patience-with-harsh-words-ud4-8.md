@@ -33,8 +33,8 @@ One sentence (the verse's second sentence), **quoted in full**. Meaning: when so
 > **Output languages: six** (en · zh · bo · hi · ne · mn). Ladakhi discontinued 2026-08-03. **Do not add an `lbj` line.**
 
 ## Source (Pali, Udāna 4.8 — verbatim, second sentence)
-![[1-SOURCES/Text/pi-udana.md#^ud4-8-19-3]]
-![[1-SOURCES/Text/pi-udana.md#^ud4-8-19-4]]
+![[pi-udana#^ud4-8-19-3]]
+![[pi-udana#^ud4-8-19-4]]
 
 > Sutvāna vākyaṁ pharusaṁ udīritaṁ, / Adhivāsaye bhikkhu aduṭṭhacitto.
 

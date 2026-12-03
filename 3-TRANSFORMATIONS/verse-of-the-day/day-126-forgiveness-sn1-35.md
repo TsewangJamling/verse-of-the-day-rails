@@ -38,10 +38,10 @@ Four padas, **quoted in full**. Meaning: refusing to pardon looks like something
 
 ## Source (Pali)
 
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn1-35-11-1]]
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn1-35-11-2]]
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn1-35-11-3]]
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn1-35-11-4]]
+![[pi-samyutta-nikaya#^sn1-35-11-1]]
+![[pi-samyutta-nikaya#^sn1-35-11-2]]
+![[pi-samyutta-nikaya#^sn1-35-11-3]]
+![[pi-samyutta-nikaya#^sn1-35-11-4]]
 
 ## Renderings (one short line each)
 

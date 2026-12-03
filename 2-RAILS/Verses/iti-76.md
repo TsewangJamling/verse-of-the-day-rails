@@ -17,10 +17,10 @@ status: draft
 ---
 
 ## Source Text (Pali, Itivuttaka — CC0)
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti76-5-1]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti76-5-2]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti76-5-3]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti76-5-4]]
+![[pi-itivuttaka#^iti76-5-1]]
+![[pi-itivuttaka#^iti76-5-2]]
+![[pi-itivuttaka#^iti76-5-3]]
+![[pi-itivuttaka#^iti76-5-4]]
 
 **The shipped verse, verbatim from those blocks:**
 > Yādisaṁ kurute mittaṁ, / yādisaṁ cūpasevati; / Sa ve tādisako hoti, / sahavāso hi tādiso.

@@ -5,15 +5,15 @@ Passages considered and disqualified, so a future tagging pass doesn't re-read a
 ---
 
 ### Toh 323 (The Single Stanza / Ekagāthā)
-- link: [[1-SOURCES/Text/bo-toh323.md#^p409]]
+- link: [[bo-toh323#^p409]]
 - reason: homage to the Buddha (praise stanza — "there is no other ascetic like him"), not spoken *by* him. Gate 1 fail.
 
 ### Toh 143 (The Two Stanza Dhāraṇī)
-- link: [[1-SOURCES/Text/bo-toh143.md#^p14]]
+- link: [[bo-toh143#^p14]]
 - reason: dhāraṇī/mantra text (contains untranslatable mantra syllables — "tadyathā oṃ vajra­prakāra…"); no clear "Blessed One said" framing in the passage (homage is to Mañjuśrī, not narrated as Buddha-speech); genre borders on tantra-adjacent even though filed under mdo. Skip — not a confident buddhavacana quote.
 
 ### Toh 150 (The Inquiry of Avalokiteśvara on the Seven Qualities) — DEFERRED, not a clean reject
-- link: [[1-SOURCES/Text/bo-toh150.md#^p663]]
+- link: [[bo-toh150#^p663]]
 - reason: good content (Buddha to Avalokiteśvara, seven trainings for a new bodhisattva) and one item ("with a mind like a bird, be without grasping") looks promising as a single extractable clause — but the Tibetan runs the seven items as one continuous list joined by "dang" (and), not as cleanly separated sentences the way the English 84000 numbering (1)-(7) implies. Confirming a genuinely clean, self-contained extraction needs a closer read than this pass budgeted for. Not tagged either way — flagged so the next pass starts here instead of re-discovering this from zero, but doesn't skip the harder read.
 
 ### SĀ 259 (Direct Realization)
@@ -270,7 +270,7 @@ Passages considered and disqualified, so a future tagging pass doesn't re-read a
 These three were accepted into the pool before `selection-criteria.md` §2 was sharpened to separate *grammatically whole* from *intelligible out of context*. They're grammatically whole but fail on the card (which ships alone, no room for backstory). Kept here so a future pass doesn't re-tag them. See `candidate-tagging` Rule 14 and `selection-criteria.md` §2/§6.
 
 ### Toh 95 (Lalitavistara) — toh95-earth-as-witness
-- link: [[1-SOURCES/Text/bo-toh95.md#^p312]]
+- link: [[bo-toh95#^p312]]
 - reason: "Evil one, this earth is my witness" — iconic, but **out-of-context fail (§2b)**: meaningless without the Māra / earth-touching scene, which the card can't supply. Other Toh 95 candidates are unaffected.
 
 ### DA 27 (沙門果經, Sāmaññaphala parallel) — da-27 (forgiveness)
@@ -278,7 +278,7 @@ These three were accepted into the pool before `selection-criteria.md` §2 was s
 - reason: the Buddha accepting King Ajātaśatru's repentance — **out-of-context fail (§2b)**: once the patricide/confession frame is dropped for length, "out of compassion I accept your repentance" doesn't stand alone. **Reopens the `forgiveness` theme gap** — needs a standalone-intelligible candidate.
 
 ### Toh 231 (Ratnamegha) — toh231-mind-paints-the-world
-- link: [[1-SOURCES/Text/bo-toh231.md#^p165]]
+- link: [[bo-toh231#^p165]]
 - reason: "The world is painted by mind, yet mind does not see mind" — whole and standalone, but **accessibility fail (§2)**: too esoteric for a no-glossary lay reader. Different reason from the two above. Other Toh 231 candidates are unaffected.
 
 ---
@@ -288,19 +288,19 @@ These three were accepted into the pool before `selection-criteria.md` §2 was s
 **Read the log's running-balance note first.** Three candidates were proposed **because** they were vivid and physical, and all three were rejected in one line each for the same reason: they are not understandable on their own. **A concrete image can be more context-dependent than a plain statement**, because the image points at a scene the reader is not in. The test is now: **does the reader know what this is saying to them, on one read, with nothing else in front of them?**
 
 ### Toh 205 (The City Beggar Woman) — toh205-beggar-lamp
-- link: [[1-SOURCES/Text/bo-toh205.md#^p188]]
+- link: [[bo-toh205#^p188]]
 - quote (verified verbatim): "གྲོང་ཁྱེར་འཚོ་བའི་འབྲུ་མར་སྲན་མ་གྲེའུ་སྦྱར་སྦར་བ་ཡིས། །འཛམ་གླིང་སྣང་བས་ཁྱབ་གྱུར་དེ་ནི་བྱང་ཆུབ་སེམས་ཀྱི་མཐུས།" Proposed rendering, 116 chars: "A beggar woman lit a lamp with a bean's worth of oil, and by the power of the awakening mind its light filled the world."
 - reason: **Evan: "I have no idea what that means. They are supposed to be immediately understandable and not need context."** It is a **narrative fragment about a specific person** — which woman, why, and what is it telling the reader about their own life? The sūtra's frame (her one lamp outshining King Prasenajit's thousand) carries the whole meaning and the card cannot supply it. Had been proposed as the batch's strongest card on concreteness and warmth; concreteness was the wrong criterion.
 - **generalise:** a story *about* someone, however moving, is not a daily card. The card has no narrator and no scene.
 
 ### Toh 329 (The Devatā Sūtra) — toh329-true-possession
-- link: [[1-SOURCES/Text/bo-toh329.md#^p516]]
+- link: [[bo-toh329#^p516]]
 - quote (verified verbatim): "བདག་གིས་གང་བྱིན་ཟིན་པ་ཡིན། །ཁྱིམ་དུ་གང་བཞག་འདིར་བོར་ཡིན།" Proposed rendering, 93 chars: "Whatever you have given is what you keep. Whatever you left at home is what you leave behind."
 - reason: **Evan: "Nicer, but still doesn't have context."** A clean paradox that **silently depends on an unstated frame** — the devatā's question is about what a person takes with them at death, and without that the two clauses read as a riddle rather than a teaching.
 - **generalise:** if the quote is an *answer*, check whether the question is doing the work. Paradoxes and reversals are the highest-risk shape here, because they read as clever rather than clear.
 
 ### Toh 293 (The Crest Insignia 2) — toh293-remember-when-alone
-- link: [[1-SOURCES/Text/bo-toh293.md#^p535]]
+- link: [[bo-toh293#^p535]]
 - quote (verified verbatim): "དགོན་པ་དང་ནི་ཤིང་དྲུང་དང་། །ཁྱིམ་སྟོང་དག་ཏུ་འཇིག་རྟེན་གཙོ། །རྣམ་པར་འདྲེན་པ་རྫོགས་སངས་རྒྱས། །རྗེས་སུ་དྲན་གྱིས་དགེ་སློང་དག" Proposed rendering, 96 chars: "In the wilderness, under a tree, in an empty house, remember the Buddha, the guide of the world."
 - reason: **Evan: "Same. I presume these are meditation places."** He had to *guess* what the three places were for — which is the failure. The list of settings has no stated relevance; the sūtra's surrounding point (these are where fear arises, and this is the remedy) is exactly what is missing from the quote.
 - **generalise:** **a list of places or things whose relevance the quote does not state will not land.** The reader should never have to infer why the items are being named.
@@ -315,7 +315,7 @@ The mid-size Kangyur scan that produced these three also produced four candidate
 ## Rejected on the ONE-IDEA screen — a NEW category (2026-08-03)
 
 ### Udānavarga ch.10 (Toh 326) — udv-faith-wealth · Snp 1.10 parallel · BUILT AS DAY 87, THEN SKIPPED
-- link: [[1-SOURCES/Text/bo-udanavarga.md#^p437]] · Pali parallel [[1-SOURCES/Text/pi-sutta-nipata.md#^snp1-10-7-1]]
+- link: [[bo-udanavarga#^p437]] · Pali parallel [[pi-sutta-nipata#^snp1-10-7-1]]
 - quote (verified verbatim): "འདི་ན་སྐྱེས་བུའི་ནོར་མཆོག་དད་པ་སྟེ། །འདི་ན་ཆོས་ལ་ལེགས་སྤྱོད་བདེ་བ་འཐོབ། །བདེན་པ་ཁོ་ན་རོ་བྲོ་རྣམས་ཀྱི་ཕུལ། །ཤེས་རབ་ཀྱིས་འཚོ་འཚོ་བའི་མཆོག་ཅེས་གསུངས།" Shipped rendering, 125 chars: "Faith is a person's finest wealth; practicing the teaching brings joy; truth is the sweetest taste; a life of wisdom is best."
 - reason: **one-idea screen fail.** Evan's words: **"too many ideas and seemed compressed."** Four true statements with four different subjects (wealth, practice, taste, living), no unifying image, and the tight rendering required to fit all four inside the character budget made it read clipped. Rail, card and full six-language QA were all built before this was caught — the most expensive rejection so far.
 - **the generalisable screen:** **a card must carry ONE idea and ideally ONE image.** A multi-part card is fine when the parts belong to one thing — Day 86's four powers are four steps of a single repair; Day 88's two hands are one simile — and fails when the parts are separate claims stacked to fill the budget. **Test: can you name the card's single image in five words?** If not, it is a list.
@@ -324,7 +324,7 @@ The mid-size Kangyur scan that produced these three also produced four candidate
 - note: the Pali parallel Snp 1.10 is a genuinely exact four-for-four match and the grounding was the strongest of any Udānavarga rail in the vault. **Sound scholarship is not the same as a good card** — that is the whole lesson of this rejection.
 
 ### Udānavarga ch.13 (Toh 326) — udv-gain-and-honor · Dhp 365 parallel · BUILT AS DAY 89, THEN SKIPPED
-- link: [[1-SOURCES/Text/bo-udanavarga.md#^p442]] · Pali parallel [[1-SOURCES/Text/pi-dhammapada.md#^365]]
+- link: [[bo-udanavarga#^p442]] · Pali parallel [[pi-dhammapada#^365]]
 - quote (verified verbatim): "རང་གི་རྙེད་པ་བླང་བྱ་ཞིང་། །གཞན་གྱི་ལ་ནི་འདོད་མི་སྐྱེད། །དགེ་སློང་གཞན་གྱི་འདོད་བྱེད་པས། །ཏིང་འཛིན་ཐོབ་པར་མི་འགྱུར་རོ།" Shipped rendering, 121 chars: "Take what comes to you; do not crave what is another's. Craving another's share, you will not reach meditative stillness."
 - reason: **tone fail. Evan's words: "too serious."** The verse is austere and faintly admonishing — it corrects the reader rather than gladdening them. It passed every hard gate, filled a documented theme gap with its first Tibetan-canon instance, and was still wrong for a daily card.
 - **the generalisable screen:** **prefer warm over instructive.** Cards that console, gladden or encourage beat cards that instruct or correct, even when the instruction is gentle and true. Austerity is the failure mode, not incorrectness.
@@ -336,7 +336,7 @@ The mid-size Kangyur scan that produced these three also produced four candidate
 ## Rejected on the surface-reading gate — a NEW category (2026-08-03)
 
 ### Udānavarga ch.5 (Toh 326) — udv-dear-ones · Dhp 212 parallel
-- link: [[1-SOURCES/Text/bo-udanavarga.md#^p429]] · Pali parallel [[1-SOURCES/Text/pi-dhammapada.md#^212]]
+- link: [[bo-udanavarga#^p429]] · Pali parallel [[pi-dhammapada#^212]]
 - quote (verified verbatim): "སྡུག་པ་རྣམས་ལས་མྱ་ངན་སྐྱེ། །སྡུག་པ་རྣམས་ལས་འཇིགས་པ་སྐྱེ། །སྡུག་པ་དག་ནི་རྣམ་སྤངས་ན། །མྱ་ངན་མེད་ཅིང་འཇིགས་པ་མེད།" (Pali: *Piyato jāyatī soko, piyato jāyatī bhayaṁ; Piyato vippamuttassa, natthi soko kuto bhayaṁ.*) Proposed rendering, 120 chars: "Grief is born of what we hold dear, and fear is born of it too. Let go of that holding, and neither grief nor fear remains."
 - reason: **surface-reading fail — a new gate category, not covered by any existing one.** Selected for Day 87 (2026-09-18), verbatim-verified, inside the length budget, exactly parallel to Dhp 212, self-contained, intelligible with no glossary, and it *resolves its own tension* (so it passed the "offer a way through" gate on paper). **Pulled by Evan before build** on the ground that on a standalone card with no room to distinguish *piya* / `སྡུག་པ` (clinging attachment) from ordinary affection, a casual reader hears **"do not love anyone."** The audience is cultural Buddhists with a casual practice, not readers who will supply the technical distinction themselves.
 - **the generalisable screen:** a verse whose ***surface* reading tells the reader to withdraw affection** fails for this audience even when the doctrine is exact and the verse resolves. This is **distinct** from the §2 accessibility gate (the verse is perfectly clear — that is the problem) and distinct from the Toh 315 deity-frame gate. Screen for it before proposing.
@@ -376,7 +376,7 @@ The mid-size Kangyur scan that produced these three also produced four candidate
 ## Rejected on the length gate (§2 "must fit the app card", 2026-09 batch)
 
 ### Toh 149 (The Question of Maitreya) — toh149-gift-of-teaching
-- link: [[1-SOURCES/Text/bo-toh149.md#^p662]] (verse) and the prose reply in the same block
+- link: [[bo-toh149#^p662]] (verse) and the prose reply in the same block
 - reason: **length-gate fail (§2), not a buddhavacana or out-of-context fail.** Content is excellent (the Buddha to Maitreya: compassionately planting a single Dharma verse in someone's mind outweighs filling Ganges-sand-many world realms with the seven precious substances and offering them to the buddhas) and it is cleanly Buddha-spoken. But **no unit of this sūtra fits the ~125-char card whole**: the prose reply runs ~350 chars EN, and each of the two closing quatrains ~180+. The sūtra is only 29 lines long and contains nothing shorter. Making it fit would require distilling a long comparison down to its gist, which §2 forbids outright, so the entry's old "flagged for compression at claim time" note was not actually resolvable. Selected for Day 80 (2026-09-11), then **pulled at build time on this ground**; Evan chose to park Day 80 rather than substitute (2026-09). Do not re-tag as a daily-card candidate — but it is a strong candidate for any future *context-rich* feature that can carry a longer quote.
 
 ---

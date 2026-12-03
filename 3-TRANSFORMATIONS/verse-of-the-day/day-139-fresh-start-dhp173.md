@@ -33,7 +33,7 @@ One verse, **quoted in full**. Meaning: a past wrong doesn't define you — the 
 > **Output languages: six** (en · zh · bo · hi · ne · mn). Ladakhi discontinued 2026-08-03. **Do not add an `lbj` line.**
 
 ## Source (Pali, Dhammapada 173 — verbatim)
-![[1-SOURCES/Text/pi-dhammapada.md#^173]]
+![[pi-dhammapada#^173]]
 
 > Yassa pāpaṁ kataṁ kammaṁ, / kusalena pidhīyati; / Somaṁ lokaṁ pabhāseti, / abbhā muttova candimā.
 

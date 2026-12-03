@@ -28,8 +28,8 @@ Short prose pair, **quoted in full**. Meaning: doing good isn't a cost you pay f
 
 ## Source (Pali, Aṅguttara Nikāya)
 
-![[1-SOURCES/Text/pi-anguttara-nikaya.md#^an7-62-1-1]]
-![[1-SOURCES/Text/pi-anguttara-nikaya.md#^an7-62-1-2]]
+![[pi-anguttara-nikaya#^an7-62-1-1]]
+![[pi-anguttara-nikaya#^an7-62-1-2]]
 
 > *Mā, bhikkhave, puññānaṁ bhāyittha. Sukhassetaṁ, bhikkhave, adhivacanaṁ yadidaṁ puññāni.* (`pi-anguttara-nikaya.md#^an7-62-1-1`–`^an7-62-1-2`)
 

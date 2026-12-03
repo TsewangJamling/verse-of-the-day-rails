@@ -36,7 +36,7 @@ One stanza, **quoted in full**. Meaning: the real riches are things you can actu
 
 ## Source (Pali, Dhammapada 204 — verbatim)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^204]]
+![[pi-dhammapada#^204]]
 
 > Ārogyaparamā lābhā, / Santuṭṭhiparamaṁ dhanaṁ; / Vissāsaparamā ñāti, / Nibbānaṁ paramaṁ sukhaṁ.
 

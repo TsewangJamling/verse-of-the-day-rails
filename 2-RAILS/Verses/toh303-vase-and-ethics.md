@@ -18,7 +18,7 @@ status: draft
 
 ## Source Text
 
-![[1-SOURCES/Text/bo-toh303.md#^p256]]
+![[bo-toh303#^p256]]
 
 ⚑ **The anchor is folio-granular, not verse-granular.** `^p256` holds the whole
 of Degé vol. 72's closing folio — the entire `ཚུལ་ཁྲིམས` verse run plus the

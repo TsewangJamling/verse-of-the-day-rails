@@ -17,10 +17,10 @@ status: draft
 ---
 
 ## Source Text (Pali, Sutta Nipāta — CC0)
-![[1-SOURCES/Text/pi-sutta-nipata.md#^snp2-4-12-1]]
-![[1-SOURCES/Text/pi-sutta-nipata.md#^snp2-4-12-2]]
-![[1-SOURCES/Text/pi-sutta-nipata.md#^snp2-4-12-3]]
-![[1-SOURCES/Text/pi-sutta-nipata.md#^snp2-4-12-4]]
+![[pi-sutta-nipata#^snp2-4-12-1]]
+![[pi-sutta-nipata#^snp2-4-12-2]]
+![[pi-sutta-nipata#^snp2-4-12-3]]
+![[pi-sutta-nipata#^snp2-4-12-4]]
 
 **The shipped stanza, verbatim from those four blocks:**
 > Phuṭṭhassa lokadhammehi, / Cittaṁ yassa na kampati; / Asokaṁ virajaṁ khemaṁ, / Etaṁ maṅgalamuttamaṁ.

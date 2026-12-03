@@ -31,7 +31,7 @@ One verse, **quoted in full**. Meaning: taking joy in the teaching, you live at 
 > **Output languages: six** (en · zh · bo · hi · ne · mn). Ladakhi discontinued 2026-08-03. **Do not add an `lbj` line.**
 
 ## Source (Pali, Dhammapada 79 — verbatim)
-![[1-SOURCES/Text/pi-dhammapada.md#^79]]
+![[pi-dhammapada#^79]]
 
 > Dhammapīti sukhaṁ seti, / vippasannena cetasā; / Ariyappavedite dhamme, / sadā ramati paṇḍito.
 

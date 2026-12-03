@@ -27,8 +27,8 @@ Short verse, **quoted in full**. Meaning: the anger you are holding is the reaso
 
 ## Source (Pali, Saṁyutta Nikāya)
 
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn11-21-3-1]]
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn11-21-3-2]]
+![[pi-samyutta-nikaya#^sn11-21-3-1]]
+![[pi-samyutta-nikaya#^sn11-21-3-2]]
 
 > *Kodhaṁ chetvā sukhaṁ seti, kodhaṁ chetvā na socati.* (`pi-samyutta-nikaya.md#^sn11-21-3-1`–`^sn11-21-3-2`)
 

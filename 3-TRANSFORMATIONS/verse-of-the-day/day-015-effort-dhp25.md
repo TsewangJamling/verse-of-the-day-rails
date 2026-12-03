@@ -24,7 +24,7 @@ Short single verse, **translated in full**. Meaning: through effort, diligence, 
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^25]]
+![[pi-dhammapada#^25]]
 
 ## Renderings (one short line each)
 

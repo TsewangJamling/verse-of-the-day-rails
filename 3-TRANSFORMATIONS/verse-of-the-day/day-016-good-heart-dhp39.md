@@ -24,7 +24,7 @@ Replaces the earlier MĀ 16 pick under the **no-distillation rule**: MĀ 16 is a
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^39]]
+![[pi-dhammapada#^39]]
 
 ## Renderings (full verse)
 

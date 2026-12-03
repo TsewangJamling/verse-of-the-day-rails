@@ -17,10 +17,10 @@ status: draft
 ---
 
 ## Source Text (Pali, Itivuttaka — CC0)
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti86-4-1]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti86-4-2]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti86-4-3]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti86-4-4]]
+![[pi-itivuttaka#^iti86-4-1]]
+![[pi-itivuttaka#^iti86-4-2]]
+![[pi-itivuttaka#^iti86-4-3]]
+![[pi-itivuttaka#^iti86-4-4]]
 
 **The shipped verse, verbatim from those blocks:**
 > Caraṁ vā yadi vā tiṭṭhaṁ, / nisinno uda vā sayaṁ; / Ajjhattaṁ samayaṁ cittaṁ, / santimevādhigacchatī.

@@ -16,7 +16,7 @@ status: draft
 ---
 
 ## Source Text
-![[1-SOURCES/Text/pi-digha-nikaya.md#^dn16-6-7-3]]
+![[pi-digha-nikaya#^dn16-6-7-3]]
 
 ## Authoritative Renderings
 ### Bhikkhu Sujato — English (CC0)

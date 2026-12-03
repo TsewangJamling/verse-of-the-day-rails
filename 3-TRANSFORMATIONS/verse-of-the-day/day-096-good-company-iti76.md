@@ -27,10 +27,10 @@ Short verse, **quoted in full**. Meaning: the people you spend your life around 
 
 ## Source (Pali, Itivuttaka)
 
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti76-5-1]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti76-5-2]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti76-5-3]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti76-5-4]]
+![[pi-itivuttaka#^iti76-5-1]]
+![[pi-itivuttaka#^iti76-5-2]]
+![[pi-itivuttaka#^iti76-5-3]]
+![[pi-itivuttaka#^iti76-5-4]]
 
 > *Yādisaṁ kurute mittaṁ, yādisaṁ cūpasevati; Sa ve tādisako hoti, sahavāso hi tādiso.* (`pi-itivuttaka.md#^iti76-5-1`–`^iti76-5-4`)
 

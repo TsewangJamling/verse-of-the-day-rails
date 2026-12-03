@@ -27,7 +27,7 @@ Short prose instruction, **quoted in full**. Meaning: the person who irritates y
 
 ## Source (Pali, Aṅguttara Nikāya)
 
-![[1-SOURCES/Text/pi-anguttara-nikaya.md#^an5-161-1-3]]
+![[pi-anguttara-nikaya#^an5-161-1-3]]
 
 > *Yasmiṁ, bhikkhave, puggale āghāto jāyetha, mettā tasmiṁ puggale bhāvetabbā.* (`pi-anguttara-nikaya.md#^an5-161-1-3`)
 

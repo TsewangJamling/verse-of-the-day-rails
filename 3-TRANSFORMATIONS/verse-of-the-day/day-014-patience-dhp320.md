@@ -24,7 +24,7 @@ Short single verse, **translated in full**. Meaning: as a war-elephant endures t
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^320]]
+![[pi-dhammapada#^320]]
 
 ## Renderings (one short line each)
 

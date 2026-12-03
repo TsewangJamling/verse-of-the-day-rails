@@ -15,7 +15,7 @@ status: draft
 ---
 
 ## Source Text
-![[1-SOURCES/Text/pi-dhammapada.md#^39]]
+![[pi-dhammapada#^39]]
 
 ## Authoritative Renderings
 ### Bhikkhu Sujato — English (CC0)

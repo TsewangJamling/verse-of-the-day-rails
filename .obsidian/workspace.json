@@ -11,10 +11,14 @@
             "id": "7ed822a7ef397b58",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Text/zh-amitabha-sutra.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "zh-amitabha-sutra"
             }
           }
         ]
@@ -196,26 +200,30 @@
   },
   "active": "7ed822a7ef397b58",
   "lastOpenFiles": [
+    "1-SOURCES/Text/Pali Source Text/pi-anguttara-nikaya.md",
+    "1-SOURCES/Text/Chinese Source Text",
+    "1-SOURCES/Text/Pali Source Text",
+    "1-SOURCES/Text/Tibetan Source Text/bo-toh11.md",
+    "1-SOURCES/Text/Tibetan Source Text",
+    "gemini-scribe/Scheduled-Tasks/Runs",
+    "gemini-scribe/Skills",
+    "gemini-scribe/Background-Tasks",
+    "gemini-scribe/Agent-Sessions",
     "Untitled.canvas",
     "Attachments",
     "Untitled.base",
     "1-SOURCES/Translations/en-toh11-84000.md",
-    "1-SOURCES/Text/bo-toh11.md",
     "2026-10-22.md",
     "Untitled 1.canvas",
     "3-TRANSFORMATIONS/verse-of-the-day/candidate-pool/tibetan.md",
-    "1-SOURCES/Text/pi-anguttara-nikaya.md",
     "CLAUDE.md",
     "Test Folder/test file.md",
     "Test Folder",
     "README.md",
-    "Test Folder/Untitled",
-    "Test Folder",
     "3-TRANSFORMATIONS/verse-of-the-day/day-148-loving-kindness-udv.md",
     "3-TRANSFORMATIONS/verse-of-the-day/day-002-impermanence-sa1.md",
     "3-TRANSFORMATIONS/verse-of-the-day/day-001-friendship-dhp328.md",
     "3-TRANSFORMATIONS/About Transformations.md",
-    "1-SOURCES/Translations/chinese",
     "conflict-files-obsidian-git.md",
     "3-TRANSFORMATIONS/verse-of-the-day/discovery-by-feeling.md",
     "2-RAILS/Verses/an-5-198.md",
@@ -223,15 +231,11 @@
     "3-TRANSFORMATIONS/verse-of-the-day/previously-used.md",
     "3-TRANSFORMATIONS/verse-of-the-day/card-types.md",
     "3-TRANSFORMATIONS/verse-of-the-day/About verse-of-the-day.md",
-    "1-SOURCES/Text/bo-toh282.md",
+    "1-SOURCES/Text/Tibetan Source Text/bo-toh282.md",
     "3-TRANSFORMATIONS/verse-of-the-day/candidate-pool/SCAN-STATUS.md",
     "3-TRANSFORMATIONS/verse-of-the-day/candidate-pool/rejected.md",
     "3-TRANSFORMATIONS/verse-of-the-day/candidate-pool/pali.md",
-    "1-SOURCES/Text/pi-dhammapada.md",
-    "3-TRANSFORMATIONS/verse-of-the-day/candidate-pool/kangyur-scan-leads.md",
-    "0-INBOX/Daily Verse",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks"
+    "1-SOURCES/Text/Pali Source Text/pi-dhammapada.md",
+    "3-TRANSFORMATIONS/verse-of-the-day/candidate-pool/kangyur-scan-leads.md"
   ]
 }

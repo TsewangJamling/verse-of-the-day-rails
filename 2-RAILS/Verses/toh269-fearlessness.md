@@ -25,7 +25,7 @@ This rail was built for a day card that was then **declined at review**. The car
 **Reason: "We used 122 before."** Evan read the card as already covered, and **the rail had itself flagged the overlap**: the first two clauses (*see every living being as your equal, look down on no one*) duplicate **Day 51** (Toh 127, *"Do not look at others' faults… feel no anger, but always keep a loving mind"*). The rail argued the payload separated them — Day 51 ends in loving-kindness, this ends in fearlessness — and that argument did not hold with the curator. **The lesson is sharper than the individual card: a partial overlap flagged in a rail is not thereby licensed.** If the first half of a card duplicates a shipped card, the differing second half does not rescue it. Note this verse had now been offered three times (dropped from 112–116, not selected from the 120–124 slate of five, then built and declined) — it should not be offered a fourth time.
 
 ## Source Text (Degé Kangyur — Public Domain)
-![[1-SOURCES/Text/bo-toh269.md#^p18]]
+![[bo-toh269#^p18]]
 
 **The shipped stanza, verbatim from that block:**
 > རྟག་ཏུ་སེམས་ཅན་ཐམས་ཅད་ལ། །མཉམ་པ་ཉིད་ཀྱི་སེམས་བྱོས་ལ། །སེམས་ཅན་དེ་ལ་མ་བརྙས་དང་། །ཁྱོད་ལ་འཇིགས་པར་འབྱུང་མི་འགྱུར།

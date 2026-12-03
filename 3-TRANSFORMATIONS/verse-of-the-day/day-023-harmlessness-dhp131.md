@@ -24,7 +24,7 @@ Short single verse, **translated in full**. Meaning: all creatures long for happ
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^131]]
+![[pi-dhammapada#^131]]
 
 ## Renderings (one short line each)
 

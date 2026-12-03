@@ -24,7 +24,7 @@ Short single verse, **translated in full**. Meaning: the mind is hard to hold ba
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^35]]
+![[pi-dhammapada#^35]]
 
 ## Renderings (one short line each)
 

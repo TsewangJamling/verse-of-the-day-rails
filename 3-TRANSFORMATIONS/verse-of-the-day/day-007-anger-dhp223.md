@@ -25,7 +25,7 @@ Flagged rendering choice: *akkodhena* = "non-anger" / "patience" / "kindness." T
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^223]]
+![[pi-dhammapada#^223]]
 
 ## Renderings (one short line each)
 

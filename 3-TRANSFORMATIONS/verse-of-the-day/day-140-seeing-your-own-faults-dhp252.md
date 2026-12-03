@@ -31,7 +31,7 @@ One sentence (the verse's first sentence), **quoted in full**. Meaning: we spot 
 > **Output languages: six** (en · zh · bo · hi · ne · mn). Ladakhi discontinued 2026-08-03. **Do not add an `lbj` line.**
 
 ## Source (Pali, Dhammapada 252 — verbatim, first sentence)
-![[1-SOURCES/Text/pi-dhammapada.md#^252]]
+![[pi-dhammapada#^252]]
 
 > Sudassaṁ vajjamaññesaṁ, / attano pana duddasaṁ.
 

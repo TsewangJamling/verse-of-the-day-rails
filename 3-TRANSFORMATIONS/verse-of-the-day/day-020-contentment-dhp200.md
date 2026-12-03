@@ -24,7 +24,7 @@ Short single verse, **translated in full**. Meaning: we who own nothing live hap
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^200]]
+![[pi-dhammapada#^200]]
 
 ## Renderings (one short line each)
 

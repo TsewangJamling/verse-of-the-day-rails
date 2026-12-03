@@ -17,10 +17,10 @@ status: draft
 ---
 
 ## Source Text
-![[1-SOURCES/Text/pi-sutta-nipata.md#^snp1-8-7-1]]
-![[1-SOURCES/Text/pi-sutta-nipata.md#^snp1-8-7-2]]
-![[1-SOURCES/Text/pi-sutta-nipata.md#^snp1-8-7-3]]
-![[1-SOURCES/Text/pi-sutta-nipata.md#^snp1-8-7-4]]
+![[pi-sutta-nipata#^snp1-8-7-1]]
+![[pi-sutta-nipata#^snp1-8-7-2]]
+![[pi-sutta-nipata#^snp1-8-7-3]]
+![[pi-sutta-nipata#^snp1-8-7-4]]
 
 > Mātā yathā niyaṁ puttam / Āyusā ekaputtamanurakkhe; / Evampi sabbabhūtesu, / mānasaṁ bhāvaye aparimāṇaṁ.
 

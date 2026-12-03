@@ -17,10 +17,10 @@ status: draft
 ---
 
 ## Source Text (Pali - CC0)
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn1-35-11-1]]
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn1-35-11-2]]
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn1-35-11-3]]
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn1-35-11-4]]
+![[pi-samyutta-nikaya#^sn1-35-11-1]]
+![[pi-samyutta-nikaya#^sn1-35-11-2]]
+![[pi-samyutta-nikaya#^sn1-35-11-3]]
+![[pi-samyutta-nikaya#^sn1-35-11-4]]
 
 **The shipped verse, verbatim from those four blocks:**
 > Accayaṁ desayantīnaṁ, / yo ce na paṭigaṇhati; / Kopantaro dosagaru, / sa veraṁ paṭimuñcati;

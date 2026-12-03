@@ -32,10 +32,10 @@ Short verse, **quoted in full**. Meaning: caring about people does not cost you 
 
 ## Source (Pali)
 
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn10-2-4-1]]
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn10-2-4-2]]
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn10-2-4-3]]
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn10-2-4-4]]
+![[pi-samyutta-nikaya#^sn10-2-4-1]]
+![[pi-samyutta-nikaya#^sn10-2-4-2]]
+![[pi-samyutta-nikaya#^sn10-2-4-3]]
+![[pi-samyutta-nikaya#^sn10-2-4-4]]
 
 > Manasā ce pasannena, Yadaññamanusāsati; Na tena hoti saṁyutto, Yānukampā anuddayā. (`pi-samyutta-nikaya.md#^sn10-2-4-1` … `#^sn10-2-4-4`)
 

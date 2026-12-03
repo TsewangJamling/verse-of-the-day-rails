@@ -24,7 +24,7 @@ Replaces the earlier SĀ 33 pick for this slot: a short single verse, **translat
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^62]]
+![[pi-dhammapada#^62]]
 
 ## Renderings (one short line each)
 

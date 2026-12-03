@@ -17,8 +17,8 @@ status: draft
 ---
 
 ## Source Text (Pali, Aṅguttara Nikāya — CC0)
-![[1-SOURCES/Text/pi-anguttara-nikaya.md#^an7-62-1-1]]
-![[1-SOURCES/Text/pi-anguttara-nikaya.md#^an7-62-1-2]]
+![[pi-anguttara-nikaya#^an7-62-1-1]]
+![[pi-anguttara-nikaya#^an7-62-1-2]]
 
 **The shipped pair, verbatim from those blocks:**
 > “Mā, bhikkhave, puññānaṁ bhāyittha. / Sukhassetaṁ, bhikkhave, adhivacanaṁ yadidaṁ puññāni.

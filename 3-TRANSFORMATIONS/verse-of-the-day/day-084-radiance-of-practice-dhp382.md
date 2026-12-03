@@ -26,7 +26,7 @@ Short verse, **quoted in full**. Meaning: the moon was always shining; applying 
 
 ## Source (Pali)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^382]]
+![[pi-dhammapada#^382]]
 
 ## Renderings (one short line each)
 

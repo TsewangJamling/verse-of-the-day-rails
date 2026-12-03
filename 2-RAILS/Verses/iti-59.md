@@ -18,10 +18,10 @@ status: draft
 
 ## Source Text
 
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti59-3-1]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti59-3-2]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti59-3-3]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti59-3-4]]
+![[pi-itivuttaka#^iti59-3-1]]
+![[pi-itivuttaka#^iti59-3-2]]
+![[pi-itivuttaka#^iti59-3-3]]
+![[pi-itivuttaka#^iti59-3-4]]
 
 The four padas, verbatim, for reference while reading this rail:
 

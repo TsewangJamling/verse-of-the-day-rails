@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text (Pali, Saṁyutta Nikāya — CC0)
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn47-19-2-4]]
+![[pi-samyutta-nikaya#^sn47-19-2-4]]
 
 **The shipped sentence, verbatim from that block:**
 > Attānaṁ, bhikkhave, rakkhanto paraṁ rakkhati, paraṁ rakkhanto attānaṁ rakkhati.

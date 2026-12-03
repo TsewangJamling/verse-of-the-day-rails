@@ -16,7 +16,7 @@ status: draft
 ---
 
 ## Source Text (Degé Kangyur — Public Domain)
-![[1-SOURCES/Text/bo-toh327.md#^p508]]
+![[bo-toh327#^p508]]
 
 **The shipped sentence, verbatim from that block:**
 > སྐྱེས་བུ་དམ་པ་ནི་དད་པས་སྦྱིན་པ་སྦྱིན་པར་བྱེད་པ་ཡིན། གུས་པར་བྱས་ཏེ་རང་གི་ལག་པ་ནས་དང་། དུས་སུ་གཞན་དག་ལ་མི་གནོད་པར་སྦྱིན་པ་སྦྱིན་པར་བྱེད་པ་ཡིན་ནོ།

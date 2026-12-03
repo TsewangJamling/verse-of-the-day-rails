@@ -24,7 +24,7 @@ Short verse, **quoted in full**. Meaning: the happiness of a heart that stays fr
 
 ## Source (Pali)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^197]]
+![[pi-dhammapada#^197]]
 
 ## Renderings (one short line each)
 

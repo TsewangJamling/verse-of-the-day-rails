@@ -24,7 +24,7 @@ Short sentence, **quoted in full**. Meaning: standing still makes you sink, stra
 
 ## Source (Pali)
 
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn1-1-1-5]]
+![[pi-samyutta-nikaya#^sn1-1-1-5]]
 
 ## Renderings (one short line each)
 

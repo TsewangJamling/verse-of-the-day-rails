@@ -36,10 +36,10 @@ One quatrain, **quoted in full** (with the two-part address compressed, see belo
 
 ## Source (Pali, Itivuttaka 47 — verbatim)
 
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti47-3-1]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti47-3-2]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti47-3-3]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti47-3-4]]
+![[pi-itivuttaka#^iti47-3-1]]
+![[pi-itivuttaka#^iti47-3-2]]
+![[pi-itivuttaka#^iti47-3-3]]
+![[pi-itivuttaka#^iti47-3-4]]
 
 > Jāgarantā suṇāthetaṁ, / ye suttā te pabujjhatha; / Suttā jāgaritaṁ seyyo, / natthi jāgarato bhayaṁ.
 

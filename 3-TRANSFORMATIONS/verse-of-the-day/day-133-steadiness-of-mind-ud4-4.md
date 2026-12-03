@@ -38,12 +38,12 @@ One verse (a single sentence), **quoted in full**. Meaning: a mind steady enough
 
 ## Source (Pali, Udāna 4.4 — verbatim)
 
-![[1-SOURCES/Text/pi-udana.md#^ud4-4-10-1]]
-![[1-SOURCES/Text/pi-udana.md#^ud4-4-10-2]]
-![[1-SOURCES/Text/pi-udana.md#^ud4-4-10-3]]
-![[1-SOURCES/Text/pi-udana.md#^ud4-4-10-4]]
-![[1-SOURCES/Text/pi-udana.md#^ud4-4-10-5]]
-![[1-SOURCES/Text/pi-udana.md#^ud4-4-10-6]]
+![[pi-udana#^ud4-4-10-1]]
+![[pi-udana#^ud4-4-10-2]]
+![[pi-udana#^ud4-4-10-3]]
+![[pi-udana#^ud4-4-10-4]]
+![[pi-udana#^ud4-4-10-5]]
+![[pi-udana#^ud4-4-10-6]]
 
 > Yassa selūpamaṁ cittaṁ, / ṭhitaṁ nānupakampati; / Virattaṁ rajanīyesu, / kopaneyye na kuppati; / Yassevaṁ bhāvitaṁ cittaṁ, / kuto taṁ dukkhamessatī.
 

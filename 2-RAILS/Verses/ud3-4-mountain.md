@@ -16,10 +16,10 @@ status: draft
 ---
 
 ## Source Text
-![[1-SOURCES/Text/pi-udana.md#^ud3-4-3-1]]
-![[1-SOURCES/Text/pi-udana.md#^ud3-4-3-2]]
-![[1-SOURCES/Text/pi-udana.md#^ud3-4-3-3]]
-![[1-SOURCES/Text/pi-udana.md#^ud3-4-3-4]]
+![[pi-udana#^ud3-4-3-1]]
+![[pi-udana#^ud3-4-3-2]]
+![[pi-udana#^ud3-4-3-3]]
+![[pi-udana#^ud3-4-3-4]]
 
 ## Authoritative Renderings
 ### Bhikkhu Sujato — English (CC0)

@@ -25,7 +25,7 @@ status: draft
 
 ## Source Text
 
-![[1-SOURCES/Text/pi-dhammapada.md#^5]]
+![[pi-dhammapada#^5]]
 
 ## Authoritative Renderings
 

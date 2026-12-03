@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text (Pali, Aṅguttara Nikāya — CC0)
-![[1-SOURCES/Text/pi-anguttara-nikaya.md#^an4-73-6-1]]
+![[pi-anguttara-nikaya#^an4-73-6-1]]
 
 **The shipped portion, verbatim from that block:**
 > Puna caparaṁ, bhikkhave, sappuriso yo hoti parassa vaṇṇo taṁ apuṭṭhopi pātu karoti

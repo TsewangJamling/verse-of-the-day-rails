@@ -28,7 +28,7 @@ Short prose sentence, **quoted in full** (opening portion, stopped at a clause b
 
 ## Source (Pali, Aṅguttara Nikāya)
 
-![[1-SOURCES/Text/pi-anguttara-nikaya.md#^an4-73-6-1]]
+![[pi-anguttara-nikaya#^an4-73-6-1]]
 
 > *Puna caparaṁ, bhikkhave, sappuriso yo hoti parassa vaṇṇo taṁ apuṭṭhopi pātu karoti.* (`pi-anguttara-nikaya.md#^an4-73-6-1`)
 

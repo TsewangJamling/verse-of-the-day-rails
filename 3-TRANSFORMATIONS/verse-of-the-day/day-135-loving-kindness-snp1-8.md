@@ -33,10 +33,10 @@ One verse, **quoted in full**. Meaning: take the fierce care a mother has for he
 > **Output languages: six** (en · zh · bo · hi · ne · mn). Ladakhi discontinued 2026-08-03. **Do not add an `lbj` line.**
 
 ## Source (Pali, Sutta Nipāta 1.8 — verbatim)
-![[1-SOURCES/Text/pi-sutta-nipata.md#^snp1-8-7-1]]
-![[1-SOURCES/Text/pi-sutta-nipata.md#^snp1-8-7-2]]
-![[1-SOURCES/Text/pi-sutta-nipata.md#^snp1-8-7-3]]
-![[1-SOURCES/Text/pi-sutta-nipata.md#^snp1-8-7-4]]
+![[pi-sutta-nipata#^snp1-8-7-1]]
+![[pi-sutta-nipata#^snp1-8-7-2]]
+![[pi-sutta-nipata#^snp1-8-7-3]]
+![[pi-sutta-nipata#^snp1-8-7-4]]
 
 > Mātā yathā niyaṁ puttam / Āyusā ekaputtamanurakkhe; / Evampi sabbabhūtesu, / mānasaṁ bhāvaye aparimāṇaṁ.
 

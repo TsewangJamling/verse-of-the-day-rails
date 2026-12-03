@@ -26,7 +26,7 @@ Short sentence, **quoted in full**. Meaning: everything assembled comes apart, s
 
 ## Source (Pali)
 
-![[1-SOURCES/Text/pi-digha-nikaya.md#^dn16-6-7-3]]
+![[pi-digha-nikaya#^dn16-6-7-3]]
 
 ## Renderings (one short line each)
 

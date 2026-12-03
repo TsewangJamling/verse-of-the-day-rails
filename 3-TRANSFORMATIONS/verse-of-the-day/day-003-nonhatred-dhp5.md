@@ -25,7 +25,7 @@ Flagged rendering choice (from the rail): *averena* = "by love" / "by kindness" 
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^5]]
+![[pi-dhammapada#^5]]
 
 ## Renderings (one short line each)
 

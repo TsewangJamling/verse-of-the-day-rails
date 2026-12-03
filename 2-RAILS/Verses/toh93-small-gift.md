@@ -18,7 +18,7 @@ status: draft
 ---
 
 ## Source Text (Dege Kangyur - Public Domain)
-![[1-SOURCES/Text/bo-toh93.md#^p565]]
+![[bo-toh93#^p565]]
 
 **The shipped verse, verbatim from that block:**
 > དྲང་སྲོང་ཆེན་པོ་དད་པས་གང་ཅུང་ཟད་ཅི་བྱིན་པ་དེ་དག་ཐམས་ཅད་ནི་སྦྱིན་པ་ཞེས་བྱའོ།

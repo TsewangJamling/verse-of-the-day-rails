@@ -17,10 +17,10 @@ status: draft
 ---
 
 ## Source Text (Pali, Saṁyutta Nikāya — CC0)
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn10-2-4-1]]
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn10-2-4-2]]
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn10-2-4-3]]
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn10-2-4-4]]
+![[pi-samyutta-nikaya#^sn10-2-4-1]]
+![[pi-samyutta-nikaya#^sn10-2-4-2]]
+![[pi-samyutta-nikaya#^sn10-2-4-3]]
+![[pi-samyutta-nikaya#^sn10-2-4-4]]
 
 **The shipped stanza, verbatim from those four blocks:**
 > Manasā ce pasannena, / yadaññamanusāsati; / Na tena hoti saṁyutto, / yānukampā anuddayā.

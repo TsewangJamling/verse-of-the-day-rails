@@ -24,7 +24,7 @@ Short single verse, **translated in full**. Meaning: the mind is at peace, and s
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^96]]
+![[pi-dhammapada#^96]]
 
 ## Renderings (one short line each)
 

@@ -24,7 +24,7 @@ Rendered from the single self-contained prose sentence (^iti26-2-1) — minimal 
 
 ## Source (Pāli / Itivuttaka)
 
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti26-2-1]]
+![[pi-itivuttaka#^iti26-2-1]]
 
 ## Renderings (one short line each)
 

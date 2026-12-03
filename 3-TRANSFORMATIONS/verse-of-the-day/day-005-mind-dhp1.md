@@ -25,7 +25,7 @@ Flagged rendering choices (from the rail): *manopubbaṅgamā dhammā* — "mind
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^1]]
+![[pi-dhammapada#^1]]
 
 ## Renderings (one short line each)
 

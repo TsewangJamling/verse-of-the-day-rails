@@ -33,8 +33,8 @@ One teaching, **quoted in full** (the five factors + their frame). Meaning: what
 > **Output languages: six** (en · zh · bo · hi · ne · mn). Ladakhi discontinued 2026-08-03. **Do not add an `lbj` line.**
 
 ## Source (Pali, Aṅguttara 5.198 — verbatim)
-![[1-SOURCES/Text/pi-anguttara-nikaya.md#^an5-198-1-1]]
-![[1-SOURCES/Text/pi-anguttara-nikaya.md#^an5-198-1-3]]
+![[pi-anguttara-nikaya#^an5-198-1-1]]
+![[pi-anguttara-nikaya#^an5-198-1-3]]
 
 > Kālena ca bhāsitā hoti, saccā ca bhāsitā hoti, saṇhā ca bhāsitā hoti, atthasaṁhitā ca bhāsitā hoti, mettacittena ca bhāsitā hoti. (`^an5-198-1-3`)
 

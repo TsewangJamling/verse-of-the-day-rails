@@ -24,10 +24,10 @@ Short verse, **quoted in full**. Meaning: a mind cleared of confusion is unshake
 
 ## Source (Pali)
 
-![[1-SOURCES/Text/pi-udana.md#^ud3-4-3-1]]
-![[1-SOURCES/Text/pi-udana.md#^ud3-4-3-2]]
-![[1-SOURCES/Text/pi-udana.md#^ud3-4-3-3]]
-![[1-SOURCES/Text/pi-udana.md#^ud3-4-3-4]]
+![[pi-udana#^ud3-4-3-1]]
+![[pi-udana#^ud3-4-3-2]]
+![[pi-udana#^ud3-4-3-3]]
+![[pi-udana#^ud3-4-3-4]]
 
 ## Renderings (one short line each)
 

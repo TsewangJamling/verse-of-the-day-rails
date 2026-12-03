@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text (Pali, Dhammapada — CC0)
-![[1-SOURCES/Text/pi-dhammapada.md#^76]]
+![[pi-dhammapada#^76]]
 
 **The shipped portion, verbatim from that block:**
 > Nidhīnaṁva pavattāraṁ, / yaṁ passe vajjadassinaṁ; / Niggayhavādiṁ medhāviṁ, / tādisaṁ paṇḍitaṁ bhaje;

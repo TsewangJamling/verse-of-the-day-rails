@@ -36,10 +36,10 @@ One sentence (the verse's first sentence), **quoted in full**. Meaning: presence
 
 ## Source (Pali, Udāna 5.10 — verbatim, first sentence)
 
-![[1-SOURCES/Text/pi-udana.md#^ud5-10-4-1]]
-![[1-SOURCES/Text/pi-udana.md#^ud5-10-4-2]]
-![[1-SOURCES/Text/pi-udana.md#^ud5-10-4-3]]
-![[1-SOURCES/Text/pi-udana.md#^ud5-10-4-4]]
+![[pi-udana#^ud5-10-4-1]]
+![[pi-udana#^ud5-10-4-2]]
+![[pi-udana#^ud5-10-4-3]]
+![[pi-udana#^ud5-10-4-4]]
 
 > Ṭhitena kāyena ṭhitena cetasā, / Tiṭṭhaṁ nisinno uda vā sayāno; / Etaṁ satiṁ bhikkhu adhiṭṭhahāno, / Labhetha pubbāpariyaṁ visesaṁ.
 

@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text (Pali, Aṅguttara Nikāya — CC0)
-![[1-SOURCES/Text/pi-anguttara-nikaya.md#^an10-2-1-6]]
+![[pi-anguttara-nikaya#^an10-2-1-6]]
 
 **The shipped sentence, verbatim from that block:**
 > Dhammatā esā, bhikkhave, yaṁ avippaṭisārissa pāmojjaṁ jāyati.

@@ -24,7 +24,7 @@ Meaning targeted (from the rail): *if you find a discerning, good-conduct compan
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^328]]
+![[pi-dhammapada#^328]]
 
 ## Renderings (one short line each)
 

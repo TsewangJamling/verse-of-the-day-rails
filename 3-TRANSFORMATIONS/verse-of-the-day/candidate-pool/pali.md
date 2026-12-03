@@ -9,7 +9,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 ## Dhammapada (pi-dhammapada.md, 423 verses, all 26 vagga read in full this pass)
 
 ### Dhp 21 (Appamādavagga) — heedfulness is the path to the deathless
-- link: [[1-SOURCES/Text/pi-dhammapada.md#^21]]
+- link: [[pi-dhammapada#^21]]
 - quote: "Appamādo amatapadaṁ, pamādo maccuno padaṁ; Appamattā na mīyanti, ye pamattā yathā matā."
 - buddhavacana: confirmed — corpus-level (Dhammapada frontmatter: "author: Traditional (buddhavacana)")
 - length_est: ~110 chars EN (est., "Heedfulness is the path to the deathless; heedlessness is the path to death. The heedful do not die; the heedless are as if already dead.")
@@ -17,7 +17,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Dhp 35 — a tamed mind brings happiness
-- link: [[1-SOURCES/Text/pi-dhammapada.md#^35]]
+- link: [[pi-dhammapada#^35]]
 - quote: "Dunniggahassa lahuno, yatthakāmanipātino; Cittassa damatho sādhu, cittaṁ dantaṁ sukhāvahaṁ."
 - buddhavacana: confirmed — corpus-level
 - length_est: ~95 chars EN (est.)
@@ -25,7 +25,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: **claimed (day 27, 2026-07-20) — `day-027-taming-the-mind-dhp35`.** ⚑ Corrected 2026-10: this entry read `unclaimed`, but Dhp 35 ran on Day 27 and appears in this file's own already-claimed list at the top. A selection pass filtering on `status:` would have re-proposed a verse already on the calendar.
 
 ### Dhp 103 — conquering oneself is the greatest victory
-- link: [[1-SOURCES/Text/pi-dhammapada.md#^103]]
+- link: [[pi-dhammapada#^103]]
 - quote: "Yo sahassaṁ sahassena, saṅgāme mānuse jine; Ekañca jeyyamattānaṁ, sa ve saṅgāmajuttamo."
 - buddhavacana: confirmed — corpus-level
 - length_est: ~120 chars EN (est., "Though one may conquer a thousand times a thousand men in battle, one who conquers just himself is the supreme victor.")
@@ -33,7 +33,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: **⚑ SPENT — pool entry was WRONG, corrected 2026-08-03.** This entry claimed Dhp 103 was "distinct from the already-used T210 self-mastery card." **It is not.** `day-004-self-mastery-t210.md` carries `source_ref: "法句經 T210 (述千品) · Dhp 103 parallel"` — Day 4 *is* this verse, via its Chinese parallel, and its shipped English is "though you conquer a thousand thousand in battle, to conquer yourself is the highest victory of all." **Do not propose Dhp 103.** General lesson: when a card ran on a T210 or Udānavarga verse, its **Pali parallel is also spent**, and the log's `source_ref` column does not always show the parallel — check the day card's frontmatter, not just the log row.
 
 ### Dhp 129 — the golden rule of non-harm
-- link: [[1-SOURCES/Text/pi-dhammapada.md#^129]]
+- link: [[pi-dhammapada#^129]]
 - quote: "Sabbe tasanti daṇḍassa, sabbe bhāyanti maccuno; Attānaṁ upamaṁ katvā, na haneyya na ghātaye."
 - buddhavacana: confirmed — corpus-level
 - length_est: ~115 chars EN (est., "All tremble at violence; all fear death. Putting oneself in the place of another, one should not kill or cause to kill.")
@@ -41,7 +41,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Dhp 133 — harsh speech invites retaliation
-- link: [[1-SOURCES/Text/pi-dhammapada.md#^133]]
+- link: [[pi-dhammapada#^133]]
 - quote: "Māvoca pharusaṁ kañci, vuttā paṭivadeyyu taṁ; Dukkhā hi sārambhakathā, paṭidaṇḍā phuseyyu taṁ."
 - buddhavacana: confirmed — corpus-level
 - length_est: ~110 chars EN (est.)
@@ -49,7 +49,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Dhp 146 — shrouded in darkness, will you not seek a lamp?
-- link: [[1-SOURCES/Text/pi-dhammapada.md#^146]]
+- link: [[pi-dhammapada#^146]]
 - quote: "Ko nu hāso kimānando, niccaṁ pajjalite sati; Andhakārena onaddhā, padīpaṁ na gavesatha."
 - buddhavacana: confirmed — corpus-level
 - length_est: ~105 chars EN (est.)
@@ -57,7 +57,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Dhp 153-154 (Gahakārakagāthā) — "House-builder, you are seen!"
-- link: [[1-SOURCES/Text/pi-dhammapada.md#^153]]
+- link: [[pi-dhammapada#^153]]
 - quote: not yet fixed to a single sentence — verse 153 sets up ("through many births I wandered, seeking in vain the house-builder") and verse 154 delivers the famous climax ("Gahakāraka diṭṭhosi, puna gehaṁ na kāhasi; Sabbā te phāsukā bhaggā, gahakūṭaṁ visaṅkhataṁ; Visaṅkhāragataṁ cittaṁ, taṇhānaṁ khayamajjhagā."); the pair is tightly linked (same category as `toh330-generosity`'s couplet-from-refrain) — verse 154 alone may work as a standalone card, or both together with light compression
 - buddhavacana: confirmed — corpus-level; traditionally the Buddha's own first utterance upon awakening
 - length_est: verse 154 alone ~150 chars EN (est.) — over budget, needs compression; the pair together is longer still
@@ -65,7 +65,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Dhp 197 — living happily free from hatred among the hateful
-- link: [[1-SOURCES/Text/pi-dhammapada.md#^197]]
+- link: [[pi-dhammapada#^197]]
 - quote: "Susukhaṁ vata jīvāma, verinesu averino; Verinesu manussesu, viharāma averino."
 - buddhavacana: confirmed — corpus-level
 - length_est: ~100 chars EN (est.)
@@ -73,7 +73,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: claimed (day 65, 2026-08-27) — rail `dhp-197.md`
 
 ### Dhp 204 — health, contentment, trust, and Nibbāna
-- link: [[1-SOURCES/Text/pi-dhammapada.md#^204]]
+- link: [[pi-dhammapada#^204]]
 - quote: "Ārogyaparamā lābhā, Santuṭṭhiparamaṁ dhanaṁ; Vissāsaparamā ñāti, Nibbānaṁ paramaṁ sukhaṁ."
 - buddhavacana: confirmed — corpus-level
 - length_est: ~130 chars EN (est., "Health is the highest gain, contentment the greatest wealth, a trusted friend the best kinsman, Nibbāna the highest bliss.") — slightly over budget, minor compression likely needed
@@ -81,7 +81,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: **claimed (day 132, 2026-10-31) — `day-132-contentment-dhp204`, rail `dhp-204.md`.** ⚑ **Revived from `rejected.md`.** Evan ruled 2026-08-31 that a unified parallel *list* is fine and distinct from a "bunch of mixed ideas" — see the rail and the log running-balance note. `nibbāna` ships as "peace" (not named); flagged as the reviewer's one decision.
 
 ### Dhp 277 — "all conditioned things are impermanent"
-- link: [[1-SOURCES/Text/pi-dhammapada.md#^277]]
+- link: [[pi-dhammapada#^277]]
 - quote: "Sabbe saṅkhārā aniccāti, yadā paññāya passati; Atha nibbindati dukkhe, esa maggo visuddhiyā."
 - buddhavacana: confirmed — corpus-level
 - length_est: ~110 chars EN (est.)
@@ -89,7 +89,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Dhp 285 — cut off craving like an autumn lotus
-- link: [[1-SOURCES/Text/pi-dhammapada.md#^285]]
+- link: [[pi-dhammapada#^285]]
 - quote: "Ucchinda sinehamattano, Kumudaṁ sāradikaṁva pāṇinā; Santimaggameva brūhaya, Nibbānaṁ sugatena desitaṁ."
 - buddhavacana: confirmed — corpus-level
 - length_est: ~135 chars EN (est.) — slightly over budget
@@ -97,7 +97,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Dhp 360-361 (Bhikkhuvagga) — restraint of the six senses
-- link: [[1-SOURCES/Text/pi-dhammapada.md#^360]]
+- link: [[pi-dhammapada#^360]]
 - quote: "Cakkhunā saṁvaro sādhu, sādhu sotena saṁvaro; Ghānena saṁvaro sādhu, sādhu jivhāya saṁvaro." (360, continues into body/speech/mind restraint at 361, closing "sabbadukkhā pamuccati")
 - buddhavacana: confirmed — corpus-level
 - length_est: ~100 chars EN (est.) for verse 360 alone
@@ -113,7 +113,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 ## Sutta Nipāta (pi-sutta-nipata.md, 11,417 lines, all 5 vagga / ~72 suttas, full sequential scan across two passes)
 
 ### Snp 1.7 (Vasalasutta) — not by birth but by action
-- link: [[1-SOURCES/Text/pi-sutta-nipata.md#^snp1-7-24-1]]
+- link: [[pi-sutta-nipata#^snp1-7-24-1]]
 - quote: "Na jaccā vasalo hoti, Na jaccā hoti brāhmaṇo; Kammunā vasalo hoti, Kammunā hoti brāhmaṇo." (repeated verbatim at ^snp1-7-30-1, the sutta's closing verse)
 - buddhavacana: confirmed — the Buddha's own summary line to the fire-worshipping brahmin Aggikabhāradvāja
 - length_est: ~115 chars EN (est., "Not by birth is one an outcast; not by birth is one a brahmin. By action one becomes an outcast; by action one becomes a brahmin.")
@@ -121,7 +121,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Snp 2.4 (Maṅgalasutta) — unshaken by the world's winds
-- link: [[1-SOURCES/Text/pi-sutta-nipata.md#^snp2-4-12-1]]
+- link: [[pi-sutta-nipata#^snp2-4-12-1]]
 - quote: "Phuṭṭhassa lokadhammehi, Cittaṁ yassa na kampati; Asokaṁ virajaṁ khemaṁ, Etaṁ maṅgalamuttamaṁ."
 - buddhavacana: confirmed — one of the 38 blessings the Buddha lists in reply to a deva's question, extracted as a self-contained unit per Rule 7 (each blessing-verse in this sutta is its own complete teaching)
 - length_est: **RESOLVED at claim time: en 118 chars** — "When the ups and downs of the world cannot shake your mind, sorrowless, unclouded, safe: this is the highest blessing." The ~140 estimate assumed Sujato's phrasing; `lokadhammā` → "the ups and downs of the world" and `viraja` → "unclouded" both fit inside the budget.
@@ -133,7 +133,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - ⚑ Rendering flags: `viraja` ships as "**unclouded**", not Sujato's "stainless" (which collocates with steel, not with a mind — the Day 106 collocation screen); `khema` as "**safe**"; `lokadhammā` as "**the ups and downs of the world**" rather than the eight-conditions enumeration. The three adjectives `asokaṁ virajaṁ khemaṁ` **stay three** — reducing to two for rhythm would be cutting the quote.
 
 ### Snp 2.10 (Uṭṭhānasutta) — get up, sit up
-- link: [[1-SOURCES/Text/pi-sutta-nipata.md#^snp2-10-1-1]]
+- link: [[pi-sutta-nipata#^snp2-10-1-1]]
 - quote: "Uṭṭhahatha nisīdatha, ko attho supitena vo; Āturānañhi kā niddā, sallaviddhāna ruppataṁ."
 - buddhavacana: confirmed — corpus-level
 - length_est: ~120 chars EN (est., "Get up, sit up! What use is sleep to you? For what sleep is there for the afflicted, pierced by the dart, suffering?")
@@ -141,7 +141,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Snp 3.3 (Subhāsitasutta) — the four qualities of well-spoken speech
-- link: [[1-SOURCES/Text/pi-sutta-nipata.md#^snp3-3-3-1]]
+- link: [[pi-sutta-nipata#^snp3-3-3-1]]
 - quote: "Subhāsitaṁ uttamamāhu santo, Dhammaṁ bhaṇe nādhammaṁ taṁ dutiyaṁ; Piyaṁ bhaṇe nāppiyaṁ taṁ tatiyaṁ, Saccaṁ bhaṇe nālikaṁ taṁ catutthan"ti.
 - buddhavacana: confirmed — the Buddha's own verse to the assembled bhikkhus at Sāvatthī (the sutta continues with Vaṅgīsa's disciple-spoken praise-verses afterward, not used here)
 - length_est: ~175 chars EN (est.) — needs compression
@@ -149,7 +149,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Snp 3.7 (Selasutta) — "I am the unsurpassed king of the Dhamma"
-- link: [[1-SOURCES/Text/pi-sutta-nipata.md#^snp3-7-19-1]]
+- link: [[pi-sutta-nipata#^snp3-7-19-1]]
 - quote: "Rājāhamasmi selāti, (bhagavā) Dhammarājā anuttaro; Dhammena cakkaṁ vattemi, Cakkaṁ appaṭivattiyaṁ."
 - buddhavacana: confirmed — the Buddha's direct reply to the brahmin Sela, who urges him to become a wheel-turning monarch instead
 - length_est: ~115 chars EN (est.)
@@ -157,7 +157,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Snp 3.8 (Sallasutta) — the world assailed by death and old age
-- link: [[1-SOURCES/Text/pi-sutta-nipata.md#^snp3-8-8-1]]
+- link: [[pi-sutta-nipata#^snp3-8-8-1]]
 - quote: "Evamabbhāhato loko, Maccunā ca jarāya ca; Tasmā dhīrā na socanti, Viditvā lokapariyāyaṁ."
 - buddhavacana: confirmed — corpus-level; this sutta (traditionally recited at funerals) has no interlocutor
 - length_est: ~110 chars EN (est.)
@@ -165,7 +165,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Snp 3.8 (Sallasutta) — with the dart drawn out, sorrow ends
-- link: [[1-SOURCES/Text/pi-sutta-nipata.md#^snp3-8-20-1]]
+- link: [[pi-sutta-nipata#^snp3-8-20-1]]
 - quote: "Abbūḷhasallo asito, santiṁ pappuyya cetaso; Sabbasokaṁ atikkanto, asoko hoti nibbutoti."
 - buddhavacana: confirmed — closing verse of the same sutta
 - length_est: ~135 chars EN (est.) — needs light compression
@@ -173,7 +173,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Snp 3.9 (Vāseṭṭhasutta) — not by birth but by action (brāhmaṇa version)
-- link: [[1-SOURCES/Text/pi-sutta-nipata.md#^snp3-9-62-1]]
+- link: [[pi-sutta-nipata#^snp3-9-62-1]]
 - quote: "Na jaccā brāhmaṇo hoti, Na jaccā hoti abrāhmaṇo; Kammunā brāhmaṇo hoti, Kammunā hoti abrāhmaṇo."
 - buddhavacana: confirmed — the Buddha's concluding declaration to Vāseṭṭha and Bhāradvāja, closing a long catalogue of species' "birth-marks" vs. the absence of any such marks among humans
 - length_est: ~115 chars EN (est.)
@@ -181,7 +181,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Snp 3.9 (Vāseṭṭhasutta) — the world proceeds by action
-- link: [[1-SOURCES/Text/pi-sutta-nipata.md#^snp3-9-66-1]]
+- link: [[pi-sutta-nipata#^snp3-9-66-1]]
 - quote: "Kammunā vattati loko, Kammunā vattati pajā; Kammanibandhanā sattā, Rathassāṇīva yāyato."
 - buddhavacana: confirmed — same sutta/speaker, a few verses later
 - length_est: ~130 chars EN (est.) — slightly over budget
@@ -189,7 +189,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Snp 3.11 (Nālakasutta) — empty vessels make noise, full ones are quiet
-- link: [[1-SOURCES/Text/pi-sutta-nipata.md#^snp3-11-43-1]]
+- link: [[pi-sutta-nipata#^snp3-11-43-1]]
 - quote: "Yadūnakaṁ taṁ saṇati, Yaṁ pūraṁ santameva taṁ; Aḍḍhakumbhūpamo bālo, Rahado pūrova paṇḍito."
 - buddhavacana: confirmed — the Buddha's instruction to the young Nālaka on the practice of sagehood
 - length_est: ~120 chars EN (est.)
@@ -197,7 +197,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Snp 3.12 (Dvayatānupassanāsutta) — ignorance is the great delusion
-- link: [[1-SOURCES/Text/pi-sutta-nipata.md#^snp3-12-13-1]]
+- link: [[pi-sutta-nipata#^snp3-12-13-1]]
 - quote: "Avijjā hāyaṁ mahāmoho, Yenidaṁ saṁsitaṁ ciraṁ; Vijjāgatā ca ye sattā, Na te gacchanti punabbhavanti."
 - buddhavacana: confirmed — one of sixteen paired "twofold contemplation" verses delivered on a full-moon night, each independently bracketed and self-contained
 - length_est: ~170 chars EN (est.) — needs compression
@@ -205,7 +205,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 - status: unclaimed
 
 ### Snp 4.15 (Attadaṇḍasutta) — from taking up arms, fear is born
-- link: [[1-SOURCES/Text/pi-sutta-nipata.md#^snp4-15-1-1]]
+- link: [[pi-sutta-nipata#^snp4-15-1-1]]
 - quote: "Attadaṇḍā bhayaṁ jātaṁ, janaṁ passatha medhagaṁ; Saṁvegaṁ kittayissāmi, yathā saṁvijitaṁ mayā."
 - buddhavacana: confirmed — corpus-level; opening verse, the Buddha's own account of the saṁvega he felt seeing people in conflict
 - length_est: ~150 chars EN (est.) — needs light compression
@@ -221,7 +221,7 @@ Same format as `chinese.md`/`tibetan.md`. All Pali sources here are CC0 (SuttaCe
 The Udāna's narrative-frame-then-verse structure is unusually well-suited to this anthology: each short prose story ends in a compact capping verse the Buddha speaks in response. Several verses below need a one-line gloss of the frame story to land on a card (noted inline); none require summarizing the verse itself.
 
 ### Ud 1.1 (Paṭhamabodhisutta) — dependent origination, arising
-- link: [[1-SOURCES/Text/pi-udana.md#^ud1-1-4-1]]
+- link: [[pi-udana#^ud1-1-4-1]]
 - quote: "Yadā have pātubhavanti dhammā, Ātāpino jhāyato brāhmaṇassa; Athassa kaṅkhā vapayanti sabbā, Yato pajānāti sahetudhamman"ti.
 - buddhavacana: confirmed — the Buddha's own capping verse, first night of enlightenment
 - length_est: ~150 chars EN (est.) — needs light compression
@@ -229,7 +229,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 1.5 (Brāhmaṇasutta) — banishing bad qualities, a true brahmin
-- link: [[1-SOURCES/Text/pi-udana.md#^ud1-5-4-1]]
+- link: [[pi-udana#^ud1-5-4-1]]
 - quote: "Bāhitvā pāpake dhamme, ye caranti sadā satā; Khīṇasaṁyojanā buddhā, te ve lokasmi brāhmaṇā"ti.
 - buddhavacana: confirmed
 - length_est: ~140 chars EN (est.) — needs light compression
@@ -237,7 +237,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 1.8 (Saṅgāmajisutta) — not clinging to who comes or goes
-- link: [[1-SOURCES/Text/pi-udana.md#^ud1-8-8-1]]
+- link: [[pi-udana#^ud1-8-8-1]]
 - quote: "Āyantiṁ nābhinandati, pakkamantiṁ na socati; Saṅgā saṅgāmajiṁ muttaṁ, tamahaṁ brūmi brāhmaṇan"ti.
 - buddhavacana: confirmed
 - length_est: ~105 chars EN (est., "He does not delight when it comes, nor grieve when it goes; freed from attachment — him I call a brahmin.")
@@ -245,7 +245,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 1.9 (Jaṭilasutta) — not water but truth purifies
-- link: [[1-SOURCES/Text/pi-udana.md#^ud1-9-4-1]]
+- link: [[pi-udana#^ud1-9-4-1]]
 - quote: "Na udakena sucī hoti, bahvettha nhāyatī jano; Yamhi saccañca dhammo ca, so sucī so ca brāhmaṇo"ti.
 - buddhavacana: confirmed
 - length_est: ~115 chars EN (est.)
@@ -253,7 +253,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 1.10a (Bāhiyasutta) — "in the seen, just the seen"
-- link: [[1-SOURCES/Text/pi-udana.md#^ud1-10-8-1]]
+- link: [[pi-udana#^ud1-10-8-1]]
 - quote: "Tasmātiha te, bāhiya, evaṁ sikkhitabbaṁ: 'diṭṭhe diṭṭhamattaṁ bhavissati, sute sutamattaṁ bhavissati, mute mutamattaṁ bhavissati, viññāte viññātamattaṁ bhavissatī'ti."
 - buddhavacana: confirmed — the Buddha's famous condensed instruction to Bāhiya, given mid-almsround; frame (Bāhiya's urgency, death minutes later) is essential context, worth a one-line mention
 - length_est: ~145 chars EN (est.) — prose, needs light compression
@@ -261,7 +261,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 2.3 (Daṇḍasutta) — harmlessness brings happiness
-- link: [[1-SOURCES/Text/pi-udana.md#^ud2-3-4-1]]
+- link: [[pi-udana#^ud2-3-4-1]]
 - quote: "Sukhakāmāni bhūtāni, yo daṇḍena na hiṁsati; Attano sukhamesāno, pecca so labhate sukhan"ti.
 - buddhavacana: confirmed — seeing boys beating a snake with a stick
 - length_est: ~115 chars EN (est.)
@@ -269,7 +269,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 2.7 (Ekaputtakasutta) — letting go of the beloved digs up grief's root
-- link: [[1-SOURCES/Text/pi-udana.md#^ud2-7-6-1]]
+- link: [[pi-udana#^ud2-7-6-1]]
 - quote: "Ye ve divā ca ratto ca, Appamattā jahanti piyarūpaṁ; Te ve khaṇanti aghamūlaṁ, Maccuno āmisaṁ durativattan"ti.
 - buddhavacana: confirmed — spoken to grieving parents after a child's death
 - length_est: ~130 chars EN (est.)
@@ -277,7 +277,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 3.4 (Sāriputtasutta) — the mountain simile
-- link: [[1-SOURCES/Text/pi-udana.md#^ud3-4-3-1]]
+- link: [[pi-udana#^ud3-4-3-1]]
 - quote: "Yathāpi pabbato selo, acalo suppatiṭṭhito; Evaṁ mohakkhayā bhikkhu, pabbatova na vedhatī"ti.
 - buddhavacana: confirmed — watching Sāriputta seated in concentration
 - length_est: ~120 chars EN (est.) — fits well
@@ -285,7 +285,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: claimed (day 74, 2026-09-05, theme tagged steadfastness) — rail `ud3-4-mountain.md`
 
 ### Ud 3.5 (Mahāmoggallānasutta) — body-mindfulness and sense-restraint lead to Nibbāna
-- link: [[1-SOURCES/Text/pi-udana.md#^ud3-5-3-1]]
+- link: [[pi-udana#^ud3-5-3-1]]
 - quote: "Sati kāyagatā upaṭṭhitā, Chasu phassāyatanesu saṁvuto; Satataṁ bhikkhu samāhito, Jaññā nibbānamattano"ti.
 - buddhavacana: confirmed — watching Mahāmoggallāna in body-mindfulness
 - length_est: ~145 chars EN (est.) — needs light compression
@@ -293,7 +293,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 3.10 (Lokasutta) — no more becoming for the quenched monk
-- link: [[1-SOURCES/Text/pi-udana.md#^ud3-10-9-1]]
+- link: [[pi-udana#^ud3-10-9-1]]
 - quote: "Tassa nibbutassa bhikkhuno, Anupādā punabbhavo na hoti; Abhibhūto māro vijitasaṅgāmo, Upaccagā sabbabhavāni tādī"ti.
 - buddhavacana: confirmed — closing quatrain of a longer discourse, self-contained
 - length_est: ~140 chars EN (est.) — needs light compression
@@ -301,7 +301,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 4.6 (Piṇḍolasutta) — moderation in eating, the Buddhas' teaching
-- link: [[1-SOURCES/Text/pi-udana.md#^ud4-6-4-1]]
+- link: [[pi-udana#^ud4-6-4-1]]
 - quote: "Anūpavādo anūpaghāto, Pātimokkhe ca saṁvaro; Mattaññutā ca bhattasmiṁ, Pantañca sayanāsanaṁ; Adhicitte ca āyogo, Etaṁ buddhāna sāsanan"ti.
 - buddhavacana: confirmed — watching Piṇḍola Bhāradvāja
 - length_est: ~170 chars EN (est.) — needs real compression
@@ -309,7 +309,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 5.1 (Piyatarasutta) — self-love as the basis for non-harm
-- link: [[1-SOURCES/Text/pi-udana.md#^ud5-1-6-1]]
+- link: [[pi-udana#^ud5-1-6-1]]
 - quote: "Sabbā disā anuparigamma cetasā, Nevajjhagā piyataramattanā kvaci; Evaṁ piyo puthu attā paresaṁ, Tasmā na hiṁse paramattakāmo"ti.
 - buddhavacana: confirmed — after King Pasenadi and Queen Mallikā both admit they love themselves most
 - length_est: ~155 chars EN (est.) — needs light compression
@@ -317,7 +317,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: claimed (day 69, 2026-08-31) — rail `ud5-1-harmlessness.md`
 
 ### Ud 5.4 (Kumārakasutta) — fear suffering, therefore avoid bad deeds
-- link: [[1-SOURCES/Text/pi-udana.md#^ud5-4-4-1]]
+- link: [[pi-udana#^ud5-4-4-1]]
 - quote: "Sace bhāyatha dukkhassa, sace vo dukkhamappiyaṁ; Mākattha pāpakaṁ kammaṁ, āvi vā yadi vā raho"ti.
 - buddhavacana: confirmed — spoken to boys tormenting small fish (frame not graphic)
 - length_est: ~110 chars EN (est.)
@@ -325,7 +325,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 5.6 (Soṇasutta) — the noble one takes no delight in evil
-- link: [[1-SOURCES/Text/pi-udana.md#^ud5-6-20-1]]
+- link: [[pi-udana#^ud5-6-20-1]]
 - quote: "Disvā ādīnavaṁ loke, ñatvā dhammaṁ nirūpadhiṁ; Ariyo na ramatī pāpe, pāpe na ramatī sucī"ti.
 - buddhavacana: confirmed
 - length_est: ~145 chars EN (est.) — needs light compression
@@ -333,7 +333,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 5.8 (Saṅghabhedasutta) — good is easy for the good
-- link: [[1-SOURCES/Text/pi-udana.md#^ud5-8-6-1]]
+- link: [[pi-udana#^ud5-8-6-1]]
 - quote: "Sukaraṁ sādhunā sādhu, Sādhu pāpena dukkaraṁ; Pāpaṁ pāpena sukaraṁ, Pāpamariyehi dukkaran"ti.
 - buddhavacana: confirmed — on hearing of Devadatta's schism, but doesn't need the backstory to work
 - length_est: ~105 chars EN (est.) — fits well
@@ -341,7 +341,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 6.4 (Paṭhamanānātitthiyasutta) — the blind men and the elephant
-- link: [[1-SOURCES/Text/pi-udana.md#^ud6-4-33-1]]
+- link: [[pi-udana#^ud6-4-33-1]]
 - quote: "Imesu kira sajjanti, eke samaṇabrāhmaṇā; Viggayha naṁ vivadanti, janā ekaṅgadassino"ti.
 - buddhavacana: confirmed — punchline of the globally famous elephant parable
 - length_est: ~120 chars EN (est.) — fits well
@@ -349,7 +349,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 8.3 (Tatiyanibbānapaṭisaṁyuttasutta) — "there is an unborn"
-- link: [[1-SOURCES/Text/pi-udana.md#^ud8-3-3-1]]
+- link: [[pi-udana#^ud8-3-3-1]]
 - quote: "Atthi, bhikkhave, ajātaṁ abhūtaṁ akataṁ asaṅkhataṁ"ti.
 - buddhavacana: confirmed — the flagship Nibbāna-as-unconditioned passage
 - length_est: ~65 chars EN ("There is, monks, an unborn, unbecome, unmade, unconditioned.") — fits easily
@@ -357,7 +357,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 8.5 (Cundasutta) — merit grows for the giver
-- link: [[1-SOURCES/Text/pi-udana.md#^ud8-5-23-1]]
+- link: [[pi-udana#^ud8-5-23-1]]
 - quote: "Dadato puññaṁ pavaḍḍhati, Saṁyamato veraṁ na cīyati; Kusalo ca jahāti pāpakaṁ, Rāgadosamohakkhayā sanibbuto"ti.
 - buddhavacana: confirmed — closing udāna of the sutta describing the Buddha's last meal; verse itself is purely instructive, doesn't require referencing his death
 - length_est: ~180 chars EN (est.) — needs compression
@@ -365,7 +365,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 8.6 (Pāṭaligāmiyasutta) — the wise have already crossed
-- link: [[1-SOURCES/Text/pi-udana.md#^ud8-6-30-1]]
+- link: [[pi-udana#^ud8-6-30-1]]
 - quote: "Ye taranti aṇṇavaṁ saraṁ, Setuṁ katvāna visajja pallalāni; Kullañhi jano pabandhati, Tiṇṇā medhāvino janā"ti.
 - buddhavacana: confirmed — after the Buddha crosses the flooded Ganges while others search for boats
 - length_est: ~140 chars EN (est.) — needs light compression
@@ -373,7 +373,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Ud 8.9 (Paṭhamadabbasutta) — the aggregates dissolve
-- link: [[1-SOURCES/Text/pi-udana.md#^ud8-9-5-1]]
+- link: [[pi-udana#^ud8-9-5-1]]
 - quote: "Abhedi kāyo nirodhi saññā, Vedanā sītibhaviṁsu sabbā; Vūpasamiṁsu saṅkhārā, Viññāṇaṁ atthamāgamā"ti.
 - buddhavacana: confirmed — after the monk Dabba's parinibbāna
 - length_est: ~120 chars EN (est.) — fits well
@@ -397,7 +397,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 **Already-claimed, skipped:** Iti 22, 26, 27 (existing rails, in `log.md`'s daily schedule).
 
 ### Iti 15 — freedom from craving, the wandering companion
-- link: [[1-SOURCES/Text/pi-itivuttaka.md#^iti15-3-1]]
+- link: [[pi-itivuttaka#^iti15-3-1]]
 - quote: "Taṇhādutiyo puriso, dīghamaddhāna saṁsaraṁ; Itthabhāvaññathābhāvaṁ, saṁsāraṁ nātivattati. Etamādīnavaṁ ñatvā, Taṇhaṁ dukkhassa sambhavaṁ; Vītataṇho anādāno, Sato bhikkhu paribbaje"ti.
 - buddhavacana: confirmed — corpus-level
 - length_est: ~220 chars EN (est.) — needs compression
@@ -405,7 +405,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Iti 19 — harmony of the sangha
-- link: [[1-SOURCES/Text/pi-itivuttaka.md#^iti19-3-1]]
+- link: [[pi-itivuttaka#^iti19-3-1]]
 - quote: "Sukhā saṅghassa sāmaggī, samaggānañcanuggaho; Samaggarato dhammaṭṭho, yogakkhemā na dhaṁsati; Saṅghaṁ samaggaṁ katvāna, kappaṁ saggamhi modatī"ti.
 - buddhavacana: confirmed — corpus-level
 - length_est: ~215 chars EN (est.) — needs compression
@@ -413,7 +413,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Iti 23 — heedfulness secures both kinds of good
-- link: [[1-SOURCES/Text/pi-itivuttaka.md#^iti23-3-1]]
+- link: [[pi-itivuttaka#^iti23-3-1]]
 - quote: "Appamādaṁ pasaṁsanti, puññakiriyāsu paṇḍitā; Appamatto ubho atthe, adhigaṇhāti paṇḍito. Diṭṭhe dhamme ca yo attho, yo cattho samparāyiko; Atthābhisamayā dhīro, paṇḍitoti pavuccatī"ti.
 - buddhavacana: confirmed — corpus-level
 - length_est: ~205 chars EN (est.) — needs compression
@@ -421,7 +421,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Iti 47 — wakefulness
-- link: [[1-SOURCES/Text/pi-itivuttaka.md#^iti47-3-1]]
+- link: [[pi-itivuttaka#^iti47-3-1]]
 - quote: "Jāgarantā suṇāthetaṁ, ye suttā te pabujjhatha; Suttā jāgaritaṁ seyyo, natthi jāgarato bhayaṁ."
 - buddhavacana: confirmed — corpus-level (first quatrain, cleanly separated)
 - length_est: ~130 chars EN (est.) — minor trim
@@ -429,7 +429,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: **claimed (day 131, 2026-10-30) — `day-131-wakefulness-iti47`, rail `iti-47.md`.** Two-part address compressed to "wake up"; theme retagged heedfulness→wakefulness to mark the coming-awake angle (distinct from the diligence heedfulness cards).
 
 ### Iti 50 — the three poisons, self-produced
-- link: [[1-SOURCES/Text/pi-itivuttaka.md#^iti50-3-1]]
+- link: [[pi-itivuttaka#^iti50-3-1]]
 - quote: "Lobho doso ca moho ca, purisaṁ pāpacetasaṁ; Hiṁsanti attasambhūtā, tacasāraṁva samphalan"ti.
 - buddhavacana: confirmed — corpus-level
 - length_est: ~115 chars EN (est.) — fits
@@ -437,7 +437,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Iti 59 — threefold training, shining like the sun
-- link: [[1-SOURCES/Text/pi-itivuttaka.md#^iti59-3-1]]
+- link: [[pi-itivuttaka#^iti59-3-1]]
 - quote: "Sīlaṁ samādhi paññā ca, yassa ete subhāvitā; Atikkamma māradheyyaṁ, ādiccova virocatī"ti.
 - buddhavacana: confirmed — corpus-level
 - length_est: ~127 chars EN (est.) — right at the edge, minor trim
@@ -445,7 +445,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: **claimed (day 130, 2026-10-29) — `day-130-threefold-training-iti59`, rail `iti-59.md`.** Ships `samādhi` as "stillness of mind" (termbase second option) and `māradheyya` as "Māra's reach"; a `māra` termbase row was added with this card. ⚑ The Māra question is open for Evan, not the reviewer — see the card banner.
 
 ### Iti 81 — unmoved by honor or its lack
-- link: [[1-SOURCES/Text/pi-itivuttaka.md#^iti81-9-1]]
+- link: [[pi-itivuttaka#^iti81-9-1]]
 - quote: "Yassa sakkariyamānassa, asakkārena cūbhayaṁ; Samādhi na vikampati, appamādavihārino. Taṁ jhāyinaṁ sātatikaṁ, sukhumadiṭṭhivipassakaṁ; Upādānakkhayārāmaṁ, āhu sappuriso itī"ti.
 - buddhavacana: confirmed — corpus-level
 - length_est: ~205 chars EN (est.) — needs compression
@@ -453,7 +453,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Iti 86 — peace in every posture
-- link: [[1-SOURCES/Text/pi-itivuttaka.md#^iti86-4-1]]
+- link: [[pi-itivuttaka#^iti86-4-1]]
 - quote: "Caraṁ vā yadi vā tiṭṭhaṁ, nisinno uda vā sayaṁ; Ajjhattaṁ samayaṁ cittaṁ, santimevādhigacchatī"ti.
 - buddhavacana: confirmed — corpus-level (the cleanest, shortest of three occurrences of this refrain in the text — Iti 110/111 embed it in much longer prose)
 - length_est: **resolved — en 100 chars (exact, from day card).** Fits comfortably; the shortest card the vault has shipped in several batches.
@@ -463,7 +463,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - rendering note: the four postures are a **Pali idiom for "in any situation," not four claims** — all four must ship, and dropping one to save characters would turn an idiom into an incomplete list. `ajjhattaṁ` ("inwardly") is the load-bearing word; without it the card reads as advice about posture. `samayaṁ` is *settled*, **not** *samādhi* — do not import the termbase's "concentration/meditative stillness."
 
 ### Iti 93 — the three fires and their remedies
-- link: [[1-SOURCES/Text/pi-itivuttaka.md#^iti93-6-1]]
+- link: [[pi-itivuttaka#^iti93-6-1]]
 - quote: "Ye ca rattindivā yuttā, sammāsambuddhasāsane; Te nibbāpenti rāgaggiṁ, niccaṁ asubhasaññino. Dosaggiṁ pana mettāya, nibbāpenti naruttamā; Mohaggiṁ pana paññāya, yāyaṁ nibbedhagāminī"ti.
 - buddhavacana: confirmed — corpus-level (two quatrains extracted from a longer verse; a cleanly separated unit)
 - length_est: ~210 chars EN (est.) — needs compression
@@ -471,7 +471,7 @@ The Udāna's narrative-frame-then-verse structure is unusually well-suited to th
 - status: unclaimed
 
 ### Iti 106 — parents as first teachers
-- link: [[1-SOURCES/Text/pi-itivuttaka.md#^iti106-4-1]]
+- link: [[pi-itivuttaka#^iti106-4-1]]
 - quote: "Brahmāti mātāpitaro, pubbācariyāti vuccare; Āhuneyyā ca puttānaṁ, pajāya anukampakā."
 - buddhavacana: confirmed — corpus-level
 - length_est: ~130 chars EN (est.) — minor compression
@@ -492,7 +492,7 @@ one-off finds from targeted raw-source picks, not a pass over the corpus. Do not
 read the shortness of this section as "nothing here" — it means nobody has looked.
 
 ### DN 16 (Mahāparinibbāna) — the Buddha's last words
-- link: [[1-SOURCES/Text/pi-digha-nikaya.md#^dn16-6-7-3]] (Sujato paired at the same anchor; `^dn16-6-7-4` confirms "these were the Realized One's last words"; the same sentence also occurs at `^dn16-3-51-4`)
+- link: [[pi-digha-nikaya#^dn16-6-7-3]] (Sujato paired at the same anchor; `^dn16-6-7-4` confirms "these were the Realized One's last words"; the same sentence also occurs at `^dn16-3-51-4`)
 - quote: "vayadhammā saṅkhārā appamādena sampādethā"ti."
 - buddhavacana: confirmed — the Buddha's own final address to the monks (`^dn16-6-7-1`)
 - length_est: ~66-81 chars EN (exact, from day card) — fits easily in all seven languages
@@ -506,7 +506,7 @@ read the shortness of this section as "nothing here" — it means nobody has loo
 ## Added 2026-10 — second-pass Nikāya scan (impersonal / imperative / speaker-attribution classes)
 
 ### SN 10.2 (Sakkanāmasutta) — sn10-2-care-does-not-bind
-- link: [[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn10-2-4-1]] … `#^sn10-2-4-4`
+- link: [[pi-samyutta-nikaya#^sn10-2-4-1]] … `#^sn10-2-4-4`
 - quote: "Manasā ce pasannena, / yadaññamanusāsati; / Na tena hoti saṁyutto, / yānukampā anuddayā."
 - sujato: "If you instruct others / with a mind clear and confident, / your compassion and empathy / don't create attachments." (`en-samyutta-nikaya-sujato.md`, same anchors)
 - buddhavacana: confirmed — a yakkha challenges the Buddha in verse at `^sn10-2-2-1`…`2-4`; stanzas 3 and 4 are his reply. This is stanza 4. The vocative `sakka` and the rebuke both sit in stanza 3, so nothing spirit-flavoured enters the quote.
@@ -519,7 +519,7 @@ read the shortness of this section as "nothing here" — it means nobody has loo
 - ⚑ Rendering flags: `anusāsati` ships as **"guide"** (Sujato's "instruct" reads schoolmasterly, "advise" transactional); `pasanna` as **"a clear and confident heart"**; `anukampā anuddayā` as **"kindness and care" — never "compassion"**, which the termbase reserves for *karuṇā*, a different word this verse does not use (new `anukampā` termbase row added with this card, with three cells left ⚑ TBD because bo/ne/mn all had to borrow); `saṁyutta` as **"tie you down"**, a rope word rendered as a felt cost rather than the abstract "create attachments".
 
 ### SN 1.35 (Ujjhānasaññisutta) — sn1-35-pardon — ⚑ **VERIFIED, HELD, NEEDS A CURATOR DECISION**
-- link: [[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn1-35-11-1]] … `#^sn1-35-11-4`
+- link: [[pi-samyutta-nikaya#^sn1-35-11-1]] … `#^sn1-35-11-4`
 - quote: "Accayaṁ desayantīnaṁ, / yo ce na paṭigaṇhati; / Kopantaro dosagaru, / sa veraṁ paṭimuñcati;"
 - sujato: "If you don't give your pardon / when a mistake is confessed, / with hidden anger and heavy hate, / you're stuck in your enmity." (same anchors)
 - proposed rendering: "If you will not pardon someone who owns their mistake, the anger stays in you and the grudge holds you fast." — **108 chars**

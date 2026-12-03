@@ -30,7 +30,7 @@ Every quote below was **verified verbatim against `1-SOURCES/`** in this pass (l
 ## Day 86 — 2026-09-17 · Toh 249 · purification-of-misdeeds
 
 - **Canon:** Tibetan Kangyur (Mahāyāna, mdo) — *The Noble Mahāyāna Sūtra Teaching the Four Factors*
-- **Source:** [[1-SOURCES/Text/bo-toh249.md#^p120]] · reference: `en-toh249-84000.md` (grounding: `translation`)
+- **Source:** [[bo-toh249#^p120]] · reference: `en-toh249-84000.md` (grounding: `translation`)
 - **Buddhavacana:** the Blessed One addressing the bodhisattva Maitreya directly. ✓
 - **Verbatim Tibetan (verified at `^p120`):**
 
@@ -54,7 +54,7 @@ Every quote below was **verified verbatim against `1-SOURCES/`** in this pass (l
 > **Substituted at Evan's direction.** The original Day 87 pick was Udānavarga 5 / Dhp 212 ("grief is born of what we hold dear"), rejected on the **anti-love misreading risk** — a casual reader meeting it cold on a card may hear *"don't love anyone,"* which is not what *piya* means but is what the card would say to this audience. That verse is now a **`rejected.md` entry with a reason**, not a banked candidate: reviving it would need a rendering that makes the clinging/affection distinction on the card itself, which ~120 characters may not allow. **Generalise the lesson:** a verse whose surface reading tells the reader to withdraw affection fails, even when the doctrine is exact and the verse resolves.
 
 - **Canon:** Tibetan Kangyur (Udānavarga, ch.10 "faith")
-- **Source:** [[1-SOURCES/Text/bo-udanavarga.md#^p437]] · Pali parallel **Snp 1.10** (Āḷavakasutta), verified line-for-line at [[1-SOURCES/Text/pi-sutta-nipata.md#^snp1-10-7-1]]–`^snp1-10-7-4`, Sujato English at the same anchors (grounding: `parallel-pali`). Duplicated at SN 1.73 and SN 10.12.
+- **Source:** [[bo-udanavarga#^p437]] · Pali parallel **Snp 1.10** (Āḷavakasutta), verified line-for-line at [[pi-sutta-nipata#^snp1-10-7-1]]–`^snp1-10-7-4`, Sujato English at the same anchors (grounding: `parallel-pali`). Duplicated at SN 1.73 and SN 10.12.
 - **Buddhavacana:** ✓ the Buddha answering the yakkha Āḷavaka's question in the Pali parallel; Udānavarga verse in the Tibetan.
 - **Verbatim Tibetan (verified at `^p437`), full quatrain:**
 
@@ -97,7 +97,7 @@ Every quote below was **verified verbatim against `1-SOURCES/`** in this pass (l
 ## Day 89 — 2026-09-20 · Udānavarga 13 (Toh 326) · detachment-from-gain-and-honor
 
 - **Canon:** Tibetan Kangyur (Udānavarga, ch.13 "honour / gain")
-- **Source:** [[1-SOURCES/Text/bo-udanavarga.md#^p442]] · Pali parallel **Dhp 365**, verified at [[1-SOURCES/Text/pi-dhammapada.md#^365]] (grounding: `parallel-pali`)
+- **Source:** [[bo-udanavarga#^p442]] · Pali parallel **Dhp 365**, verified at [[pi-dhammapada#^365]] (grounding: `parallel-pali`)
 - **Buddhavacana:** ✓ exact parallel to Dhp 365.
 - **Verbatim Tibetan (verified at `^p442`):**
 

@@ -24,7 +24,7 @@ Short line, **quoted in full**. Meaning: sharing the Dharma is the highest gener
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^354]]
+![[pi-dhammapada#^354]]
 
 ## Renderings (one short line each)
 

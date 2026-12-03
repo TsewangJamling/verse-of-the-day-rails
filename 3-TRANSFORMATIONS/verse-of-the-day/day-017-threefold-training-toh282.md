@@ -24,7 +24,7 @@ Rail: [[2-RAILS/Verses/toh-282]] · **own translation from the Degé Kangyur (Pu
 
 ## Source (Tibetan / Degé Kangyur — Public Domain)
 
-![[1-SOURCES/Text/bo-toh282.md#^p113]]
+![[bo-toh282#^p113]]
 
 ## Rendering (one self-contained sentence)
 

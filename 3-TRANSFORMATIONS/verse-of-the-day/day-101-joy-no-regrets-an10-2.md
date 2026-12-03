@@ -27,7 +27,7 @@ Short prose sentence, **quoted in full**. Meaning: joy is not something you have
 
 ## Source (Pali, Aṅguttara Nikāya)
 
-![[1-SOURCES/Text/pi-anguttara-nikaya.md#^an10-2-1-6]]
+![[pi-anguttara-nikaya#^an10-2-1-6]]
 
 > *Dhammatā esā, bhikkhave, yaṁ avippaṭisārissa pāmojjaṁ jāyati.* (`pi-anguttara-nikaya.md#^an10-2-1-6`)
 

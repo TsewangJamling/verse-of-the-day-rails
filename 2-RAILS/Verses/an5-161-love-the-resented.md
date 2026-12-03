@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text (Pali, Aṅguttara Nikāya — CC0)
-![[1-SOURCES/Text/pi-anguttara-nikaya.md#^an5-161-1-3]]
+![[pi-anguttara-nikaya#^an5-161-1-3]]
 
 **The shipped sentence, verbatim from that block:**
 > Yasmiṁ, bhikkhave, puggale āghāto jāyetha, mettā tasmiṁ puggale bhāvetabbā;

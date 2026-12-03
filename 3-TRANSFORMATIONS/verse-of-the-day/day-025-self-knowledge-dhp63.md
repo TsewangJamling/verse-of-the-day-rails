@@ -24,7 +24,7 @@ Short single verse, **translated in full**. Meaning: a fool who knows their own 
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^63]]
+![[pi-dhammapada#^63]]
 
 ## Renderings (one short line each)
 

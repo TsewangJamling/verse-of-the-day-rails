@@ -27,7 +27,7 @@ Short verse, **quoted in full** (opening portion, stopped at a clause boundary).
 
 ## Source (Pali, Dhammapada)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^76]]
+![[pi-dhammapada#^76]]
 
 > *Nidhīnaṁva pavattāraṁ, yaṁ passe vajjadassinaṁ; Niggayhavādiṁ medhāviṁ, tādisaṁ paṇḍitaṁ bhaje.* (`pi-dhammapada.md#^76`)
 

@@ -18,10 +18,10 @@ status: draft
 
 ## Source Text
 
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti47-3-1]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti47-3-2]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti47-3-3]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti47-3-4]]
+![[pi-itivuttaka#^iti47-3-1]]
+![[pi-itivuttaka#^iti47-3-2]]
+![[pi-itivuttaka#^iti47-3-3]]
+![[pi-itivuttaka#^iti47-3-4]]
 
 Verbatim, for reference while reading this rail:
 

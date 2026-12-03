@@ -24,7 +24,7 @@ Short single verse, **translated in full**. Meaning: as the wind cannot move a s
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^81]]
+![[pi-dhammapada#^81]]
 
 ## Renderings (one short line each)
 

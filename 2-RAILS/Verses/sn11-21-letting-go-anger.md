@@ -17,8 +17,8 @@ status: draft
 ---
 
 ## Source Text (Pali, Saṁyutta Nikāya — CC0)
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn11-21-3-1]]
-![[1-SOURCES/Text/pi-samyutta-nikaya.md#^sn11-21-3-2]]
+![[pi-samyutta-nikaya#^sn11-21-3-1]]
+![[pi-samyutta-nikaya#^sn11-21-3-2]]
 
 **The shipped couplet, verbatim from those blocks:**
 > Kodhaṁ chetvā sukhaṁ seti, / kodhaṁ chetvā na socati;

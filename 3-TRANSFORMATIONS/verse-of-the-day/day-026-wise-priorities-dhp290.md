@@ -24,7 +24,7 @@ Short single verse, **translated in full**. Meaning: if, by giving up a limited 
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^290]]
+![[pi-dhammapada#^290]]
 
 ## Renderings (one short line each)
 

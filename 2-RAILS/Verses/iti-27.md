@@ -15,7 +15,7 @@ status: draft
 ---
 
 ## Source Text
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti27-0]]
+![[pi-itivuttaka#^iti27-0]]
 
 ## Authoritative Renderings
 ### Bhikkhu Sujato — English (CC0)

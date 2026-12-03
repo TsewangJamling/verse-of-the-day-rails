@@ -27,10 +27,10 @@ Short verse, **quoted in full**. Meaning: peace does not wait on your circumstan
 
 ## Source (Pali, Itivuttaka)
 
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti86-4-1]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti86-4-2]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti86-4-3]]
-![[1-SOURCES/Text/pi-itivuttaka.md#^iti86-4-4]]
+![[pi-itivuttaka#^iti86-4-1]]
+![[pi-itivuttaka#^iti86-4-2]]
+![[pi-itivuttaka#^iti86-4-3]]
+![[pi-itivuttaka#^iti86-4-4]]
 
 > *Caraṁ vā yadi vā tiṭṭhaṁ, nisinno uda vā sayaṁ; Ajjhattaṁ samayaṁ cittaṁ, santimevādhigacchatī.* (`pi-itivuttaka.md#^iti86-4-1`–`^iti86-4-4`)
 

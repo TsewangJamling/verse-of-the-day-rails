@@ -26,7 +26,7 @@ Short verse, **quoted in full**. Meaning: goodness compounds, and the piling up 
 
 ## Source (Pali)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^118]]
+![[pi-dhammapada#^118]]
 
 ## Renderings (one short line each)
 

@@ -24,7 +24,7 @@ Short single verse, **translated in full** (no distillation). Meaning: a thousan
 
 ## Source (Pāli)
 
-![[1-SOURCES/Text/pi-dhammapada.md#^100]]
+![[pi-dhammapada#^100]]
 
 ## Renderings (one short line each)
 
