@@ -27,7 +27,10 @@ Chinese Mahayana sutras come first and must appear regularly: Diamond Sutra, Lot
 4. Same date rules as Theravada: same theme not within 4 days, different themes in a week.
 5. Only the used list `3-TRANSFORMATIONS/used.md` decides what is used (Mahayana: none before 4 Dec).
 
-## Source names (same scheme as Udanavarga-rails)
-- Candidates show the full Chinese title under the Source line and an empty `**Short name:**` line. Tenzin alone chooses the short Chinese name when he approves. Claude never picks it. It goes after `~` at the end of the Chinese verse with its block id, then the translations follow in blocks (`#### English`, `#### Traditional Chinese`, ...), each ending with a `~` source line.
-- **English:** the Sanskrit title in Latin transliteration (for example Vajracchedikā Prajñāpāramitā Sūtra). **Vietnamese:** the Vietnamese title in use (for example Kinh Kim Cang), flagged for Tenzin if unsure. **Traditional and Simplified Chinese:** the Chinese title itself, in 《 》. Add each confirmed form to a table here so later verses from the same sūtra copy it.
-- Look at `Udanavarga-rails/4-SYSTEM/Skills/tibetan-verse-translation/SKILL.md` for the pattern.
+## Source names (Theravada format, at the end of each verse)
+The Sanskrit-name and short-name scheme is for Vajrayana only. Mahayana follows the Theravada layout: the source name is the LAST line of every verse block, for the Chinese source and every translation, with the Taishō number.
+- Chinese source and Traditional Chinese: `《法句經》T210`; Simplified: `《法句经》T210`.
+- English: `Chinese Dharmapada (T210)`; Vietnamese: `Kinh Pháp Cú (T210)`.
+- Names in use: T210 Chinese Dharmapada / 《法句經》 / Kinh Pháp Cú; T235 Diamond Sūtra / 《金剛經》 / Kinh Kim Cang; T389 Sūtra of Bequeathed Teachings / 《佛遺教經》 / Kinh Di Giáo; T779 Sūtra on the Eight Realizations / 《八大人覺經》 / Kinh Bát Đại Nhân Giác. Flag any Vietnamese name you are unsure of.
+- Week note: the Week 1 file is the model layout (Chinese source, English, Traditional rewrite, Simplified, Vietnamese).
+- Same sūtra not twice in one week; if the pool runs out, at least 3 days apart.
