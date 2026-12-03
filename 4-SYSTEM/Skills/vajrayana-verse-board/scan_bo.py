@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Vajrayana scanner. Usage: python3 -I scan_bo.py <vault> [outdir]
 Finds 4-line stanzas (7, 9 or 11 syllables per line) in the Degé Kangyur files, marks those the Buddha speaks
-(lead-in says the Blessed One spoke these verses), drops verses already used, and writes bo_pool.json (all) and
+(lead-in says the Blessed One spoke or said these verses, with གསུངས or བཀའ་སྩལ), drops verses already used, and writes bo_pool.json (all) and
 bo_buddha.json (Buddha-spoken, unused) into outdir (default: current folder). Nothing in the vault is changed."""
 import re, json, os, sys, glob, collections
 V = sys.argv[1]; O = sys.argv[2] if len(sys.argv) > 2 else '.'
 D = V + "/1-SOURCES/Text/Tibetan Source Text/"
 LET = lambda s: re.sub(r'[^ཀ-ྼ]', '', s)
 def syl(s): return len([x for x in re.split(r'་', re.sub(r'[༄༅༈༑།\s]+', ' ', s).strip().replace(' ', '་')) if x])
-CUE = LET('བཅོམ་ལྡན་འདས་ཀྱིས་ཚིགས་སུ་བཅད་པ་འདི་དག་གསུངས')
+BUD = LET('བཅོམ་ལྡན་འདས'); SAID = (LET('གསུངས'), LET('བཀའ་སྩལ'))   # the Blessed One ... spoke / said
 # used verses: every Tibetan segment in used.md and the Vajrayana week files
 used = set()
 for f in [V + '/3-TRANSFORMATIONS/used.md'] + glob.glob(V + '/3-TRANSFORMATIONS/Vajrayana/Week *.md'):
@@ -34,7 +34,7 @@ for f in sorted(os.listdir(D)):
                     lead = ' '.join(segs[max(0, k - 6):k])[-300:]
                     bo = '། '.join(segs[k:k+4]) + '།།'
                     pool.append(dict(toh=tid, pid=pid, bo=bo, n=ns[i], first=(k == i), run=(j - i) // 4, lead=lead,
-                                     buddha=(k == i and CUE in LET(lead)),
+                                     buddha=(k == i and BUD in LET(lead[-200:]) and any(x in LET(lead)[-40:] for x in SAID)),
                                      used=any(LET(x) in used for x in segs[k:k+4])))
                 i = j
             else: i += 1

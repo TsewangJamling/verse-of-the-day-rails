@@ -33,3 +33,8 @@ Record of every change to the three verse-board skills (`theravada-verse-board`,
 - `scan_zh.py` and `scan_bo.py` now take the vault path (and an output folder) as arguments; no paths tied to one computer.
 - `scan_bo.py` has the Buddha-speaker filter and the used-verse filter built in (reads `used.md` and the Vajrayana Week files), so no outside files are needed.
 - Pools are regenerated on demand and not stored in the vault.
+
+**Wider scan and repeat rule (Mahayana and Vajrayana)**
+- Rule written in both skills: search the whole source text for a different sūtra first; if none is left, the same sūtra or theme may repeat in a week only with at least 3 days between, never back to back.
+- `scan_bo.py`: Buddha-speaker check widened to བཀའ་སྩལ as well as གསུངས (21 candidates became 374 before reading).
+- Mahayana skill notes that the Āgama files hold prose only, so Āgama candidates are single Buddha sentences.

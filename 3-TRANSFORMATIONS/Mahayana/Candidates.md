@@ -98,3 +98,46 @@ The highest of all victories.
 Know, then, that the whole world is impermanent.
 Every meeting ends in parting.
 Do not be burdened with grief.
+
+## Candidate · 增壹阿含經 Ekottarika Āgama T125 · Effort
+**Source:** Chinese Canon › 增壹阿含經 Ekottarika Āgama T125 · CBETA `pT02p0583a1102`
+
+**Chinese (source)**
+諸煩惱之法，當念斷除；不煩惱之法，當念修行。
+
+**English** (own draft from the Chinese)
+Let go of the states that bring affliction.
+Cultivate the states that are free of affliction.
+
+## Candidate · 長阿含經 Dīrgha Āgama T1 · Dhamma & Teachers
+**Source:** Chinese Canon › 長阿含經 Dīrgha Āgama T1 · CBETA `pT01p0049b0401`
+
+**Chinese (source)**
+吾所說法，微妙第一，為滅不善，增益善法。
+
+**English** (own draft from the Chinese)
+The Dharma I teach is subtle and supreme.
+It ends what is unwholesome
+and increases what is wholesome.
+
+## Candidate · 妙法蓮華經 Lotus Sūtra T262 · Faith & Refuge
+**Source:** Chinese Canon › 妙法蓮華經 Lotus Sūtra T262 · CBETA `lgT09p0041a2001`
+
+**Chinese (source)**
+我今安慰汝，勿得懷疑懼，佛無不實語，智慧不可量。
+
+**English** (own draft from the Chinese)
+I now reassure you: hold no doubt or fear.
+The Buddha never speaks falsely,
+and his wisdom is beyond measure.
+
+## Candidate · 妙法蓮華經 Lotus Sūtra T262 · Generosity
+**Source:** Chinese Canon › 妙法蓮華經 Lotus Sūtra T262 · CBETA `lgT09p0037b1901`
+
+**Chinese (source)**
+菩薩則以，無所畏心，不懷悕望，而為說法。
+
+**English** (own draft from the Chinese)
+Bodhisattvas teach the Dharma
+with fearless minds,
+expecting nothing in return.

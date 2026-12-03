@@ -33,7 +33,8 @@ The Sanskrit-name and short-name scheme is for Vajrayana only. Mahayana follows 
 - English: `Dharmapada T210`; Vietnamese: `Kinh Pháp Cú T210`.
 - Names in use: T210 Dharmapada / 《法句經》 / Kinh Pháp Cú; T235 Diamond Sūtra / 《金剛經》 / Kinh Kim Cang; T389 Sūtra of Bequeathed Teachings / 《佛遺教經》 / Kinh Di Giáo; T779 Sūtra on the Eight Realizations / 《八大人覺經》 / Kinh Bát Đại Nhân Giác. Flag any Vietnamese name you are unsure of.
 - Week note: the Week 1 file is the model layout (Chinese source, English, Traditional rewrite, Simplified, Vietnamese).
-- Same sūtra not twice in one week; if the pool runs out, at least 3 days apart.
+- Same sūtra not twice in one week, and the same theme not twice in one week, in the candidate list as well as in the Week card. Search the whole source text for a different sūtra first (Chinese Mahayana sūtras, Dharmapada, Āgamas, Lotus). Only if no other sūtra is left may one repeat, with at least 3 days between the two verses (for example Day 1 and Day 4 or later), never back to back.
+- Scope note: the Āgama files hold prose only (their verses are not in the CBETA import), so Āgama candidates are single self-contained Buddha sentences. Lotus gāthās spoken by the Buddha (`爾時世尊欲重宣此義，而說偈言`) are good sources; check the lead-in so the speaker is the Buddha, not Mañjuśrī, Śāriputra or others.
 
 ## Week names
 Weeks are named `Week <number> (<Mon> <YYYY>)`: Week 49 (Dec 2026) = 4 to 8 Dec 2026, then Week 50 (Dec 2026), and so on. A week spanning two months takes the month with more of its days; across two years, the year with more of its days, and the number restarts at 1.
