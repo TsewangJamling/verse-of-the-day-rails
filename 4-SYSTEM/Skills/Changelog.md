@@ -28,3 +28,8 @@ Record of every change to the three verse-board skills (`theravada-verse-board`,
 - English source name = the Sanskrit equivalent of the short Tibetan name in "X sūtra" style (for example Samādhirāja sūtra), plain text, no links. Other languages transliterate it into their script; Chinese uses the canonical title.
 - Verses may be ཚིགས་བཅད། or ཚིགས་ལྷུག, with 4, 5 or 6 lines (more than 6 is too long). Candidates keep the source punctuation; only in the Week card, after approval, a ཚིགས་བཅད། stanza gets a double shad `།།` at the end of every line.
 - Traditional Chinese: one line per Tibetan line (usually five characters each).
+
+**Portable skills (anyone can run them)**
+- `scan_zh.py` and `scan_bo.py` now take the vault path (and an output folder) as arguments; no paths tied to one computer.
+- `scan_bo.py` has the Buddha-speaker filter and the used-verse filter built in (reads `used.md` and the Vajrayana Week files), so no outside files are needed.
+- Pools are regenerated on demand and not stored in the vault.

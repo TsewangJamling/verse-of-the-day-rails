@@ -21,7 +21,7 @@ Chinese Mahayana sutras come first and must appear regularly: Diamond Sutra, Lot
 - Verified verbatim in the source file. Never write Chinese from memory.
 
 ## Routine
-1. Propose: scan with `scan_zh.py` (4-clause verses and sentences), screen by the criteria, show the best 8 to 10 in `Candidates.md` under **To decide**, each with Chinese source and an own English draft. Put rejected finds in `Units/skip.txt`.
+1. Propose: run `python3 -I scan_zh.py <vault> <outdir>` from this skill's folder (writes `zh_pool.json`: 4-clause verses and sentences; the pool is regenerated each time, never stored; check the speaker from each `lead` line), screen by the criteria, show the best 8 to 10 in `Candidates.md` under **To decide**, each with Chinese source and an own English draft. Put rejected finds in `Units/skip.txt`.
 2. The person marks each: `> Approved`, `> On hold`, `> Rejected`.
 3. On update: move approved ones up, write the modern Traditional rewrite, English, Simplified and Vietnamese (each at most 350 characters), and build the Week note (Wednesday to Tuesday; first set 4 to 8 Dec 2026 = `Week 49 (Dec 2026).md`) with dates. After a week is built, prepare the next week's candidates automatically.
 4. Same date rules as Theravada: same theme not within 4 days, different themes in a week.

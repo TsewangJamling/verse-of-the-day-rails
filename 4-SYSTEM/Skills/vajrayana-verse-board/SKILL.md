@@ -21,7 +21,7 @@ Mix many Toh sutras (`bo-toh<N>.md`), not only the Udanavarga (`bo-udanavarga.md
 - Verified verbatim in the source file.
 
 ## Routine
-1. Propose: scan with `scan_bo.py`, filter used verses and non-Buddha speakers, screen by the criteria, show the best 7 to 10 in `Candidates.md`.
+1. Propose: run `python3 -I scan_bo.py <vault> <outdir>` from this skill's folder (it finds 4-line stanzas, keeps the Buddha-spoken ones, drops verses listed in `3-TRANSFORMATIONS/used.md` and the Vajrayana Week files, and writes `bo_buddha.json`; the pool is regenerated each time, never stored), then screen by the criteria: it must stand alone, with no reference back to earlier text, show the best 7 to 10 in `Candidates.md`.
 2. The person marks each: `> Approved`, `> On hold`, `> Rejected`.
 3. On update: move approved ones up, write the translations (each at most 350 characters), build the Week note (Wednesday to Tuesday; first set 4 to 8 Dec 2026 = `Week 49 (Dec 2026).md`) with dates. Prepare the next week's candidates automatically.
 4. Date rules as Theravada: same theme not within 4 days, different themes in a week.

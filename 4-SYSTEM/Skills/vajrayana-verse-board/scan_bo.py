@@ -1,29 +1,45 @@
-import re,json,os,sys
-D=sys.argv[1]+"/1-SOURCES/Text/Tibetan Source Text/"
-def syl(s): return len([x for x in re.split(r'་',re.sub(r'[༄༅༈༑།\s]+',' ',s).strip().replace(' ','་')) if x])
-out=[]
+#!/usr/bin/env python3
+"""Vajrayana scanner. Usage: python3 -I scan_bo.py <vault> [outdir]
+Finds 4-line stanzas (7, 9 or 11 syllables per line) in the Degé Kangyur files, marks those the Buddha speaks
+(lead-in says the Blessed One spoke these verses), drops verses already used, and writes bo_pool.json (all) and
+bo_buddha.json (Buddha-spoken, unused) into outdir (default: current folder). Nothing in the vault is changed."""
+import re, json, os, sys, glob, collections
+V = sys.argv[1]; O = sys.argv[2] if len(sys.argv) > 2 else '.'
+D = V + "/1-SOURCES/Text/Tibetan Source Text/"
+LET = lambda s: re.sub(r'[^ཀ-ྼ]', '', s)
+def syl(s): return len([x for x in re.split(r'་', re.sub(r'[༄༅༈༑།\s]+', ' ', s).strip().replace(' ', '་')) if x])
+CUE = LET('བཅོམ་ལྡན་འདས་ཀྱིས་ཚིགས་སུ་བཅད་པ་འདི་དག་གསུངས')
+# used verses: every Tibetan segment in used.md and the Vajrayana week files
+used = set()
+for f in [V + '/3-TRANSFORMATIONS/used.md'] + glob.glob(V + '/3-TRANSFORMATIONS/Vajrayana/Week *.md'):
+    if os.path.exists(f):
+        for seg in re.split(r'[།\n|]', open(f, encoding='utf-8').read()):
+            k = LET(seg)
+            if len(k) >= 12: used.add(k)
+pool = []
 for f in sorted(os.listdir(D)):
     if not f.startswith('bo-toh'): continue
-    tid=f[6:-3]; sec=''
-    for l in open(D+f,encoding='utf-8'):
-        if l.startswith('#'): sec=l.strip('# \n'); continue
-        m=re.search(r'\s*\^(\S+)\s*$',l)
-        if not m: continue
-        pid=m.group(1); t=l[:m.start()].strip()
-        segs=[s.strip() for s in re.split(r'།',t)]
-        segs=[s for s in segs if s]
-        ns=[syl(s) for s in segs]
-        i=0
-        while i<len(segs)-3:
-            if ns[i] in (7,9,11) and ns[i]==ns[i+1]==ns[i+2]==ns[i+3]:
-                j=i+4
-                while j<len(segs) and ns[j]==ns[i]: j+=1
-                q=j-i
-                if q%4==0 or True:
-                    for k in range(i,j-3,4):
-                        out.append(dict(toh=tid,pid=pid,bo='། '.join(segs[k:k+4])+'།།',n=ns[i],ctx=' '.join(segs[max(0,k-2):k])[-80:]))
-                i=j
-            else: i+=1
-json.dump(out,open('bo_pool.json','w'),ensure_ascii=False)
-import collections
-print(len(out),collections.Counter(o['toh'] for o in out).most_common(8))
+    tid = f[6:-3]
+    for l in open(D + f, encoding='utf-8'):
+        m = re.search(r'\s*\^(\S+)\s*$', l)
+        if l.startswith('#') or not m: continue
+        pid = m.group(1); t = l[:m.start()].strip()
+        segs = [s.strip() for s in t.split('།') if s.strip()]
+        ns = [syl(s) for s in segs]; i = 0
+        while i < len(segs) - 3:
+            if ns[i] in (7, 9, 11) and ns[i] == ns[i+1] == ns[i+2] == ns[i+3]:
+                j = i + 4
+                while j < len(segs) and ns[j] == ns[i]: j += 1
+                for k in range(i, j - 3, 4):
+                    lead = ' '.join(segs[max(0, k - 6):k])[-300:]
+                    bo = '། '.join(segs[k:k+4]) + '།།'
+                    pool.append(dict(toh=tid, pid=pid, bo=bo, n=ns[i], first=(k == i), run=(j - i) // 4, lead=lead,
+                                     buddha=(k == i and CUE in LET(lead)),
+                                     used=any(LET(x) in used for x in segs[k:k+4])))
+                i = j
+            else: i += 1
+os.makedirs(O, exist_ok=True)
+json.dump(pool, open(O + '/bo_pool.json', 'w', encoding='utf-8'), ensure_ascii=False)
+good = [p for p in pool if p['buddha'] and not p['used']]
+json.dump(good, open(O + '/bo_buddha.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+print(len(pool), 'stanzas;', len(good), 'Buddha-spoken and unused;', collections.Counter(p['toh'] for p in good).most_common(10))
