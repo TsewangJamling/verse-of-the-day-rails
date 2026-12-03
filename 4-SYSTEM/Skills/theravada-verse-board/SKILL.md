@@ -11,7 +11,7 @@ One Pali verse a day, taken from every Pali text in `1-SOURCES/Text/Pali Source 
 
 ## Where things are
 - `3-TRANSFORMATIONS/Theravada/Candidates.md`: the one file Tenzin works in. Section **Approved** (ready for a week) and **To decide**.
-- `3-TRANSFORMATIONS/Theravada/Week N.md`: built by the script, with dates. Week 1 = 4 to 8 Dec 2026; later weeks run Wednesday to Tuesday.
+- `3-TRANSFORMATIONS/Theravada/Week N (Mon YYYY).md`, e.g. `Week 49 (Dec 2026).md` = 4 to 8 Dec 2026: built by the script, with dates; later weeks run Wednesday to Tuesday.
 - `3-TRANSFORMATIONS/Theravada/Units/`: `pool.json` (every verse found by the scanner), `used.txt` (verses already used, never propose), `Board.md` (calendar, kept by the script), `Rejected.md`.
 - `3-TRANSFORMATIONS/Theravada/On Hold/Units.md`: verses on hold.
 - `3-TRANSFORMATIONS/used.md`: the human-readable used list for all three traditions.
@@ -22,7 +22,7 @@ One Pali verse a day, taken from every Pali text in `1-SOURCES/Text/Pali Source 
 1. **Ask for the next week.** Run `python3 -I build_board.py <Theravada/Units> --propose`. It adds about 8 to 10 candidates to **To decide**, spread across the eight texts, no same theme near a dated day, nothing in `used.txt`.
    - Then read each proposed verse in `pool.json` and fix problems before showing it: check the Buddha is the speaker (see the ⚠ line), drop fragments, and correct the Theme line if the keyword theme is wrong.
 2. **Tenzin marks each candidate** under its heading: `> Approved`, `> On hold` or `> Rejected`.
-3. **Ask to update.** Run the script again. Approved verses move to **Approved**. Translate each new approved verse into the nine languages (see below) and run it with `--fill FILE.json`. When there are enough approved and translated verses for the next week (5 for Week 1, 7 after), it builds `Week N.md` with dates.
+3. **Ask to update.** Run the script again. Approved verses move to **Approved**. Translate each new approved verse into the nine languages (see below) and run it with `--fill FILE.json`. When there are enough approved and translated verses for the next week (5 for the first week, 7 after), it builds the next Week note with dates.
    - Rejecting or holding a dated verse in a Week note frees its day; the next update refills it from Approved.
    - A typed `Published on DD/MM/YYYY` is kept as the verse's date.
 
@@ -48,3 +48,6 @@ Mahayana (Chinese source) and Vajrayana (Tibetan source) get their own skills on
 
 ## Source name placement
 In every Week note the source name (e.g. `Dīgha Nikāya 31:4`, in each language's script) is the LAST line of each verse block, for the Pali and every translation, never above the verse.
+
+## Week names
+Weeks are named `Week <number> (<Mon> <YYYY>)`. 4 to 8 Dec 2026 is Week 49 (Dec 2026), the next is Week 50 (Dec 2026), and so on. A week that spans two months takes the month with more of its days; across two years, the year with more of its days, and the number restarts at 1. The script does this (`wlabel`).

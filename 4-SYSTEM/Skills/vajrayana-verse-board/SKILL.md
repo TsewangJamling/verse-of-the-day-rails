@@ -23,7 +23,7 @@ Mix many Toh sutras (`bo-toh<N>.md`), not only the Udanavarga (`bo-udanavarga.md
 ## Routine
 1. Propose: scan with `scan_bo.py`, filter used verses and non-Buddha speakers, screen by the criteria, show the best 7 to 10 in `Candidates.md`.
 2. The person marks each: `> Approved`, `> On hold`, `> Rejected`.
-3. On update: move approved ones up, write the translations (each at most 350 characters), build `Week N.md` (Wednesday to Tuesday; first set 4 to 8 Dec 2026) with dates. Prepare the next week's candidates automatically.
+3. On update: move approved ones up, write the translations (each at most 350 characters), build the Week note (Wednesday to Tuesday; first set 4 to 8 Dec 2026 = `Week 49 (Dec 2026).md`) with dates. Prepare the next week's candidates automatically.
 4. Date rules as Theravada: same theme not within 4 days, different themes in a week.
 
 ## Source names (same scheme as Udanavarga-rails)
@@ -53,3 +53,6 @@ Layout under each approved day, exactly like the Udanavarga cards:
 4. Every language at most 350 characters (spaces and punctuation counted, line breaks as one space), the Tibetan source included.
 5. Order: English, Hindi, Nepali, Traditional Chinese, Simplified Chinese, Russian. Notes go in chat, not in the file. Never touch the Tibetan text, ids, dates or approval lines.
 - Punctuation: in `Candidates.md` keep the Tibetan exactly as in the source. Only after Tenzin approves a verse, in the Week card, a ཚིགས་བཅད། stanza (equal-length lines) gets a double shad `།།` at the end of every line. Do not do this for ཚིགས་ལྷུག verses.
+
+## Week names
+Weeks are named `Week <number> (<Mon> <YYYY>)`: Week 49 (Dec 2026) = 4 to 8 Dec 2026, then Week 50 (Dec 2026), and so on. A week spanning two months takes the month with more of its days; across two years, the year with more of its days, and the number restarts at 1.

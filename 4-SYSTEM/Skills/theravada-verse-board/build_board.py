@@ -19,7 +19,7 @@ themes in a week, near-identical wording 14 days apart, and writes VOD/Week N.md
 A date typed by the user (Published on DD/MM/YYYY) in a Week note is kept.
 Length rule: a translation is at most 350 characters.
 """
-import re, os, sys, glob, random, collections, datetime, json
+import re, os, sys, glob, random, collections, datetime, json, calendar
 
 A = sys.argv
 folder = A[1].rstrip("/\\")
@@ -63,6 +63,20 @@ def week_days(k):
     a = 1 if k == 1 else FIRST_LEN + 1 + 7 * (k - 2)
     return a, (FIRST_LEN if k == 1 else a + 6)
 def dshort(d): x = day_date(d); return f"{x.day} {x.strftime('%b %Y')}"
+# Week names: Week 49 (Dec 2026) for 4-8 Dec 2026, then 50, 51 ... The month and the year are those of the majority of the
+# week's days; the number goes up by one each week and restarts at 1 when the majority year changes.
+FIRST_WEEK_NO = 49
+def _maj(k):
+    a, b = week_days(k); ds = [day_date(d) for d in range(a, b + 1)]
+    ym = collections.Counter((x.year, x.month) for x in ds); yr = collections.Counter(x.year for x in ds)
+    y = max(yr, key=lambda t: (yr[t], t)); m = max((t for t in ym if t[0] == y), key=lambda t: (ym[t], t))[1]
+    return y, m
+def wlabel(k):
+    n, py = FIRST_WEEK_NO, _maj(1)[0]
+    for i in range(2, k + 1):
+        y = _maj(i)[0]; n = 1 if y != py else n + 1; py = y
+    y, m = _maj(k); return f"Week {n} ({calendar.month_abbr[m]} {y})"
+_WK = re.compile(r"Week \d+ \([A-Z][a-z]{2} \d{4}\)\.md$")
 def dlong(d): x = day_date(d); return f"{x.strftime('%a')} {x.day} {x.strftime('%b %Y')}"
 def display(uid):
     m = re.match(r"([a-z]+)(.*)", uid); return f"{NAMES.get(m.group(1), m.group(1))} {m.group(2)}"
@@ -159,8 +173,8 @@ def read_entries(path):
     return out
 
 # ---------- read Week notes and Candidates.md ----------
-def wnum(p): return int(re.search(r"Week (\d+)", os.path.basename(p)).group(1))
-files = sorted(glob.glob(os.path.join(vod, "Week *.md")), key=wnum)
+def wnum(p): return next(k for k in range(1, 400) if wlabel(k) + ".md" == os.path.basename(p))
+files = sorted((p for p in glob.glob(os.path.join(vod, "Week *.md")) if _WK.search(os.path.basename(p))), key=wnum)
 items = collections.OrderedDict()         # uid -> dict(blk, state: dated|bank|cand, date)
 rej_new, hold_new = collections.OrderedDict(), collections.OrderedDict()
 def take(path, section):
@@ -287,7 +301,7 @@ if "--propose" in A:
 def heading_rest(blk): return HEAD.match(blk).group(2)
 def week_header(k):
     a, b = week_days(k)
-    return (f"# Week {k} · {dshort(a)} to {dshort(b)}\n\n"
+    return (f"# {wlabel(k)} · {dshort(a)} to {dshort(b)}\n\n"
             "Calendar week (Wednesday to Tuesday), built from the approved verses in Candidates.md. To swap a verse out, "
             "type `> On hold` or `> Rejected` under its heading and ask Claude to update; the free day is refilled. "
             "Pali and English are from the repo; the other languages are Claude drafts to be checked by a "
@@ -316,7 +330,7 @@ written = []
 for k in sorted(set(dated) | {wnum(p) for p in files}):
     ds = sorted(dated.get(k, []))
     text = week_header(k) + ("\n" + "\n\n".join(b for _, _, b in ds) + "\n" if ds else "\nNo verses scheduled for this week yet.\n")
-    path = os.path.join(vod, f"Week {k}.md")
+    path = os.path.join(vod, f"{wlabel(k)}.md")
     if not os.path.exists(path) or read(path) != text: write(path, text); written.append(os.path.basename(path))
 ctext = ("# Candidates\n\nVerses for the coming weeks. Under **To decide**, type `> Approved`, `> On hold` or `> Rejected` below a "
          "heading and ask Claude to update. Approved verses move up to **Approved**, get translated into the nine other languages, "
@@ -349,12 +363,12 @@ out = ["---", "title: Theravada calendar", "---", "", "# Theravada: verse of the
 last = None
 for d in sorted(occ):
     if week_of(d) != last:
-        a, b = week_days(week_of(d)); out += ([""] if last else []) + [f"### Week {week_of(d)} · {dshort(a)} to {dshort(b)}", ""]; last = week_of(d)
+        a, b = week_days(week_of(d)); out += ([""] if last else []) + [f"### {wlabel(week_of(d))} · {dshort(a)} to {dshort(b)}", ""]; last = week_of(d)
     u = occ[d]
     out.append(f"- {dlong(d)} · Day {d} · {display(u)} · {units[u]['theme']}" + ("" if tr_of(u) else " · ⏳ to translate"))
 out += ["", "## Open days", ""]
 for k in range(week_of(first_day), week_of(first_day) + 4):
-    od3 = open_days(k); out.append(f"- Week {k}: " + (", ".join(dshort(d)[:-5] for d in od3) if od3 else "full"))
+    od3 = open_days(k); out.append(f"- {wlabel(k)}: " + (", ".join(dshort(d)[:-5] for d in od3) if od3 else "full"))
 out += ["", f"## Approved, waiting for a week ({len(bank)})", ""] + \
        [f"- {display(u)} · {units[u]['theme']}" + ("" if tr_of(u) else " · ⏳ to translate") for u, _ in bank]
 out += ["", f"## To decide ({len(cand)})", ""] + [f"- {display(u)} · {units[u]['theme']}" for u, _ in cand]
@@ -367,10 +381,10 @@ write(BOARD, "\n".join(out) + "\n")
 print(f"{len(occ)} verses dated, {len(bank)} approved waiting, {len(cand)} to decide, {len(rej_new)} newly rejected, "
       f"{len(hold_new)} newly on hold, {len(released)} released, {len(proposed)} proposed")
 if placed:
-    print(f"built Week {week_of(placed[0][1])}:")
+    print(f"built {wlabel(week_of(placed[0][1]))}:")
     for u, d, lv in sorted(placed, key=lambda x: x[1]):
         print(f"  {dlong(d)} -> {display(u)}" + ("" if lv == 0 else f"  (rule relaxed, level {lv})"))
-if shortfall: print(f"Week {shortfall[0]} needs {shortfall[1]} approved and translated verses, has {shortfall[2]}")
+if shortfall: print(f"{wlabel(shortfall[0])} needs {shortfall[1]} approved and translated verses, has {shortfall[2]}")
 print("Files written:", ", ".join(written) or "none")
 print("to translate:", [display(u) for u in items if items[u]["state"] in ("bank", "dated") and not tr_of(u)] or "none")
 if proposed: print("proposed:", [display(u) for u in proposed])

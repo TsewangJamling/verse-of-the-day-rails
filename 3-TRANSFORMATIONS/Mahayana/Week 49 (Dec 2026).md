@@ -1,4 +1,4 @@
-# Week 1 · 4 Dec 2026 to 8 Dec 2026
+# Week 49 (Dec 2026) · 4 Dec 2026 to 8 Dec 2026
 
 Calendar week (Wednesday to Tuesday), built from the approved verses in Candidates.md. To swap a verse out, type `> On hold` or `> Rejected` under its heading and ask Claude to update. The Chinese source is from CBETA; the modern Traditional Chinese, English, Simplified Chinese and Vietnamese are Claude drafts to be checked by a fluent reader. Every language is at most 350 characters.
 

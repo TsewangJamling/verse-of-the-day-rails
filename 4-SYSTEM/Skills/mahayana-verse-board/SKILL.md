@@ -23,7 +23,7 @@ Chinese Mahayana sutras come first and must appear regularly: Diamond Sutra, Lot
 ## Routine
 1. Propose: scan with `scan_zh.py` (4-clause verses and sentences), screen by the criteria, show the best 8 to 10 in `Candidates.md` under **To decide**, each with Chinese source and an own English draft. Put rejected finds in `Units/skip.txt`.
 2. The person marks each: `> Approved`, `> On hold`, `> Rejected`.
-3. On update: move approved ones up, write the modern Traditional rewrite, English, Simplified and Vietnamese (each at most 350 characters), and build `Week N.md` (Wednesday to Tuesday; first set 4 to 8 Dec 2026) with dates. After a week is built, prepare the next week's candidates automatically.
+3. On update: move approved ones up, write the modern Traditional rewrite, English, Simplified and Vietnamese (each at most 350 characters), and build the Week note (Wednesday to Tuesday; first set 4 to 8 Dec 2026 = `Week 49 (Dec 2026).md`) with dates. After a week is built, prepare the next week's candidates automatically.
 4. Same date rules as Theravada: same theme not within 4 days, different themes in a week.
 5. Only the used list `3-TRANSFORMATIONS/used.md` decides what is used (Mahayana: none before 4 Dec).
 
@@ -34,3 +34,6 @@ The Sanskrit-name and short-name scheme is for Vajrayana only. Mahayana follows 
 - Names in use: T210 Chinese Dharmapada / 《法句經》 / Kinh Pháp Cú; T235 Diamond Sūtra / 《金剛經》 / Kinh Kim Cang; T389 Sūtra of Bequeathed Teachings / 《佛遺教經》 / Kinh Di Giáo; T779 Sūtra on the Eight Realizations / 《八大人覺經》 / Kinh Bát Đại Nhân Giác. Flag any Vietnamese name you are unsure of.
 - Week note: the Week 1 file is the model layout (Chinese source, English, Traditional rewrite, Simplified, Vietnamese).
 - Same sūtra not twice in one week; if the pool runs out, at least 3 days apart.
+
+## Week names
+Weeks are named `Week <number> (<Mon> <YYYY>)`: Week 49 (Dec 2026) = 4 to 8 Dec 2026, then Week 50 (Dec 2026), and so on. A week spanning two months takes the month with more of its days; across two years, the year with more of its days, and the number restarts at 1.
