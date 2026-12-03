@@ -26,3 +26,8 @@ Chinese Mahayana sutras come first and must appear regularly: Diamond Sutra, Lot
 3. On update: move approved ones up, write the modern Traditional rewrite, English, Simplified and Vietnamese (each at most 350 characters), and build `Week N.md` (Wednesday to Tuesday; first set 4 to 8 Dec 2026) with dates. After a week is built, prepare the next week's candidates automatically.
 4. Same date rules as Theravada: same theme not within 4 days, different themes in a week.
 5. Only the used list `3-TRANSFORMATIONS/used.md` decides what is used (Mahayana: none before 4 Dec).
+
+## Source names (same scheme as Udanavarga-rails)
+- Candidates show the full Chinese title under the Source line and an empty `**Short name:**` line. Tenzin alone chooses the short Chinese name when he approves. Claude never picks it. It goes after `~` at the end of the Chinese verse with its block id, then the translations follow in blocks (`#### English`, `#### Traditional Chinese`, ...), each ending with a `~` source line.
+- **English:** the Sanskrit title in Latin transliteration (for example Vajracchedikā Prajñāpāramitā Sūtra). **Vietnamese:** the Vietnamese title in use (for example Kinh Kim Cang), flagged for Tenzin if unsure. **Traditional and Simplified Chinese:** the Chinese title itself, in 《 》. Add each confirmed form to a table here so later verses from the same sūtra copy it.
+- Look at `Udanavarga-rails/4-SYSTEM/Skills/tibetan-verse-translation/SKILL.md` for the pattern.
