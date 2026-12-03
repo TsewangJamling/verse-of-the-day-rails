@@ -26,7 +26,7 @@ and no fear will ever come to you.
 ## Candidate · Toh 160 The Questions of Brahmaviśeṣacinti · Learning
 **Source:** Tibetan Kangyur (Degé) › Toh 160 · folio `p185` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་ཚངས་པ་ཁྱད་པར་སེམས་ཀྱིས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-
+> Approved
 **Tibetan (source)**
 ཇི་ལྟར་ཆོག་མི་ཤེས་པར་ཆུ་ཆེན་གཏེར། འབབ་ཆུ་ཐམས་ཅད་ཀུན་གྱི་ཆུ་ཚོལ་བ། དེ་བཞིན་དེ་རྣམས་འདི་ལ་ཆོས་ཚོལ་ཀྱང་། རྟག་པར་ཆོས་ཀྱིས་ཆོག་པར་འགྱུར་བ་མེད།།
 
@@ -39,7 +39,7 @@ are never satisfied with the Dharma.
 ## Candidate · Toh 152 The Questions of Sāgaramati · Virtue & Conduct
 **Source:** Tibetan Kangyur (Degé) › Toh 152 · folio `p25` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་བློ་གྲོས་རྒྱ་མཚོས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-
+> Approved
 **Tibetan (source)**
 ལུས་དང་ངག་རྣམས་དང་ནི་ཡིད་བསྡམས་ཤིང་། རྣམ་པར་དག་པའི་ལས་ལམ་བཅུ་ལ་སློབ། བྱམས་པས་སེམས་ཅན་ཀུན་ལ་ཡང་དག་ལྟ། འདི་ནི་ཐམས་ཅད་མཁྱེན་པར་སེམས་སྦྱོང་ཡིན།།
 ~བློ་གྲོས་རྒྱ་མཚོས་ཞུས་པའི་མདོ།
@@ -54,7 +54,7 @@ This is how the mind of omniscience is refined.
 ## Candidate · Toh 207 The Strength of the Elephant · Wisdom
 **Source:** Tibetan Kangyur (Degé) › Toh 207 · folio `p211` · spoken by the Buddha
 **Tibetan title:** གླང་པོའི་རྩལ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-
+> Approved
 **Tibetan (source)**
 ཐམས་ཅད་མཁྱེན་པ་བླ་མེད་པའི། སངས་རྒྱས་ཡེ་ཤེས་ཐོབ་འདོད་པས། ཆོས་རྣམས་གང་ཡང་མི་གཟུང་ཞིང་། ཆོས་རྣམས་གང་ཡང་མི་འདོར་རོ།།
 ~གླང་པོའི་རྩལ་གྱི་མདོ།
@@ -69,7 +69,7 @@ and reject no phenomena at all.
 ## Candidate · Toh 156 The Questions of Anavatapta · Heedfulness
 **Source:** Tibetan Kangyur (Degé) › Toh 156 · folio `p462` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་ཀླུའི་རྒྱལ་པོ་མ་དྲོས་པས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-
+> Approved
 **Tibetan (source)**
 བྱང་ཆུབ་སེམས་དཔའ་མཁས་པ་གང་དག་ཅིག། སངས་རྒྱས་བྱང་ཆུབ་རྗེས་སུ་ཐོབ་འདོད་པ། དེས་ནི་བག་མེད་སྤྱོད་པ་རྣམ་སྤངས་ནས། རྟག་ཏུ་བག་ཡོད་པ་ལ་བརྩོན་འགྲུས་བྱ།།
 ~ཀླུའི་རྒྱལ་པོ་མ་དྲོས་པས་ཞུས་པའི་མདོ།
@@ -84,7 +84,7 @@ and always apply themselves with care.
 ## Candidate · Toh 56 The Bodhisattva Piṭaka · Friends & Company
 **Source:** Tibetan Kangyur (Degé) › Toh 56 · folio `p132` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་བྱང་ཆུབ་སེམས་དཔའི་སྡེ་སྣོད་ཅེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-
+> Approved
 **Tibetan (source)**
 ཇི་ལྟར་གྲོགས་པོ་བསྟེན་པ་དང་། ཇི་ལྟར་ཉེ་བར་བསྟེན་པ་ལྟར། དེ་དག་ཡང་དང་ཡང་བསྙེན་པས། དེ་ཡང་དེ་དང་འདྲ་བར་འགྱུར།།
 ~བྱང་ཆུབ་སེམས་དཔའི་སྡེ་སྣོད་ཀྱི་མདོ།
@@ -99,7 +99,7 @@ one becomes just like them.
 ## Candidate · Toh 127 The King of Samādhis · Dharma & Teachers
 **Source:** Tibetan Kangyur (Degé) › Toh 127 · folio `p340` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་ཆོས་ཐམས་ཅད་ཀྱི་རང་བཞིན་མཉམ་པ་ཉིད་རྣམ་པར་སྤྲོས་པ་ཏིང་ངེ་འཛིན་གྱི་རྒྱལ་པོ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-
+> Approved
 **Tibetan (source)**
 སངས་རྒྱས་ཆོས་ནི་རྒྱ་ཆེ་སྟེ། ཚུལ་ཡང་རྒྱ་ཆེར་བསྟན་པ་ཡིན། ཆོས་རྣམས་རྒྱ་ཆེར་བསྟན་པས་ན། ཡོན་ཏན་རྒྱ་ཆེན་ཐོབ་པར་འགྱུར།།
 ~ཏིང་ངེ་འཛིན་གྱི་རྒྱལ་པོའི་མདོ།
