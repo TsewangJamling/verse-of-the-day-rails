@@ -23,20 +23,18 @@ Do not look down on any being,
 and no fear will ever come to you.
 ~Daśadigandhakāravidhvaṃsana sūtra
 
-## Candidate · Toh 269 Dispelling the Darkness of the Ten Directions · Emptiness
-**Source:** Tibetan Kangyur (Degé) › Toh 269 · folio `p18` · spoken by the Buddha
-**Tibetan title:** འཕགས་པ་ཕྱོགས་བཅུའི་མུན་པ་རྣམ་པར་སེལ་བ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
+## Candidate · Toh 160 The Questions of Brahmaviśeṣacinti · Learning
+**Source:** Tibetan Kangyur (Degé) › Toh 160 · folio `p185` · spoken by the Buddha
+**Tibetan title:** འཕགས་པ་ཚངས་པ་ཁྱད་པར་སེམས་ཀྱིས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
 
 **Tibetan (source)**
-ཆོས་འགའ་སྐྱེས་པ་ཡོད་མིན་ཞིང་། འགའ་ཡང་འགག་པར་མི་འགྱུར་ཏེ། གང་གིས་ཆོས་རྣམས་དེ་ལྟར་ཤེས། དེ་ལ་འཇིགས་པ་ཅི་ཡང་མེད།།
-~ཕྱོགས་བཅུའི་མུན་པ་རྣམ་པར་སེལ་བའི་མདོ།
+ཇི་ལྟར་ཆོག་མི་ཤེས་པར་ཆུ་ཆེན་གཏེར། འབབ་ཆུ་ཐམས་ཅད་ཀུན་གྱི་ཆུ་ཚོལ་བ། དེ་བཞིན་དེ་རྣམས་འདི་ལ་ཆོས་ཚོལ་ཀྱང་། རྟག་པར་ཆོས་ཀྱིས་ཆོག་པར་འགྱུར་བ་མེད།།
 
 **English** (own draft from the Tibetan)
-No phenomenon is ever born,
-and none will ever cease.
-One who knows phenomena in this way
-has nothing at all to fear.
-~Daśadigandhakāravidhvaṃsana sūtra
+Like the great ocean that is never satisfied,
+seeking the waters of every river,
+so those who seek the Dharma here
+are never satisfied with the Dharma.
 
 ## Candidate · Toh 152 The Questions of Sāgaramati · Virtue & Conduct
 **Source:** Tibetan Kangyur (Degé) › Toh 152 · folio `p25` · spoken by the Buddha
@@ -111,4 +109,4 @@ The Buddha's Dharma is vast,
 and its ways are taught vastly.
 By teaching the Dharma extensively,
 one gains vast qualities.
-~Sarvadharmasvabhāvasamatāvipañcitasamādhirāja sūtra
+~Samādhirāja sūtra

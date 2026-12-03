@@ -10,11 +10,12 @@ description: Verse of the day for the Vajrayana stream from the Tibetan Kangyur 
 One Tibetan verse a day. The source line is the original Degé Tibetan, copied from `1-SOURCES/Text/Tibetan Source Text/` (never typed from memory). No modern Tibetan rewrite. Shipped languages: English, Traditional Chinese, Hindi, Nepali, Simplified Chinese, Russian. The English is our own, written from the Tibetan in the style of 84000, with the 84000 English only as a reference and never copied. Anything with copyright doubt is avoided. Use is non-commercial. All are Claude drafts labelled "Claude draft · check with a fluent reader".
 
 ## Sources
-Mix many Toh sutras (`bo-toh<N>.md`), not only the Udanavarga (`bo-udanavarga.md`). Rotate across sutras; do not repeat the same Toh two days running.
+Mix many Toh sutras (`bo-toh<N>.md`), not only the Udanavarga (`bo-udanavarga.md`). Rotate across sutras. The same sūtra (Toh) never appears twice in one week, and the same theme never twice in one week, in the candidate list as well as in the Week card. Only if the pool truly runs out may a sūtra or theme repeat, and then with a gap of at least 3 days between the two (never back to back).
 
 ## Criteria for a candidate (all must hold)
 - The Buddha is the speaker: the lead-in says the Blessed One spoke these verses (བཅོམ་ལྡན་འདས་ཀྱིས་ཚིགས་སུ་བཅད་པ་འདི་དག་གསུངས). Confirm against the 84000 English when it exists. Drop verses spoken by bodhisattvas, gods or others.
-- One whole stanza (4 lines of 7 or 9 syllables) that makes sense alone; no dangling "that Buddha" references.
+- One whole verse that makes sense alone; no dangling "that Buddha" references. It may be a ཚིགས་བཅད། stanza or a ཚིགས་ལྷུག verse, and may have 4, 5 or 6 lines. Do not search for 4-line stanzas only. More than 6 lines is too long: it will not fit 350 characters.
+- Length: the Tibetan source and every translation must each be at most 350 characters (spaces and punctuation counted, line breaks as one space). Check this before proposing a candidate.
 - Short enough for the card, plain useful teaching, ecumenical wording.
 - Not in the used list (`3-TRANSFORMATIONS/used.md`: the 63 verses Tenzin pasted plus 9 Udanavarga verses) and not in `skip.txt`.
 - Verified verbatim in the source file.
@@ -48,7 +49,7 @@ Layout under each approved day, exactly like the Udanavarga cards:
 ## Translation rules (from Udanavarga-rails, `tibetan-verse-translation`)
 1. English: our own, written from the Tibetan, in the elevated style of a published verse translation, one line per Tibetan line, faithful, no added ideas. 84000 only as a reference; never copied or pasted.
 2. Other languages are translated from the Tibetan with the English as guide, natural for an ordinary native reader, one verse line per Tibetan line where possible.
-3. Traditional Chinese: classical canonical style, four lines, five characters each, no modern particles; Simplified is a plain script conversion (opencc `t2s`).
-4. Every language at most 350 characters (spaces and punctuation counted, line breaks as one space).
+3. Traditional Chinese: classical canonical style, one line per Tibetan line (usually five characters each), no modern particles; Simplified is a plain script conversion (opencc `t2s`).
+4. Every language at most 350 characters (spaces and punctuation counted, line breaks as one space), the Tibetan source included.
 5. Order: English, Hindi, Nepali, Traditional Chinese, Simplified Chinese, Russian. Notes go in chat, not in the file. Never touch the Tibetan text, ids, dates or approval lines.
-- Punctuation: a stanza of equal-length lines is a ཚིགས་བཅད། form, so every line ends with a double shad `།།` (not a single `།`), including in the middle of the stanza. Apply this to the Tibetan verse as shipped.
+- Punctuation: in `Candidates.md` keep the Tibetan exactly as in the source. Only after Tenzin approves a verse, in the Week card, a ཚིགས་བཅད། stanza (equal-length lines) gets a double shad `།།` at the end of every line. Do not do this for ཚིགས་ལྷུག verses.
