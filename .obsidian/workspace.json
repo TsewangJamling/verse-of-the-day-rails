@@ -198,8 +198,9 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "7ed822a7ef397b58",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/three-traditions-design.md",
     "1-SOURCES/Text/Chinese Source Text/zh-amitabha-sutra.md",
     "1-SOURCES/Text/Pali Source Text/pi-anguttara-nikaya.md",
     "1-SOURCES/Text/Chinese Source Text",
@@ -236,7 +237,6 @@
     "3-TRANSFORMATIONS/verse-of-the-day/candidate-pool/SCAN-STATUS.md",
     "3-TRANSFORMATIONS/verse-of-the-day/candidate-pool/rejected.md",
     "3-TRANSFORMATIONS/verse-of-the-day/candidate-pool/pali.md",
-    "1-SOURCES/Text/Pali Source Text/pi-dhammapada.md",
-    "3-TRANSFORMATIONS/verse-of-the-day/candidate-pool/kangyur-scan-leads.md"
+    "1-SOURCES/Text/Pali Source Text/pi-dhammapada.md"
   ]
 }
