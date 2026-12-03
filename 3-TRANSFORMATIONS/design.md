@@ -1,0 +1,38 @@
+---
+name: design
+description: Design and decisions for the three-tradition verse-of-the-day system (Theravada, Mahayana, Vajrayana)
+sources: [chat]
+---
+
+# Three traditions: design and decisions
+
+## Streams
+- Three parallel daily streams, one verse a day each: Theravada, Mahayana, Vajrayana.
+- Build Theravada first. Criteria for the other two are set during that build.
+- Weeks run Wednesday to Tuesday. New sets begin 4-8 Dec, then 9-15 Dec, and so on.
+
+## Languages
+- Theravada (Pali source): English, Traditional Chinese, Hindi, Nepali, Simplified Chinese, Russian, Thai, Burmese, Vietnamese, Marathi.
+- Mahayana (Chinese source): English, Traditional Chinese, Simplified Chinese, Vietnamese.
+- Vajrayana (Tibetan source): English, Traditional Chinese, Hindi, Nepali, Simplified Chinese, Russian.
+- If the repo already has a translation of the source verse, use it.
+
+## Source line
+- Theravada: the Pali.
+- Mahayana: the original Chinese as the source line, plus a modern Traditional Chinese rewrite. Simplified is converted from the rewrite.
+- Vajrayana: the original Tibetan verse as the source line. No modern Tibetan rewrite.
+
+## Copyright
+- Use is non-commercial.
+- 84000 English is never shipped. Vajrayana English is our own, written from the Tibetan in the style of 84000, with 84000 as reference only.
+- Anything with even slight copyright doubt is avoided.
+
+## Approval flow (from the Pali board)
+- Mark candidates Approved, Hold or Rejected. Only approved verses get a date, and are then translated.
+- One Candidates file holds the approved verses. A week of 7 is built from it automatically, with dates.
+
+## Folders
+- 1-SOURCES: source texts and translations only.
+- 3-TRANSFORMATIONS: Theravada, Mahayana, Vajrayana, and used.md.
+- 4-SYSTEM: the merged skills.
+- 0-INBOX and 2-RAILS: left empty.
