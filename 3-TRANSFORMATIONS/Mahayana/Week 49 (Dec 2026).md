@@ -2,9 +2,9 @@
 
 Calendar week (Wednesday to Tuesday), built from the approved verses in Candidates.md. To swap a verse out, type `> On hold` or `> Rejected` under its heading and ask Claude to update. The Chinese source is from CBETA; the modern Traditional Chinese, English, Simplified Chinese and Vietnamese are Claude drafts to be checked by a fluent reader. Every language is at most 350 characters.
 
-## Day 1 · Fri 4 Dec · 法句經 Chinese Dharmapada (T210) · Virtue & Conduct
+## Day 1 · Fri 4 Dec · 法句經 Dharmapada (T210) · Virtue & Conduct
 Published on 04/12/2026
-**Source:** Chinese Canon › 法句經 Chinese Dharmapada (T210) · CBETA `lgT04p0567b0101`
+**Source:** Chinese Canon › 法句經 Dharmapada (T210) · CBETA `lgT04p0567b0101`
 
 **Chinese (source)**
 諸惡莫作，諸善奉行，自淨其意，是諸佛教。
@@ -14,7 +14,7 @@ Published on 04/12/2026
 Do no evil. Practice all that is good.
 Purify your own mind.
 This is the teaching of all the buddhas.
-Chinese Dharmapada (T210)
+Dharmapada (T210)
 
 **Traditional Chinese** (modern rewrite · Claude draft · check with a fluent reader)
 不做任何惡事，
@@ -143,9 +143,9 @@ không nhớ mãi điều ác xưa,
 không ghét bỏ người làm điều ác.
 Kinh Bát Đại Nhân Giác (T779)
 
-## Day 5 · Tue 8 Dec · 法句經 Chinese Dharmapada (T210) · Self-mastery
+## Day 5 · Tue 8 Dec · 法句經 Dharmapada (T210) · Self-mastery
 Published on 08/12/2026
-**Source:** Chinese Canon › 法句經 Chinese Dharmapada (T210) · CBETA `lgT04p0564b1901`
+**Source:** Chinese Canon › 法句經 Dharmapada (T210) · CBETA `lgT04p0564b1901`
 
 **Chinese (source)**
 千千為敵，一夫勝之，未若自勝，為戰中上。
@@ -155,7 +155,7 @@ Published on 08/12/2026
 A thousand foes, in thousands: one person may defeat them.
 Better still to conquer oneself,
 the highest of all victories.
-Chinese Dharmapada (T210)
+Dharmapada (T210)
 
 **Traditional Chinese** (modern rewrite · Claude draft · check with a fluent reader)
 即使有千千萬萬的敵人，

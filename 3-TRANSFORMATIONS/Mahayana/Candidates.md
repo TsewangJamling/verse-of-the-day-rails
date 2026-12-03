@@ -54,8 +54,8 @@ regarding foes and loved ones alike,
 not dwelling on old wrongs,
 not hating those who do harm.
 
-## Candidate · 法句經 Chinese Dharmapada (T210) · Virtue & Conduct
-**Source:** Chinese Canon › 法句經 Chinese Dharmapada (T210) · CBETA `lgT04p0567b0101`
+## Candidate · 法句經 Dharmapada (T210) · Virtue & Conduct
+**Source:** Chinese Canon › 法句經 Dharmapada (T210) · CBETA `lgT04p0567b0101`
 
 **Chinese (source)**
 諸惡莫作，諸善奉行，自淨其意，是諸佛教。
@@ -65,8 +65,8 @@ Do no evil. Practice all that is good.
 Purify your own mind.
 This is the teaching of all the buddhas.
 
-## Candidate · 法句經 Chinese Dharmapada (T210) · Anger & Forbearance
-**Source:** Chinese Canon › 法句經 Chinese Dharmapada (T210) · CBETA `lgT04p0568a0801`
+## Candidate · 法句經 Dharmapada (T210) · Anger & Forbearance
+**Source:** Chinese Canon › 法句經 Dharmapada (T210) · CBETA `lgT04p0568a0801`
 
 **Chinese (source)**
 忍辱勝恚，善勝不善，勝者能施，至誠勝欺。
@@ -77,8 +77,8 @@ Goodness overcomes what is not good.
 Giving overcomes stinginess.
 Truthfulness overcomes deceit.
 
-## Candidate · 法句經 Chinese Dharmapada (T210) · Self-mastery
-**Source:** Chinese Canon › 法句經 Chinese Dharmapada (T210) · CBETA `lgT04p0564b1901`
+## Candidate · 法句經 Dharmapada (T210) · Self-mastery
+**Source:** Chinese Canon › 法句經 Dharmapada (T210) · CBETA `lgT04p0564b1901`
 
 **Chinese (source)**
 千千為敵，一夫勝之，未若自勝，為戰中上。
