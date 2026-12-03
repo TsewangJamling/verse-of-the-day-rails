@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text (CBETA Ekottarika Āgama — CC BY-NC-SA)
-![[1-SOURCES/Text/zh-ekottarika-agama.md#^pT02p0600a0602]]
+![[zh-ekottarika-agama#^pT02p0600a0602]]
 
 **The shipped sentence-group, verbatim from that block:**
 > 若有眾生知反復者，此人可敬，小恩尚不忘，何況大恩！

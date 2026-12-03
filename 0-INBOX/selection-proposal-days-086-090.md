@@ -76,7 +76,7 @@ Every quote below was **verified verbatim against `1-SOURCES/`** in this pass (l
 ## Day 88 — 2026-09-19 · DĀ 22 · threefold-training
 
 - **Canon:** Chinese Āgama (Dīrgha, 種德經 — Soṇadaṇḍa Sutta parallel)
-- **Source:** [[1-SOURCES/Text/zh-digha-agama.md#^pT01p0096b1608]]
+- **Source:** [[zh-digha-agama#^pT01p0096b1608]]
 - **Buddhavacana:** the Buddha replying to the brahmin Soṇadaṇḍa. ✓
 - **Verbatim Chinese (verified at `^pT01p0096b1608`):**
 
@@ -119,7 +119,7 @@ Every quote below was **verified verbatim against `1-SOURCES/`** in this pass (l
 ## Day 90 — 2026-09-21 · EĀ 卷23 · middle-way
 
 - **Canon:** Chinese Āgama (Ekottarika, 卷23 — the Buddha's own account of abandoning extreme asceticism)
-- **Source:** [[1-SOURCES/Text/zh-ekottarika-agama.md#^pT02p0671b2906]]
+- **Source:** [[zh-ekottarika-agama#^pT02p0671b2906]]
 - **Buddhavacana:** ✓ the Buddha recounting his own decisive thought to the monks, in his own voice ("爾時，我復作是念"). Same category as the Toh 95 hesitation-to-teach reflection.
 - **Verbatim Chinese (verified at `^pT02p0671b2906`):**
 

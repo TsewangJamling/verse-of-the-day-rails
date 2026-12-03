@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text
-![[1-SOURCES/Text/zh-dharmapada.md#^lgT04p0560c2201]]
+![[zh-dharmapada#^lgT04p0560c2201]]
 
 **The shipped sentence, verbatim from that block:**
 > 持戒者安，令身無惱，夜臥恬淡，寤則常歡。

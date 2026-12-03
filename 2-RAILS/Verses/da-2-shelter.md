@@ -18,7 +18,7 @@ status: draft
 ---
 
 ## Source Text (CBETA — CC BY-NC-SA)
-![[1-SOURCES/Text/zh-digha-agama.md#^pT01p0026a2513]]
+![[zh-digha-agama#^pT01p0026a2513]]
 
 **The full passage in that block, verbatim:**
 > 佛言：「當自撿心。阿難！汝謂佛滅度後，無復覆護，失所持耶？勿造斯觀，我成佛來所說經戒，即是汝護，是汝所持。…」

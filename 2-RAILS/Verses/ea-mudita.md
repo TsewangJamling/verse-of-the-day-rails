@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text (CBETA — CC BY-NC-SA)
-![[1-SOURCES/Text/zh-ekottarika-agama.md#^pT02p0581c1216]]
+![[zh-ekottarika-agama#^pT02p0581c1216]]
 
 **The shipped sentence, verbatim from that block:**
 > 當行喜心，已行喜心，所有嫉心皆當除盡。

@@ -25,7 +25,7 @@ This rail was built for a day card that was then **declined at review**. The car
 **Reason: "121 is the Buddha talking in 1st person, which I don't want."** ⚑ **This is a NEW SCREEN and it is not written down anywhere else in the vault** — see the note added to `log.md`'s running balance. The card was *"If what you know is complete, I am glad for you; if it is not, I will help you complete it,"* and the first person is not incidental to it: the rail explicitly flagged that depersonalising the offer destroys the card. So this verse is not rescuable by rewording — it is out under the new screen, permanently. **The screen also reaches Day 115, which shipped earlier in the same session** (*"All I have taught since my awakening is your shelter and your support"*), and several older cards. Those are listed in `log.md`.
 
 ## Source Text (CBETA — CC BY-NC-SA)
-![[1-SOURCES/Text/zh-samyukta-agama.md#^pT02p0250b1014]]
+![[zh-samyukta-agama#^pT02p0250b1014]]
 
 **The full passage in that block, verbatim:**
 > 佛告舍羅步：「汝今應說，何故默然？汝所知滿足者，我則隨喜；不滿足者，我當令汝滿足。」時，舍羅步猶故默然。如是第二、第三說，彼再三默然住。

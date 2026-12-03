@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text (CBETA Ekottarika Āgama — CC BY-NC-SA)
-![[1-SOURCES/Text/zh-ekottarika-agama.md#^pT02p0564a0501]]
+![[zh-ekottarika-agama#^pT02p0564a0501]]
 
 **The shipped clause-group, verbatim from that block:**
 > 不觸嬈一切眾生，不害一切眾生，不惱一切眾生

@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text
-![[1-SOURCES/Text/zh-dharmapada.md#^lgT04p0562a1301]]
+![[zh-dharmapada#^lgT04p0562a1301]]
 
 **The shipped couplet, verbatim from that block:**
 > 中心念善，即言即行，福樂自追，如影隨形。

@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text (CBETA Ekottarika Āgama — CC BY-NC-SA)
-![[1-SOURCES/Text/zh-ekottarika-agama.md#^pT02p0671b2906]]
+![[zh-ekottarika-agama#^pT02p0671b2906]]
 
 **The shipped sentence, verbatim from that block:**
 > 不可以此羸劣之體，求於上尊之道，多少食精微之氣，長育身體

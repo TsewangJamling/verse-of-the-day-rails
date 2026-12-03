@@ -18,7 +18,7 @@ status: draft
 ---
 
 ## Source Text (CBETA — CC BY-NC-SA)
-![[1-SOURCES/Text/zh-samyukta-agama.md#^pT02p0336b0610]]
+![[zh-samyukta-agama#^pT02p0336b0610]]
 
 **The passage in that block, verbatim:**
 > 佛告大王：「如是，大王！如是，大王！若有行身惡行、行口惡行、行意惡行者，當知斯等為不自護，而彼自謂能自護。象軍、馬軍、車軍、步軍以自防護，雖謂自護，實非自護。所以者何？雖護於外，不護於內。是故，大王！名不自護。…若復有行身善行、行口善行、行意善行者，當知斯等則為自護。彼雖不以象、馬、車、步四軍自防，而實自護。所以者何？護其內者，名善自護，非謂防外。」

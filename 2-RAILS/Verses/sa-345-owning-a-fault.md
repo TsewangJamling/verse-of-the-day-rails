@@ -18,7 +18,7 @@ status: draft
 ---
 
 ## Source Text (CBETA — CC BY-NC-SA)
-![[1-SOURCES/Text/zh-samyukta-agama.md#^pT02p0097c1714]]
+![[zh-samyukta-agama#^pT02p0097c1714]]
 
 **The full passage in that block, verbatim:**
 > 佛告須深：「受汝悔過，汝當具說：『我昔愚癡、不善、無智，於正法、律盜密出家，今日悔過，自見罪、自知罪，於當來世律儀成就，功德增長，終不退減。』所以者何？凡人有罪，自見、自知而悔過者，於當來世律儀成就，功德增長，終不退減。」

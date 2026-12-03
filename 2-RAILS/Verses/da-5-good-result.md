@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text (CBETA Dīrgha Āgama — CC BY-NC-SA)
-![[1-SOURCES/Text/zh-digha-agama.md#^pT01p0037a1704]]
+![[zh-digha-agama#^pT01p0037a1704]]
 
 **The shipped sentence, verbatim from that block:**
 > 夫行善法必有善報，行清白行必有白報

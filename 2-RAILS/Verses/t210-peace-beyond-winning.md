@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text (CBETA — CC BY-NC-SA)
-![[1-SOURCES/Text/zh-dharmapada.md#^lgT04p0567b1801]]
+![[zh-dharmapada#^lgT04p0567b1801]]
 
 **The shipped verse, verbatim from that block:**
 > 勝則生怨、負則自鄙，去勝負心，無爭自安。

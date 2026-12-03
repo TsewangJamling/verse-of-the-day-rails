@@ -24,7 +24,7 @@ Rail: [[2-RAILS/Verses/sa-770]] · grounded in Patton (CC0); CBETA source CC BY-
 
 ## Source (Literary Chinese)
 
-![[1-SOURCES/Text/zh-samyukta-agama.md#^sa770-0]]
+![[zh-samyukta-agama#^sa770-0]]
 
 ## Rendering (one self-contained sentence)
 

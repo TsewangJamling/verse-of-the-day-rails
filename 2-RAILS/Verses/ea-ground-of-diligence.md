@@ -18,7 +18,7 @@ status: draft
 ---
 
 ## Source Text (CBETA — CC BY-NC-SA)
-![[1-SOURCES/Text/zh-ekottarika-agama.md#^pT02p0635b1202]]
+![[zh-ekottarika-agama#^pT02p0635b1202]]
 
 **The full passage in that block, verbatim:**
 > 猶如山河、石壁、百草、五穀，皆依於地而得長大，然復此地最尊、最上。此亦如是，諸善道品之法，住不放逸之地，使諸善法而得長大。

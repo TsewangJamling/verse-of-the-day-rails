@@ -18,7 +18,7 @@ status: draft
 ---
 
 ## Source Text (CBETA — CC BY-NC-SA)
-![[1-SOURCES/Text/zh-bequeathed-teachings.md#^pT12p1111c1701]]
+![[zh-bequeathed-teachings#^pT12p1111c1701]]
 
 **The shipped sentence, verbatim from that block:**
 > 汝等比丘，若勤精進則事無難者，是故汝等當勤精進，譬如小水常流則能穿石。

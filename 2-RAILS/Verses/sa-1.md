@@ -16,7 +16,7 @@ status: draft
 
 ## Source Text
 
-![[1-SOURCES/Text/zh-samyukta-agama.md#^sa1-0]]
+![[zh-samyukta-agama#^sa1-0]]
 
 > Full Literary-Chinese sūtra is in the source file under this heading
 > (paragraph blocks `^pT02p0001a…`). It is short — the canonical SĀ opening on

@@ -18,7 +18,7 @@ status: draft
 ---
 
 ## Source Text (CBETA — CC BY-NC-SA)
-![[1-SOURCES/Text/zh-bequeathed-teachings.md#^pT12p1111c0501]]
+![[zh-bequeathed-teachings#^pT12p1111c0501]]
 
 **The shipped sentence, verbatim from that block:**
 > 不知足者雖富而貧，知足之人雖貧而富。

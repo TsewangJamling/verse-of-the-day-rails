@@ -17,7 +17,7 @@ status: draft
 ---
 
 ## Source Text (CBETA Dīrgha Āgama — CC BY-NC-SA)
-![[1-SOURCES/Text/zh-digha-agama.md#^pT01p0096b1608]]
+![[zh-digha-agama#^pT01p0096b1608]]
 
 **The shipped sentence-group, verbatim from that block:**
 > 如人洗手，左右相須，左能淨右，右能淨左。此亦如是，有慧則有戒，有戒則有慧，戒能淨慧，慧能淨戒。
