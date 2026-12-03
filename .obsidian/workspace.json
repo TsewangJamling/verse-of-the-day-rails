@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-TRANSFORMATIONS/used.md",
+                "file": "3-TRANSFORMATIONS/design.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "used"
+              "title": "design"
             }
           }
         ]
@@ -198,8 +198,9 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "7ed822a7ef397b58",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/used.md",
     "3-TRANSFORMATIONS/Theravada/Units/used.txt",
     "3-TRANSFORMATIONS/Theravada/Units/pool.json",
     "3-TRANSFORMATIONS/Theravada/Units",
@@ -212,7 +213,6 @@
     "4-SYSTEM/Skills",
     "3-TRANSFORMATIONS/design.md",
     "3-TRANSFORMATIONS/About Transformations.md",
-    "3-TRANSFORMATIONS/used.md",
     "2-RAILS/About Rails.md",
     "0-INBOX/selection-proposal-days-141-145.md",
     "0-INBOX/used.md",
@@ -224,7 +224,6 @@
     "1-SOURCES/Text/Chinese Source Text/zh-amitabha-sutra.md",
     "1-SOURCES/Text/Pali Source Text/pi-anguttara-nikaya.md",
     "1-SOURCES/Text/Chinese Source Text",
-    "1-SOURCES/Text/Pali Source Text",
     "1-SOURCES/Text/Tibetan Source Text/bo-toh11.md",
     "Untitled.canvas",
     "1-SOURCES/Translations/en-toh11-84000.md",
