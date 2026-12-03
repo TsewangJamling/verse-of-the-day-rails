@@ -10,7 +10,7 @@ description: Verse of the day for the Mahayana stream from Chinese sources. Clau
 One Chinese verse a day. The source line is the original Chinese, kept whole and copied from `1-SOURCES/Text/Chinese Source Text/` (never typed from memory). Shipped languages: English, modern Traditional Chinese rewrite, Simplified Chinese (converted from the rewrite with opencc `t2s`), Vietnamese. All are Claude drafts labelled "Claude draft · check with a fluent reader". Use is non-commercial; CBETA texts are CC BY-NC-SA.
 
 ## Sources (Chinese Source Text)
-Chinese Mahayana sutras come first and must appear regularly: Diamond Sutra, Lotus Sutra, Amitabha Sutra, Sutra of Bequeathed Teachings, Eight Realizations, Vimalakirti. Also the Dharmapada (T210) and the four Agamas (verses and short sayings). Rotate across them; do not default to T210.
+Chinese Mahayana sutras come first and must appear regularly: Diamond Sutra, Lotus Sutra, Amitabha Sutra, Sutra of Bequeathed Teachings, Eight Realizations, Vimalakirti. Also the Dharmapada T210 and the four Agamas (verses and short sayings). Rotate across them; do not default to T210.
 
 ## Criteria for a candidate (all must hold)
 - The Buddha is the speaker. Drop words of Vimalakirti, bodhisattvas, devas, disciples or narrators.
@@ -30,11 +30,15 @@ Chinese Mahayana sutras come first and must appear regularly: Diamond Sutra, Lot
 ## Source names (Theravada format, at the end of each verse)
 The Sanskrit-name and short-name scheme is for Vajrayana only. Mahayana follows the Theravada layout: the source name is the LAST line of every verse block, for the Chinese source and every translation, with the Taishō number.
 - Chinese source and Traditional Chinese: `《法句經》T210`; Simplified: `《法句经》T210`.
-- English: `Dharmapada (T210)`; Vietnamese: `Kinh Pháp Cú (T210)`.
+- English: `Dharmapada T210`; Vietnamese: `Kinh Pháp Cú T210`.
 - Names in use: T210 Dharmapada / 《法句經》 / Kinh Pháp Cú; T235 Diamond Sūtra / 《金剛經》 / Kinh Kim Cang; T389 Sūtra of Bequeathed Teachings / 《佛遺教經》 / Kinh Di Giáo; T779 Sūtra on the Eight Realizations / 《八大人覺經》 / Kinh Bát Đại Nhân Giác. Flag any Vietnamese name you are unsure of.
 - Week note: the Week 1 file is the model layout (Chinese source, English, Traditional rewrite, Simplified, Vietnamese).
 - Same sūtra not twice in one week; if the pool runs out, at least 3 days apart.
 
 ## Week names
 Weeks are named `Week <number> (<Mon> <YYYY>)`: Week 49 (Dec 2026) = 4 to 8 Dec 2026, then Week 50 (Dec 2026), and so on. A week spanning two months takes the month with more of its days; across two years, the year with more of its days, and the number restarts at 1.
-- English names never start with "Chinese" (write `Dharmapada (T210)`, not `Chinese Dharmapada`). The Taishō number and the spelling (Dharmapada, not Dhammapada) already tell it apart from the Pali Dhammapada.
+- English names never start with "Chinese" (write `Dharmapada T210`, not `Chinese Dharmapada`). The Taishō number and the spelling (Dharmapada, not Dhammapada) already tell it apart from the Pali Dhammapada.
+
+- Capitals: every line of the English and Vietnamese verse starts with a capital letter, also in the middle of a sentence (for example `Those who are never content` / `Are dissatisfied even in a heavenly palace.`), in candidates and Week notes alike. No double quotation marks in English text.
+- No `~` sign anywhere: the source name is simply the last line of each verse block, with no prefix.
+- No brackets in source names: `Dharmapada T210`, `Kinh Pháp Cú T210`, `《法句經》T210`, like Theravada (`Dīgha Nikāya 31:4`).

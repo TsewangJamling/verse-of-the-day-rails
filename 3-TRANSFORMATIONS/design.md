@@ -41,3 +41,13 @@ sources: [chat]
 - 3-TRANSFORMATIONS: Theravada, Mahayana, Vajrayana, and used.md.
 - 4-SYSTEM: the merged skills.
 - 0-INBOX and 2-RAILS: left empty.
+
+## Naming and layout rules (all three traditions)
+- Week files: `Week <number> (<Mon> <YYYY>).md`; 4 to 8 Dec 2026 = Week 49 (Dec 2026), then 50, 51 and so on. Month or year with the majority of the week's days; the number restarts at 1 in a new year.
+- The source name is the last line of every verse block (source verse and each translation). Theravada: e.g. `Dīgha Nikāya 31:4`. Mahayana: e.g. `Dharmapada (T210)`, never "Chinese Dharmapada". Vajrayana: short Tibetan name after the Tibetan verse, Sanskrit equivalent in the translations, with the table of approved names in its skill.
+- Every line of English (and Vietnamese) starts with a capital letter.
+- Tibetan: double shad `།།` on every line only in the Week card and only for ཚིགས་བཅད། stanzas; candidates keep the source punctuation. Verses of 4 to 6 lines; the Tibetan and every translation at most 350 characters.
+- The same sūtra or theme never twice in one week; if the pool runs out, at least 3 days apart.
+- The skills live in `4-SYSTEM/Skills/`; keep them updated whenever a rule changes.
+- No `~` sign anywhere: the source name is simply the last line of each verse block, with no prefix.
+- No brackets and no `~` in source names; the source name is plain text on the last line of each verse block.

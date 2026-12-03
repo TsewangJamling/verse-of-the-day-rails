@@ -51,3 +51,11 @@ In every Week note the source name (e.g. `Dīgha Nikāya 31:4`, in each language
 
 ## Week names
 Weeks are named `Week <number> (<Mon> <YYYY>)`. 4 to 8 Dec 2026 is Week 49 (Dec 2026), the next is Week 50 (Dec 2026), and so on. A week that spans two months takes the month with more of its days; across two years, the year with more of its days, and the number restarts at 1. The script does this (`wlabel`).
+
+## Shared rules (all three traditions)
+- Every line of the English (and Vietnamese) verse starts with a capital letter; no double quotation marks in English.
+- The same text and the same theme never twice in one week; if the pool runs out, at least 3 days apart, never back to back.
+- Never approve for the human; when a week is built, prepare the next candidates automatically; extra approved verses carry over.
+- Every translation at most 350 characters.
+- No `~` sign anywhere: the source name is simply the last line of each verse block, with no prefix.
+- No brackets and no `~` in source names; the source name is plain text on the last line of each verse block.

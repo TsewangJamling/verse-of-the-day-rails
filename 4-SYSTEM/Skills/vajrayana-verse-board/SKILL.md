@@ -26,25 +26,37 @@ Mix many Toh sutras (`bo-toh<N>.md`), not only the Udanavarga (`bo-udanavarga.md
 3. On update: move approved ones up, write the translations (each at most 350 characters), build the Week note (Wednesday to Tuesday; first set 4 to 8 Dec 2026 = `Week 49 (Dec 2026).md`) with dates. Prepare the next week's candidates automatically.
 4. Date rules as Theravada: same theme not within 4 days, different themes in a week.
 
-## Source names (same scheme as Udanavarga-rails)
-Layout under each approved day, exactly like the Udanavarga cards:
+## Source names (Vajrayana only; modelled on Udanavarga-rails)
+Layout of an approved day in the Week note, after the Source line and the `**Tibetan title:**` line:
 
 ```
 <Tibetan verse, one line per Tibetan line>
-~<short Tibetan name> ^bo-toh269-p18-1
+<short Tibetan name> ^bo-toh269-p18-1
 
 #### English
 <verse>
-~Daśadigandhakāravidhvaṃsana
+Daśadigandhakāravidhvaṃsana sūtra
 
 #### Hindi
 <verse>
-~दशदिगन्धकारविध्वंसन
+दशदिगन्धकारविध्वंसन सूत्र
 ```
-- **Tibetan.** Candidates show the full Tibetan sūtra title exactly as in the sūtra's colophon, under the Source line, with an empty `**Short name:**` line. Tenzin alone chooses the short Tibetan name when he approves (for example by typing it on that line). Claude never invents or picks it. Once he has written it, Claude puts it after `~` at the end of the Tibetan verse and ends the line with the block id `^bo-toh<N>-<folio>-<n>`. If he leaves it empty, use the full title and ask.
-- **English.** The `~` line is the Sanskrit title in Latin transliteration, short, taken from the sūtra's own Sanskrit colophon (for example Toh 269: Daśadigandhakāravidhvaṃsana). Not translated.
-- **All other languages** copy the same style: the Sanskrit title transliterated into that language's script (Hindi, Nepali: Devanagari; Russian: Cyrillic). Traditional and Simplified Chinese use the canonical Chinese title of the sūtra if one is known, otherwise a transliteration, and Claude flags that for Tenzin. Add each form to a table in this file once he confirms it, so the next verse from the same sūtra copies it. Take a good look at `Udanavarga-rails/4-SYSTEM/Skills/tibetan-verse-translation/SKILL.md` for the pattern.
-- All verses from one sūtra reuse the same names.
+- **Candidates** show under the Source line a `**Tibetan title:**` line with the full sūtra title exactly as in the sūtra's colophon.
+- **Short Tibetan name:** only Tenzin chooses it. Claude never invents one. Once chosen it goes after the Tibetan verse as its last line (no `~`) with the block id `^bo-toh<N>-<folio>-<n>`, and is added to the table below. A sūtra already in the table always reuses its names.
+- **English source-name line:** the Sanskrit equivalent of the short Tibetan name, in "X sūtra" style (Toh 127: Samādhirāja sūtra, not the long colophon form), plain text, no links. Take the Sanskrit from the Tibetan colophon (`རྒྱ་གར་སྐད་དུ།`) or 84000. If the short name would clash with another sūtra, use the fuller Sanskrit and flag it.
+- **Other languages:** Sanskrit transliterated into their script (Hindi, Nepali: Devanagari; Russian: Cyrillic). Traditional and Simplified Chinese: the canonical Chinese title in 《》 if known, otherwise a descriptive title flagged for Tenzin.
+- The source name is the LAST line of every verse block, for the Tibetan and every translation.
+
+### Approved short names (always reuse; add a row for each new approval)
+| Toh | Short Tibetan name | English | Chinese |
+|---|---|---|---|
+| 269 | ཕྱོགས་བཅུའི་མུན་པ་རྣམ་པར་སེལ་བའི་མདོ། | Daśadigandhakāravidhvaṃsana sūtra | 《十方除暗經》 (flagged, own wording) |
+| 152 | བློ་གྲོས་རྒྱ་མཚོས་ཞུས་པའི་མདོ། | Sāgaramatiparipṛcchā sūtra | 《海意菩薩所問淨印法門經》 |
+| 156 | ཀླུའི་རྒྱལ་པོ་མ་དྲོས་པས་ཞུས་པའི་མདོ། | Anavataptanāgarājaparipṛcchā sūtra | to confirm |
+| 56 | བྱང་ཆུབ་སེམས་དཔའི་སྡེ་སྣོད་ཀྱི་མདོ། | Bodhisattvapiṭaka sūtra | 《菩薩藏經》 |
+| 127 | ཏིང་ངེ་འཛིན་གྱི་རྒྱལ་པོའི་མདོ། | Samādhirāja sūtra | 《月燈三昧經》 |
+| 207 | གླང་པོའི་རྩལ་གྱི་མདོ། | Hastikakṣya sūtra | 《象腋經》 |
+| 160 | ཚངས་པས་ཞུས་པའི་མདོ། | Brahmaviśeṣacintiparipṛcchā sūtra (not Brahmaparipṛcchā, another sūtra) | 《思益梵天所問經》 |
 
 ## Translation rules (from Udanavarga-rails, `tibetan-verse-translation`)
 1. English: our own, written from the Tibetan, in the elevated style of a published verse translation, one line per Tibetan line, faithful, no added ideas. 84000 only as a reference; never copied or pasted.
@@ -56,3 +68,7 @@ Layout under each approved day, exactly like the Udanavarga cards:
 
 ## Week names
 Weeks are named `Week <number> (<Mon> <YYYY>)`: Week 49 (Dec 2026) = 4 to 8 Dec 2026, then Week 50 (Dec 2026), and so on. A week spanning two months takes the month with more of its days; across two years, the year with more of its days, and the number restarts at 1.
+
+- Capitals: every line of the English verse starts with a capital letter, also in the middle of a sentence (for example `Those who are never content` / `Are dissatisfied even in a heavenly palace.`), in candidates and Week notes alike. No double quotation marks in English text.
+- No `~` sign anywhere: the source name is simply the last line of each verse block, with no prefix.
+- No brackets and no `~` in source names; the source name is plain text on the last line of each verse block.
