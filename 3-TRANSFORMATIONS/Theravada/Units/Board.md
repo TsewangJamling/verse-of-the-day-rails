@@ -14,7 +14,6 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 - Sat 5 Dec 2026 · Day 2 · Itivuttaka 26:4 · Generosity
 - Sun 6 Dec 2026 · Day 3 · Dhammapada 168 · Virtue & Conduct
 - Mon 7 Dec 2026 · Day 4 · Udāna 6.2:10 · Effort
-- Tue 8 Dec 2026 · Day 5 · Saṁyutta Nikāya 3.5:3 · Self-mastery
 
 ## Open days
 
@@ -26,8 +25,18 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 ## Approved, waiting for a week (0)
 
 
-## To decide (0)
+## To decide (10)
 
+- Aṅguttara Nikāya 5.31:9 · The World
+- Udāna 2.7:6 · Heedfulness
+- Itivuttaka 2:3 · Anger & Forbearance
+- Dhammapada 276 · Meditation
+- Saṁyutta Nikāya 17.35:7 · Karma
+- Majjhima Nikāya 62:29 · Impermanence & Death
+- Sutta Nipāta 2.12:2 · Dhamma & Teachers
+- Sutta Nipāta 1.7:5 · Loving-kindness
+- Majjhima Nikāya 47:13 · Purity
+- Aṅguttara Nikāya 4.19:4 · Fools & Ignorance
 
 ## On hold (0)
 

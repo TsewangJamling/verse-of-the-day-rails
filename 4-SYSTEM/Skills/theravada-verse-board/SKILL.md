@@ -5,6 +5,8 @@ description: Verse of the day for the Theravada tradition from all Pali texts (D
 
 # Theravada verse board
 
+**Hard rule: Claude never approves a verse.** Only the user, by typing `> Approved` under the heading in Candidates.md, approves. Claude never adds, changes or infers that mark, and never builds a week from verses the user has not marked. After a week is built, Claude prepares the next candidates automatically. Candidate English text has no “ ” double quotes.
+
 One Pali verse a day, taken from every Pali text in `1-SOURCES/Text/Pali Source Text/`, not only the Dhammapada. Pali and English (Bhikkhu Sujato, CC0) are copied from the repo. The other languages are Claude drafts. Only approved verses get a date and a translation.
 
 ## Where things are

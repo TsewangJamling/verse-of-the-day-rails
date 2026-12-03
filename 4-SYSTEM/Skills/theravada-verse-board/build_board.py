@@ -132,7 +132,7 @@ def body_text(uid, tr=None):
     src = f"**Source:** Pali Canon › {pname} {nn}{sc_link(uid)}" + (f" · {o['title']}" if o.get("title") else "")
     out = [src, ""]
     out += ["**Pali**", f"{pname} {nn}"] + [re.sub(r"<[^>]+>", "", l) for l in o["pali"]] + [""]
-    out += ["**English** (Bhikkhu Sujato, CC0)", f"{pname} {nn}"] + [cap(re.sub(r"<[^>]+>", "", l)) for l in o["en"]] + [""]
+    out += ["**English** (Bhikkhu Sujato, CC0)", f"{pname} {nn}"] + [cap(re.sub(r"<[^>]+>", "", l).replace("“","").replace("”","")) for l in o["en"]] + [""]
     def draft(label, head, text): return [f"**{label}** (Claude draft · check with a fluent reader)", head] + text.strip().split("\n") + [""]
     if tr:
         import opencc

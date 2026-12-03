@@ -27,8 +27,13 @@ sources: [chat]
 - 84000 English is never shipped. Vajrayana English is our own, written from the Tibetan in the style of 84000, with 84000 as reference only.
 - Anything with even slight copyright doubt is avoided.
 
-## Approval flow (from the Pali board)
-- Mark candidates Approved, Hold or Rejected. Only approved verses get a date, and are then translated.
+## Approval flow (all three traditions)
+- Claude proposes only the best candidates. A human alone approves, by typing `> Approved` in the file. Claude never approves, marks or infers approval for any verse, in any tradition.
+- Candidates are screened first: the Buddha speaks, a whole self-contained verse, short enough, source-verified, nothing used before.
+- Tenzin marks candidates Approved, On hold or Rejected. Only approved verses get a date, and are then translated.
+- When a week is built, the next week's candidates are prepared automatically.
+- Extra approved verses carry over to the next set.
+- English text carries no double quotes.
 - One Candidates file holds the approved verses. A week of 7 is built from it automatically, with dates.
 
 ## Folders
