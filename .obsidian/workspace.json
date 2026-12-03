@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-TRANSFORMATIONS/design.md",
+                "file": "3-TRANSFORMATIONS/Theravada/Candidates.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "design"
+              "title": "Candidates"
             }
           }
         ]
@@ -200,6 +200,9 @@
   },
   "active": "7ed822a7ef397b58",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/design.md",
+    "3-TRANSFORMATIONS/Theravada/Units/skip.txt",
+    "3-TRANSFORMATIONS/Theravada/Candidates.md",
     "3-TRANSFORMATIONS/used.md",
     "3-TRANSFORMATIONS/Theravada/Units/used.txt",
     "3-TRANSFORMATIONS/Theravada/Units/pool.json",
@@ -211,7 +214,6 @@
     "4-SYSTEM/Skills/theravada-verse-board/scan_pali.py",
     "4-SYSTEM/Skills/theravada-verse-board",
     "4-SYSTEM/Skills",
-    "3-TRANSFORMATIONS/design.md",
     "3-TRANSFORMATIONS/About Transformations.md",
     "2-RAILS/About Rails.md",
     "0-INBOX/selection-proposal-days-141-145.md",
@@ -223,7 +225,6 @@
     "1-SOURCES/Translations/en-anguttara-nikaya-sujato.md",
     "1-SOURCES/Text/Chinese Source Text/zh-amitabha-sutra.md",
     "1-SOURCES/Text/Pali Source Text/pi-anguttara-nikaya.md",
-    "1-SOURCES/Text/Chinese Source Text",
     "1-SOURCES/Text/Tibetan Source Text/bo-toh11.md",
     "Untitled.canvas",
     "1-SOURCES/Translations/en-toh11-84000.md",
@@ -235,7 +236,6 @@
     "README.md",
     "3-TRANSFORMATIONS/verse-of-the-day/day-148-loving-kindness-udv.md",
     "3-TRANSFORMATIONS/verse-of-the-day/day-002-impermanence-sa1.md",
-    "3-TRANSFORMATIONS/verse-of-the-day/day-001-friendship-dhp328.md",
-    "conflict-files-obsidian-git.md"
+    "3-TRANSFORMATIONS/verse-of-the-day/day-001-friendship-dhp328.md"
   ]
 }

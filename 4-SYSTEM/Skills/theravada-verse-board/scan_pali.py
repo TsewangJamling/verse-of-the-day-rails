@@ -69,6 +69,8 @@ for stem,(short,dflt) in TEXTS.items():
             if sp=='no': continue
         if any('…pe…' in x or '…' in x for x,_ in seg): continue
         en_lines=[E.get(i,'') for _,i in seg]
+        if any(re.search(r'Yes, sir|said this|replied|recitation|^What |\?$|\bThen\b.*\b(Buddha|Blessed One)\b', x) for x in en_lines): continue
+        if sum(1 for x in en_lines if re.search(r'[.;,:—!”’]$', x))<len(en_lines)-1: continue
         if not all(en_lines): continue
         out.append({'text':short,'ref':g,'title':title,'speaker':sp,'intro':intro[:160],
                     'pali':[t for t,_ in seg],'en':en_lines,

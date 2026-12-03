@@ -100,6 +100,8 @@ for o in json.load(open(SEG, encoding="utf-8")):
     units[uid] = {"id": uid, "theme": auto_theme(en), "text": o["text"], "words": set(re.findall(r"[a-zāīūṅñṭḍṇḷṃ’']+", en.lower()))}
     rawseg[uid] = o; order.append(uid)
 USED_IDS = set(l.strip() for l in open(USED, encoding="utf-8") if l.strip() and not l.startswith("#")) if os.path.exists(USED) else set()
+SKIP = os.path.join(folder, "skip.txt")   # verses checked by Claude and not worth proposing
+if os.path.exists(SKIP): USED_IDS |= set(l.strip() for l in open(SKIP, encoding="utf-8") if l.strip() and not l.startswith("#"))
 def similar(a, b):
     wa, wb = units[a]["words"], units[b]["words"]
     return bool(wa and wb and len(wa & wb) / len(wa | wb) >= 0.6)
