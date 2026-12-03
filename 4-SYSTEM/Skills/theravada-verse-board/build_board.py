@@ -131,9 +131,9 @@ def body_text(uid, tr=None):
     zh_t, dev_t, ru_t, th_t, my_t, vi_t = TT[pre]; pname = NAMES[pre]
     src = f"**Source:** Pali Canon › {pname} {nn}{sc_link(uid)}" + (f" · {o['title']}" if o.get("title") else "")
     out = [src, ""]
-    out += ["**Pali**", f"{pname} {nn}"] + [re.sub(r"<[^>]+>", "", l) for l in o["pali"]] + [""]
-    out += ["**English** (Bhikkhu Sujato, CC0)", f"{pname} {nn}"] + [cap(re.sub(r"<[^>]+>", "", l).replace("“","").replace("”","")) for l in o["en"]] + [""]
-    def draft(label, head, text): return [f"**{label}** (Claude draft · check with a fluent reader)", head] + text.strip().split("\n") + [""]
+    out += ["**Pali**"] + [re.sub(r"<[^>]+>", "", l) for l in o["pali"]] + [f"{pname} {nn}", ""]
+    out += ["**English** (Bhikkhu Sujato, CC0)"] + [cap(re.sub(r"<[^>]+>", "", l).replace("“","").replace("”","")) for l in o["en"]] + [f"{pname} {nn}", ""]
+    def draft(label, head, text): return [f"**{label}** (Claude draft · check with a fluent reader)"] + text.strip().split("\n") + [head, ""]
     if tr:
         import opencc
         zt = tr["zh"].strip(); zs = "\n".join(opencc.OpenCC("t2s").convert(l) for l in zt.split("\n"))

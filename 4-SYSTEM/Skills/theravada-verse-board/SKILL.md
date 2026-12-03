@@ -45,3 +45,6 @@ Write a JSON file `{ "<uid>": {"zh","hi","ne","ru","th","my","vi","mr"} }` where
 
 ## Other traditions
 Mahayana (Chinese source) and Vajrayana (Tibetan source) get their own skills once their criteria are set. They share the board script's flow and calendar.
+
+## Source name placement
+In every Week note the source name (e.g. `Dīgha Nikāya 31:4`, in each language's script) is the LAST line of each verse block, for the Pali and every translation, never above the verse.
