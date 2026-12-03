@@ -24,3 +24,31 @@ Mix many Toh sutras (`bo-toh<N>.md`), not only the Udanavarga (`bo-udanavarga.md
 2. The person marks each: `> Approved`, `> On hold`, `> Rejected`.
 3. On update: move approved ones up, write the translations (each at most 350 characters), build `Week N.md` (Wednesday to Tuesday; first set 4 to 8 Dec 2026) with dates. Prepare the next week's candidates automatically.
 4. Date rules as Theravada: same theme not within 4 days, different themes in a week.
+
+## Source names (same scheme as Udanavarga-rails)
+Layout under each approved day, exactly like the Udanavarga cards:
+
+```
+<Tibetan verse, one line per Tibetan line>
+~<short Tibetan name> ^bo-toh269-p18-1
+
+#### English
+<verse>
+~Daśadigandhakāravidhvaṃsana
+
+#### Hindi
+<verse>
+~दशदिगन्धकारविध्वंसन
+```
+- **Tibetan.** Candidates show the full Tibetan sūtra title exactly as in the sūtra's colophon, under the Source line, with an empty `**Short name:**` line. Tenzin alone chooses the short Tibetan name when he approves (for example by typing it on that line). Claude never invents or picks it. Once he has written it, Claude puts it after `~` at the end of the Tibetan verse and ends the line with the block id `^bo-toh<N>-<folio>-<n>`. If he leaves it empty, use the full title and ask.
+- **English.** The `~` line is the Sanskrit title in Latin transliteration, short, taken from the sūtra's own Sanskrit colophon (for example Toh 269: Daśadigandhakāravidhvaṃsana). Not translated.
+- **All other languages** copy the same style: the Sanskrit title transliterated into that language's script (Hindi, Nepali: Devanagari; Russian: Cyrillic). Traditional and Simplified Chinese use the canonical Chinese title of the sūtra if one is known, otherwise a transliteration, and Claude flags that for Tenzin. Add each form to a table in this file once he confirms it, so the next verse from the same sūtra copies it. Take a good look at `Udanavarga-rails/4-SYSTEM/Skills/tibetan-verse-translation/SKILL.md` for the pattern.
+- All verses from one sūtra reuse the same names.
+
+## Translation rules (from Udanavarga-rails, `tibetan-verse-translation`)
+1. English: our own, written from the Tibetan, in the elevated style of a published verse translation, one line per Tibetan line, faithful, no added ideas. 84000 only as a reference; never copied or pasted.
+2. Other languages are translated from the Tibetan with the English as guide, natural for an ordinary native reader, one verse line per Tibetan line where possible.
+3. Traditional Chinese: classical canonical style, four lines, five characters each, no modern particles; Simplified is a plain script conversion (opencc `t2s`).
+4. Every language at most 350 characters (spaces and punctuation counted, line breaks as one space).
+5. Order: English, Hindi, Nepali, Traditional Chinese, Simplified Chinese, Russian. Notes go in chat, not in the file. Never touch the Tibetan text, ids, dates or approval lines.
+- Punctuation: a stanza of equal-length lines is a ཚིགས་བཅད། form, so every line ends with a double shad `།།` (not a single `།`), including in the middle of the stanza. Apply this to the Tibetan verse as shipped.

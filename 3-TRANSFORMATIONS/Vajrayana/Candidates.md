@@ -11,9 +11,10 @@ None yet.
 ## Candidate · Toh 269 Dispelling the Darkness of the Ten Directions · Equanimity & Compassion
 **Source:** Tibetan Kangyur (Degé) › Toh 269 · folio `p18` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་ཕྱོགས་བཅུའི་མུན་པ་རྣམ་པར་སེལ་བ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-
+> Approved
 **Tibetan (source)**
 རྟག་ཏུ་སེམས་ཅན་ཐམས་ཅད་ལ། མཉམ་པ་ཉིད་ཀྱི་སེམས་བྱོས་ལ། སེམས་ཅན་དེ་ལ་མ་བརྙས་དང་། ཁྱོད་ལ་འཇིགས་པར་འབྱུང་མི་འགྱུར།།
+~ཕྱོགས་བཅུའི་མུན་པ་རྣམ་པར་སེལ་བའི་མདོ།
 
 **English** (own draft from the Tibetan)
 Always keep a mind of equality
@@ -28,6 +29,7 @@ and no fear will ever come to you.
 
 **Tibetan (source)**
 ཆོས་འགའ་སྐྱེས་པ་ཡོད་མིན་ཞིང་། འགའ་ཡང་འགག་པར་མི་འགྱུར་ཏེ། གང་གིས་ཆོས་རྣམས་དེ་ལྟར་ཤེས། དེ་ལ་འཇིགས་པ་ཅི་ཡང་མེད།།
+~ཕྱོགས་བཅུའི་མུན་པ་རྣམ་པར་སེལ་བའི་མདོ།
 
 **English** (own draft from the Tibetan)
 No phenomenon is ever born,
