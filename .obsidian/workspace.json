@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-TRANSFORMATIONS/Theravada/Week 1.md",
+                "file": "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Week 1"
+              "title": "Candidates"
             }
           }
         ]
@@ -200,6 +200,7 @@
   },
   "active": "7ed822a7ef397b58",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Theravada/Week 1.md",
     "4-SYSTEM/Skills/vajrayana-verse-board/scan_bo.py",
     "4-SYSTEM/Skills/mahayana-verse-board/scan_zh.py",
     "4-SYSTEM/Skills/vajrayana-verse-board/SKILL.md",
@@ -211,7 +212,6 @@
     "3-TRANSFORMATIONS/Mahayana/Candidates.md",
     "3-TRANSFORMATIONS/Mahayana",
     "3-TRANSFORMATIONS/Theravada/Candidates.md",
-    "3-TRANSFORMATIONS/Theravada/Week 1.md",
     "3-TRANSFORMATIONS/Theravada/Units/Board.md",
     "3-TRANSFORMATIONS/design.md",
     "3-TRANSFORMATIONS/Theravada/Units/skip.txt",
@@ -219,7 +219,6 @@
     "3-TRANSFORMATIONS/Theravada/Units/used.txt",
     "3-TRANSFORMATIONS/Theravada/Units/pool.json",
     "3-TRANSFORMATIONS/Theravada/Units",
-    "3-TRANSFORMATIONS/Theravada",
     "4-SYSTEM/Skills/theravada-verse-board/SKILL.md",
     "3-TRANSFORMATIONS/About Transformations.md",
     "2-RAILS/About Rails.md",
