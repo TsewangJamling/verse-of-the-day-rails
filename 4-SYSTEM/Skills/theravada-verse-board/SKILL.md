@@ -1,0 +1,45 @@
+---
+name: theravada-verse-board
+description: Verse of the day for the Theravada tradition from all Pali texts (Dhp, Ud, Iti, Snp, DN, MN, SN, AN). Propose candidates, mark Approved / On hold / Rejected, then date and translate approved verses into ten languages.
+---
+
+# Theravada verse board
+
+One Pali verse a day, taken from every Pali text in `1-SOURCES/Text/Pali Source Text/`, not only the Dhammapada. Pali and English (Bhikkhu Sujato, CC0) are copied from the repo. The other languages are Claude drafts. Only approved verses get a date and a translation.
+
+## Where things are
+- `3-TRANSFORMATIONS/Theravada/Candidates.md`: the one file Tenzin works in. Section **Approved** (ready for a week) and **To decide**.
+- `3-TRANSFORMATIONS/Theravada/Week N.md`: built by the script, with dates. Week 1 = 4 to 8 Dec 2026; later weeks run Wednesday to Tuesday.
+- `3-TRANSFORMATIONS/Theravada/Units/`: `pool.json` (every verse found by the scanner), `used.txt` (verses already used, never propose), `Board.md` (calendar, kept by the script), `Rejected.md`.
+- `3-TRANSFORMATIONS/Theravada/On Hold/Units.md`: verses on hold.
+- `3-TRANSFORMATIONS/used.md`: the human-readable used list for all three traditions.
+- Scripts live in `4-SYSTEM/Skills/theravada-verse-board/`. Stage them, run with `python3 -I`, and write changed files back. Ask Tenzin to close the notes in Obsidian first.
+- Never edit anything in `1-SOURCES/`.
+
+## Routine (Tenzin only types the marks)
+1. **Ask for the next week.** Run `python3 -I build_board.py <Theravada/Units> --propose`. It adds about 8 to 10 candidates to **To decide**, spread across the eight texts, no same theme near a dated day, nothing in `used.txt`.
+   - Then read each proposed verse in `pool.json` and fix problems before showing it: check the Buddha is the speaker (see the ⚠ line), drop fragments, and correct the Theme line if the keyword theme is wrong.
+2. **Tenzin marks each candidate** under its heading: `> Approved`, `> On hold` or `> Rejected`.
+3. **Ask to update.** Run the script again. Approved verses move to **Approved**. Translate each new approved verse into the nine languages (see below) and run it with `--fill FILE.json`. When there are enough approved and translated verses for the next week (5 for Week 1, 7 after), it builds `Week N.md` with dates.
+   - Rejecting or holding a dated verse in a Week note frees its day; the next update refills it from Approved.
+   - A typed `Published on DD/MM/YYYY` is kept as the verse's date.
+
+## Translating (approved verses only)
+Write a JSON file `{ "<uid>": {"zh","hi","ne","ru","th","my","vi","mr"} }` where uid is the id in the heading's script form (`dhp86`, `ud5.6:20`, `sn7.17:2`). `zh` is Traditional Chinese; Simplified is made from it by `opencc t2s`.
+- Translate from the Pali with the English as reference. Keep the verse line breaks.
+- Every translation is at most 350 characters. Check with `python3 -I check_lengths.py <Week file>`.
+- Vietnamese is a Claude draft here (the repo has no Vietnamese). Marathi uses Devanagari.
+- Titles and numerals are added by the script (Thai, Burmese and Devanagari numerals).
+- Each draft is labelled "Claude draft · check with a fluent reader". Never mark anything complete.
+
+## Rules
+- The Buddha must be the speaker. Dhp, Ud and Iti are the Buddha's. In Snp, DN, MN, SN and AN the scanner reads the lead-in line and flags `likely` or `unclear`; read the context before showing the verse. Drop verses spoken by devas, monks or others.
+- A verse is kept whole. Never join lines from different places.
+- Ecumenical wording. Use plain modern language in every translation.
+- Date rules in the script: same theme not within 4 days, different themes in a week, near-identical wording 14 days apart.
+
+## Re-scan after the source texts change
+`python3 -I scan_pali.py <1-SOURCES folder> <Theravada/Units/pool.json>` rebuilds the pool from the eight Pali texts and Sujato's English.
+
+## Other traditions
+Mahayana (Chinese source) and Vajrayana (Tibetan source) get their own skills once their criteria are set. They share the board script's flow and calendar.

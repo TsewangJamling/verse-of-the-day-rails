@@ -198,8 +198,18 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "7ed822a7ef397b58",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Theravada/Units/used.txt",
+    "3-TRANSFORMATIONS/Theravada/Units/pool.json",
+    "3-TRANSFORMATIONS/Theravada/Units",
+    "3-TRANSFORMATIONS/Theravada",
+    "4-SYSTEM/Skills/theravada-verse-board/check_lengths.py",
+    "4-SYSTEM/Skills/theravada-verse-board/build_board.py",
+    "4-SYSTEM/Skills/theravada-verse-board/SKILL.md",
+    "4-SYSTEM/Skills/theravada-verse-board/scan_pali.py",
+    "4-SYSTEM/Skills/theravada-verse-board",
+    "4-SYSTEM/Skills",
     "3-TRANSFORMATIONS/design.md",
     "3-TRANSFORMATIONS/About Transformations.md",
     "3-TRANSFORMATIONS/used.md",
@@ -216,27 +226,17 @@
     "1-SOURCES/Text/Chinese Source Text",
     "1-SOURCES/Text/Pali Source Text",
     "1-SOURCES/Text/Tibetan Source Text/bo-toh11.md",
-    "1-SOURCES/Text/Tibetan Source Text",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
     "Untitled.canvas",
-    "Attachments",
-    "Untitled.base",
     "1-SOURCES/Translations/en-toh11-84000.md",
     "2026-10-22.md",
     "Untitled 1.canvas",
     "3-TRANSFORMATIONS/verse-of-the-day/candidate-pool/tibetan.md",
     "CLAUDE.md",
     "Test Folder/test file.md",
-    "Test Folder",
     "README.md",
     "3-TRANSFORMATIONS/verse-of-the-day/day-148-loving-kindness-udv.md",
     "3-TRANSFORMATIONS/verse-of-the-day/day-002-impermanence-sa1.md",
     "3-TRANSFORMATIONS/verse-of-the-day/day-001-friendship-dhp328.md",
-    "conflict-files-obsidian-git.md",
-    "3-TRANSFORMATIONS/verse-of-the-day/discovery-by-feeling.md",
-    "3-TRANSFORMATIONS/verse-of-the-day/log.md"
+    "conflict-files-obsidian-git.md"
   ]
 }
