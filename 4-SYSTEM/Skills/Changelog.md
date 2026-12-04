@@ -2,6 +2,17 @@
 
 Record of every change to the three verse-board skills (`theravada-verse-board`, `mahayana-verse-board`, `vajrayana-verse-board`) and to `3-TRANSFORMATIONS/design.md`. Newest on top. Add a line here whenever a rule changes.
 
+## 4 Dec 2026
+
+**Vajrayana**
+- Scope written into the skill and enforced by `scan_bo.py`: Toh 8-30, 44, 45-93, 94-359 only (Buddha's words, sūtras only). Left out: Tengyur, Vinaya (for now), Tantra, Dhāraṇī, catalogue.
+- The thirteen late-translated sūtras (གསར་འགྱུར།, Toh 31-43) are Tibetan translations of Pali texts, so they are out of the Vajrayana pool. Toh 37, 41 and 42 (with `en-toh37-84000.md` and a README) moved to `1-SOURCES/Text/Pali Source Text/Tibetan Translations of Pali/`.
+- A text without an 84000 English translation may be used; candidates note when there is no English reference.
+- New list `4-SYSTEM/Vajrayana-sources-to-add.md`: the 112 in-scope Toh not yet in the vault.
+
+**Theravada**
+- Open idea, not yet a rule: when a Pali verse has a clear parallel in the Tibetan texts of Toh 31-43, show the Tibetan as an extra language line. To be decided later.
+
 ## 3 Dec 2026
 
 **All three traditions**

@@ -12,7 +12,7 @@ license: public-domain
 commercial_use: true
 derivatives_allowed: true
 attribution_required: false
-english_reference: 1-SOURCES/Translations/en-toh37-84000.md
+english_reference: 1-SOURCES/Text/Pali Source Text/Tibetan Translations of Pali/en-toh37-84000.md
 usage_status: cleared
 status: draft
 ---

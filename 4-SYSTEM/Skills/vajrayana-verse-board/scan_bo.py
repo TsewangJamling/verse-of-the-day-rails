@@ -16,10 +16,15 @@ for f in [V + '/3-TRANSFORMATIONS/used.md'] + glob.glob(V + '/3-TRANSFORMATIONS/
         for seg in re.split(r'[།\n|]', open(f, encoding='utf-8').read()):
             k = LET(seg)
             if len(k) >= 12: used.add(k)
+# Vajrayana scope (84000 numbering): Prajnaparamita 8-30, Avatamsaka 44, Ratnakuta 45-93, General Sutras 94-359.
+# Left out: Vinaya (1-7), the late-translated Theravada sutras 31-43 (kept in the Theravada folder), Tantra, Dharani, Tengyur.
+SCOPE = [(8, 30), (44, 44), (45, 93), (94, 359)]
 pool = []
 for f in sorted(os.listdir(D)):
     if not f.startswith('bo-toh'): continue
     tid = f[6:-3]
+    n = int(re.match(r'\d+', tid).group()) if re.match(r'\d+', tid) else (326 if tid == 'udanavarga' else -1)
+    if not any(a <= n <= b for a, b in SCOPE): continue   # outside the Vajrayana scope
     for l in open(D + f, encoding='utf-8'):
         m = re.search(r'\s*\^(\S+)\s*$', l)
         if l.startswith('#') or not m: continue
