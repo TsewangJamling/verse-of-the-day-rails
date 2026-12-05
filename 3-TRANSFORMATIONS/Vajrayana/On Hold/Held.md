@@ -9,6 +9,7 @@ Verses you held wait here with their text and the date they were held. After 60 
 ## Toh 56 The Bodhisattva Piṭaka · Friends & Company
 > Release
 Held on 2026-12-05
+> Realease
 **Source:** Tibetan Kangyur (Degé) › Toh 56 · folio `p132` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་བྱང་ཆུབ་སེམས་དཔའི་སྡེ་སྣོད་ཅེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
 **Tibetan (source)**
