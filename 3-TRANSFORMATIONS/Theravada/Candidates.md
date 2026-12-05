@@ -10,7 +10,7 @@ None yet.
 
 ## Candidate · Saṁyutta Nikāya 3.5:3 · Self-mastery
 **Source:** Pali Canon › Saṁyutta Nikāya 3.5:3 · [sn3.5](https://suttacentral.net/sn3.5) · Attarakkhitasutta (Saṁyutta Nikāya 3.5)
-
+> On hold
 **Pali**
 Saṁyutta Nikāya 3.5:3
 “Kāyena saṁvaro sādhu,
