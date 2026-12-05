@@ -6,6 +6,7 @@ Acts on the marks Tenzin typed before committing:
   Mahayana, Vajrayana   in Candidates.md:
       > On hold   moves the verse to <Tradition>/On Hold/Held.md with a 'Held on YYYY-MM-DD' line
       > Rejected  moves the verse to <Tradition>/Rejected/Rejected.md
+      > Release   (typed under a verse in On Hold/Held.md) puts it back into Candidates.md
       verses already dated in a Week note are removed from Candidates.md.
       A verse marked > On hold or > Rejected inside a Week note is moved the same way; its day stays in the card as an OPEN placeholder
       for Claude to refill (translations needed).
@@ -17,6 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 V = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(HERE))
 TODAY = datetime.date.today().isoformat()
 HOLDM = re.compile(r"^>[ \t]*(on hold|hold|⏸)\b.*\n?", re.I | re.M)
+RELM = re.compile(r"^>[ \t]*(release|put back)\b.*\n?", re.I | re.M)
 REJM = re.compile(r"^>[ \t]*(rejected|✘)\b.*\n?", re.I | re.M)
 def read(p): return open(p, encoding="utf-8").read()
 def write(p, t):
@@ -32,6 +34,27 @@ def theravada():
 
 def title_of(heading):
     return re.sub(r"^## (?:Candidate|Approved) · ", "", heading).strip()
+
+def release(name):
+    T = os.path.join(V, "3-TRANSFORMATIONS", name)
+    held, cand = os.path.join(T, "On Hold", "Held.md"), os.path.join(T, "Candidates.md")
+    if not (os.path.exists(held) and os.path.exists(cand)): return 0
+    parts = re.split(r"(?m)^(?=## )", read(held))
+    keep, back = [parts[0]], []
+    for p in parts[1:]:
+        if RELM.search(p):
+            b = RELM.sub("", p)
+            b = re.sub(r"^Held on [^\n]*\n", "", b, count=1, flags=re.M)
+            b = re.sub(r"\n-{3,}\s*$", "", b.rstrip())
+            back.append(re.sub(r"^## ", "## Candidate · ", b, count=1))
+        else: keep.append(p)
+    if not back: return 0
+    ct = read(cand).replace("None. Ask Claude for more candidates.\n", "")
+    for b in back:
+        if b.split("\n", 1)[0] not in ct: ct = ct.rstrip("\n") + "\n\n" + b.rstrip() + "\n"
+    write(cand, ct); write(held, "".join(keep))
+    print(f"{name}: {len(back)} released back to Candidates")
+    return len(back)
 
 def tradition(name, held_text, rej_text):
     T = os.path.join(V, "3-TRANSFORMATIONS", name)
@@ -93,4 +116,5 @@ HELD_HEAD = ("---\ntitle: {t}, verses on hold\n---\n\n# On hold\n\nVerses you he
 if __name__ == "__main__":
     theravada()
     for t in ("Mahayana", "Vajrayana"):
+        release(t)
         tradition(t, HELD_HEAD.format(t=t), REJ_HEAD.format(t=t))
