@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
+                "file": "3-TRANSFORMATIONS/Mahayana/On Hold/Held.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Candidates"
+              "title": "Held"
             }
           }
         ]
@@ -210,14 +210,14 @@
   },
   "active": "77b374d9b61bfc28",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Theravada/On Hold/Held.md",
+    "3-TRANSFORMATIONS/Vajrayana/On Hold/Held.md",
+    "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
     "3-TRANSFORMATIONS/Vajrayana/Sutra Short Names.md",
     "3-TRANSFORMATIONS/Vajrayana/Week 50 (Dec 2026).md",
     "3-TRANSFORMATIONS/Vajrayana/Week 49 (Dec 2026).md",
-    "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
-    "3-TRANSFORMATIONS/Vajrayana/On Hold/Held.md",
     "3-TRANSFORMATIONS/Vajrayana/Rejected/Rejected.md",
     "4-SYSTEM/Vajrayana-sources-to-add.md",
-    "3-TRANSFORMATIONS/Theravada/On Hold/Held.md",
     "4-SYSTEM/hooks/post-commit",
     "4-SYSTEM/hooks",
     "4-SYSTEM/Skills/commit_sync.py",
