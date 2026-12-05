@@ -9,6 +9,9 @@ Record of every change to the three verse-board skills (`theravada-verse-board`,
 - Skills live in this vault. Claude runs them from `4-SYSTEM/Skills/` and stores every improvement there, with a line here.
 
 **All three traditions**
+- Commit sync: `commit_sync.py` and the post-commit hook in `4-SYSTEM/hooks/` apply `> On hold` and `> Rejected` marks on commit. Switch on once with `git config core.hooksPath 4-SYSTEM/hooks`.
+
+**All three traditions**
 - Reject and hold rules. `> Rejected` (also after approval or once dated) moves the verse to `<Tradition>/Rejected/Rejected.md`, never proposed again. `> On hold` moves it to `<Tradition>/On Hold/Held.md` with a `Held on` date; back in the main pool, proposed again only after 60 days. Used verses never stay in Candidates.
 - Theravada `build_board.py` now writes `Rejected/Rejected.md` and `On Hold/Held.md` and releases holds after 60 days. `scan_bo.py` and `scan_zh.py` leave out Week-note verses, rejected verses and fresh holds.
 

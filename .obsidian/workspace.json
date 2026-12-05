@@ -208,8 +208,11 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "88ccd7e8fc60c120",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "4-SYSTEM/hooks/post-commit",
+    "4-SYSTEM/hooks",
+    "4-SYSTEM/Skills/commit_sync.py",
     "3-TRANSFORMATIONS/Theravada/Candidates.md",
     "3-TRANSFORMATIONS/Theravada/Week 49 (Dec 2026).md",
     "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
@@ -236,8 +239,6 @@
     "gemini-scribe/Prompts/example-expert.md",
     "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
     "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Scheduled-Tasks",
-    "gemini-scribe/Skills",
     "4-SYSTEM/Skills/Changelog.md",
     "3-TRANSFORMATIONS/Theravada/Week 1.md",
     "3-TRANSFORMATIONS/Vajrayana/Week 1.md",
@@ -246,7 +247,6 @@
     "4-SYSTEM/Skills/mahayana-verse-board/SKILL.md",
     "3-TRANSFORMATIONS/design.md",
     "4-SYSTEM/Skills/theravada-verse-board/SKILL.md",
-    "3-TRANSFORMATIONS/About Transformations.md",
-    "2-RAILS/About Rails.md"
+    "3-TRANSFORMATIONS/About Transformations.md"
   ]
 }
