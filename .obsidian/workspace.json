@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-TRANSFORMATIONS/Vajrayana/Week 49 (Dec 2026).md",
+                "file": "3-TRANSFORMATIONS/Theravada/Week 49 (Dec 2026).md",
                 "mode": "source",
                 "source": false
               },
@@ -79,8 +79,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -178,9 +177,19 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "ecc88d1373d0c559",
+            "type": "leaf",
+            "state": {
+              "type": "gemini-agent-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Agent Mode"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -199,12 +208,16 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "8d189c2007d0d3b7",
+  "active": "7ed822a7ef397b58",
   "lastOpenFiles": [
+    "2026-12-05.md",
+    "Untitled 1.canvas",
+    "Untitled.canvas",
+    "3-TRANSFORMATIONS/Vajrayana/Week 49 (Dec 2026).md",
+    "gemini-scribe/Prompts/example-expert.md",
     "3-TRANSFORMATIONS/Theravada/Week 49 (Dec 2026).md",
     "3-TRANSFORMATIONS/Mahayana/Week 49 (Dec 2026).md",
     "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
-    "gemini-scribe/Prompts/example-expert.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "gemini-scribe/Scheduled-Tasks",
     "gemini-scribe/Skills",
@@ -212,7 +225,6 @@
     "gemini-scribe/Background-Tasks",
     "gemini-scribe/Agent-Sessions",
     "gemini-scribe",
-    "3-TRANSFORMATIONS/Vajrayana/Week 49 (Dec 2026).md",
     "4-SYSTEM/Skills/Changelog.md",
     "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
     "3-TRANSFORMATIONS/Theravada/Candidates.md",
@@ -234,9 +246,6 @@
     "0-INBOX/used.md",
     "0-INBOX/selection-proposal-day-122.md",
     "2-RAILS/Verses/an-5-198.md",
-    "0-INBOX/three-traditions-design.md",
-    "0-INBOX/day129-133/SCREEN-BRIEF.md",
-    "Untitled.canvas",
-    "Untitled 1.canvas"
+    "0-INBOX/three-traditions-design.md"
   ]
 }
