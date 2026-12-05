@@ -11,7 +11,7 @@ None yet.
 ## Candidate · Toh 156 The Questions of Anavatapta · Heedfulness
 **Source:** Tibetan Kangyur (Degé) › Toh 156 · folio `p462` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་ཀླུའི་རྒྱལ་པོ་མ་དྲོས་པས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-
+> Approve
 **Tibetan (source)**
 བྱང་ཆུབ་སེམས་དཔའ་མཁས་པ་གང་དག་ཅིག། སངས་རྒྱས་བྱང་ཆུབ་རྗེས་སུ་ཐོབ་འདོད་པ། དེས་ནི་བག་མེད་སྤྱོད་པ་རྣམ་སྤངས་ནས། རྟག་ཏུ་བག་ཡོད་པ་ལ་བརྩོན་འགྲུས་བྱ།།
 ཀླུའི་རྒྱལ་པོ་མ་དྲོས་པས་ཞུས་པའི་མདོ།
@@ -88,3 +88,16 @@ those who light up the world are rare.
 Like the udumbara flower,
 they appear in the world only now and then.
 
+## Candidate · Toh 56 The Bodhisattva Piṭaka · Friends & Company
+> **Source:** Tibetan Kangyur (Degé) › Toh 56 · folio `p132` · spoken by the Buddha
+**Tibetan title:** འཕགས་པ་བྱང་ཆུབ་སེམས་དཔའི་སྡེ་སྣོད་ཅེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
+**Tibetan (source)**
+ཇི་ལྟར་གྲོགས་པོ་བསྟེན་པ་དང་། ཇི་ལྟར་ཉེ་བར་བསྟེན་པ་ལྟར། དེ་དག་ཡང་དང་ཡང་བསྙེན་པས། དེ་ཡང་དེ་དང་འདྲ་བར་འགྱུར།།
+བྱང་ཆུབ་སེམས་དཔའི་སྡེ་སྣོད་ཀྱི་མདོ།
+
+**English** (own draft from the Tibetan)
+However one keeps company with friends,
+however one stays close to others,
+by relying on them again and again
+one becomes just like them.
+[Bodhisattvapiṭaka sūtra](https://library.bdrc.io/show/bdr:WA0RKI0056)
