@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-TRANSFORMATIONS/Theravada/Week 49 (Dec 2026).md",
+                "file": "3-TRANSFORMATIONS/Theravada/Units/Board.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Week 49 (Dec 2026)"
+              "title": "Board"
             }
           }
         ]
@@ -210,12 +210,13 @@
   },
   "active": "7ed822a7ef397b58",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Theravada/Candidates.md",
+    "3-TRANSFORMATIONS/Theravada/Week 49 (Dec 2026).md",
     "2026-12-05.md",
     "Untitled 1.canvas",
     "Untitled.canvas",
     "3-TRANSFORMATIONS/Vajrayana/Week 49 (Dec 2026).md",
     "gemini-scribe/Prompts/example-expert.md",
-    "3-TRANSFORMATIONS/Theravada/Week 49 (Dec 2026).md",
     "3-TRANSFORMATIONS/Mahayana/Week 49 (Dec 2026).md",
     "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
     "gemini-scribe/Scheduled-Tasks/Runs",
@@ -227,7 +228,6 @@
     "gemini-scribe",
     "4-SYSTEM/Skills/Changelog.md",
     "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
-    "3-TRANSFORMATIONS/Theravada/Candidates.md",
     "3-TRANSFORMATIONS/Theravada/Week 1.md",
     "3-TRANSFORMATIONS/Vajrayana/Week 1.md",
     "3-TRANSFORMATIONS/Mahayana/Week 1.md",
