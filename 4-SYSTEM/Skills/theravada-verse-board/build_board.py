@@ -10,8 +10,8 @@ Usage:
 
 Flow. VOD/Candidates.md has two sections: "Approved" (ready for a week) and "To decide". The user types under a heading:
     > Approved   the verse moves to the Approved section and is translated into the nine other languages
-    > On hold    cut and kept, with its text, in VOD/On Hold/<Text>.md  (type > Release there to bring it back)
-    > Rejected   cut and kept for good in <Text>/Rejected.md
+    > On hold    cut and kept, with its text and date, in VOD/On Hold/Held.md; after 60 days it is back in the main pool and can be proposed again (type > Release there to bring it back sooner)
+    > Rejected   cut and kept for good in VOD/Rejected/Rejected.md
 When enough approved and translated verses are waiting, the script builds the next calendar week (Wednesday to Tuesday;
 Day 1 = 04/12/2026, Week 1 = Day 1-5): it picks the verses and gives each a date, no same theme within 4 days, different
 themes in a week, near-identical wording 14 days apart, and writes VOD/Week N.md. Marking a dated verse in a Week note
@@ -29,9 +29,11 @@ def opt(name, default=None):
 seed = int(opt("--seed", 1))
 TODAY = datetime.date.fromisoformat(opt("--today")) if opt("--today") else datetime.date.today()
 START = datetime.date.fromisoformat(opt("--start")) if opt("--start") else datetime.date(2026, 12, 4)
-SEG, BOARD, REJ = (os.path.join(folder, f) for f in ("pool.json", "Board.md", "Rejected.md"))
+SEG, BOARD = (os.path.join(folder, f) for f in ("pool.json", "Board.md"))
+REJ = os.path.join(vod, "Rejected", "Rejected.md")
 USED = os.path.join(folder, "used.txt")
-HOLD = os.path.join(vod, "On Hold", os.path.basename(os.path.abspath(folder)) + ".md")
+HOLD = os.path.join(vod, "On Hold", "Held.md")
+HELD_DAYS = 60   # a held verse goes back to the main pool after this many days
 CAND = os.path.join(vod, "Candidates.md")
 LIMIT = 350
 NAMES = {"dhp": "Dhammapada", "ud": "Udāna", "iti": "Itivuttaka", "snp": "Sutta Nipāta", "dn": "Dīgha Nikāya",
@@ -199,9 +201,14 @@ for p in files: take(p, "week")
 take(CAND, "cand")
 bank_order = {u: i for i, u in enumerate(items)}     # approval order = order of reading (Candidates.md Approved section first)
 rej_old, hold_old = read_entries(REJ), read_entries(HOLD)
+HELDRE = re.compile(r"^Held on (\d{4})-(\d{2})-(\d{2})\s*$", re.M)
+def held_date(b):
+    m = HELDRE.search(b)
+    return datetime.date(*map(int, m.groups())) if m else None
 released = [u for u, b in hold_old.items() if RELM.search(b) and u in units]
+expired = [u for u, b in hold_old.items() if held_date(b) and (TODAY - held_date(b)).days >= HELD_DAYS and u not in released]
 rej_all = set(rej_old) | set(rej_new)
-hold_all = (set(hold_old) - set(released)) | set(hold_new)
+hold_all = (set(hold_old) - set(released) - set(expired)) | set(hold_new)
 for u in list(items):
     if u in rej_all or u in hold_all: del items[u]
 for u in released:
@@ -344,15 +351,17 @@ if rej_new:
         blk = REJM.sub("", re.sub(r"^## (?:Day \d+ · |Candidate · |Approved · )?", "## ", blk, count=1))
         old += "\n" + re.sub(r"\n{3,}", "\n\n", blk).rstrip() + "\n\n---\n"
     write(REJ, old)
-if hold_new or released:
+if hold_new or released or expired:
     text = ("---\ntitle: " + os.path.basename(os.path.abspath(folder)) + ", verses on hold\n---\n\n# On hold (not decided yet)\n\n"
-            "Verses you are unsure about wait here, with their text. To bring one back, type `> Release` under its heading "
-            "and ask Claude to update; it returns to Candidates (To decide). To drop one for good, type `> Rejected` instead.\n")
+            "Verses you held wait here with their text and the date they were held. After 60 days a held verse goes back to the main pool and "
+            "can be proposed again. To bring one back sooner, type `> Release` under its heading and ask Claude to update; it returns to "
+            "Candidates (To decide). To drop one for good, type `> Rejected` instead.\n")
     for uid, blk in hold_old.items():
-        if uid in released or REJM.search(blk): continue
+        if uid in released or uid in expired or REJM.search(blk): continue
         text += "\n" + blk + "\n\n---\n"
     for uid, blk in hold_new.items():
         blk = HOLDM.sub("", re.sub(r"^## (?:Day \d+ · |Candidate · |Approved · )?", "## ", blk, count=1))
+        _h, _, _r = blk.partition("\n"); blk = _h + "\nHeld on " + TODAY.isoformat() + "\n" + _r
         text += "\n" + re.sub(r"\n{3,}", "\n\n", blk).rstrip() + "\n\n---\n"
     write(HOLD, text)
 
@@ -379,7 +388,7 @@ write(BOARD, "\n".join(out) + "\n")
 
 # ---------- report ----------
 print(f"{len(occ)} verses dated, {len(bank)} approved waiting, {len(cand)} to decide, {len(rej_new)} newly rejected, "
-      f"{len(hold_new)} newly on hold, {len(released)} released, {len(proposed)} proposed")
+      f"{len(hold_new)} newly on hold, {len(released)} released, {len(expired)} back in the pool, {len(proposed)} proposed")
 if placed:
     print(f"built {wlabel(week_of(placed[0][1]))}:")
     for u, d, lv in sorted(placed, key=lambda x: x[1]):

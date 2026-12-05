@@ -48,3 +48,9 @@ Weeks are named `Week <number> (<Mon> <YYYY>)`: Week 49 (Dec 2026) = 4 to 8 Dec 
 - **Full weeks only:** build a Week card only when every day in it has an approved verse (5 for Week 49, 7 after). With fewer approved, build nothing; keep them in Approved and tell Tenzin how many are still needed.
 
 - **Skills live in this vault.** Run the skill from its folder in `4-SYSTEM/Skills/`, never from another copy. Save every improvement to the skill, its scripts and `3-TRANSFORMATIONS/design.md` back into the vault, and add a line to `4-SYSTEM/Skills/Changelog.md`.
+
+## Used, rejected and held verses (same in all three traditions)
+- **Used:** once a verse is dated in a Week note it is removed from `Candidates.md`. A used verse never stays in the list.
+- **Rejected:** if Tenzin is unhappy with a verse, even after approving it or after it has a date, he types `> Rejected` under it (in Candidates or in the Week note). It moves to `3-TRANSFORMATIONS/Mahayana/Rejected/Rejected.md` and is never proposed again. A dated verse's day is freed and refilled from Approved at the next update; with nothing approved, the day stays open until a new verse is approved.
+- **On hold:** `> On hold` sends the verse back to the main pool. It is recorded in `3-TRANSFORMATIONS/Mahayana/On Hold/Held.md` with its text and a line `Held on YYYY-MM-DD`. It is not proposed again for 60 days; after that it can come back as a candidate. `> Release` under it in Held.md brings it back sooner.
+- On update Claude moves each marked block by hand into those files (adding the `Held on` date) and the scanner (`scan_zh.py`) leaves out Week-note verses, rejected verses and holds younger than 60 days.

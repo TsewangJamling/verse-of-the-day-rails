@@ -13,7 +13,7 @@ One Pali verse a day, taken from every Pali text in `1-SOURCES/Text/Pali Source 
 - `3-TRANSFORMATIONS/Theravada/Candidates.md`: the one file Tenzin works in. Section **Approved** (ready for a week) and **To decide**.
 - `3-TRANSFORMATIONS/Theravada/Week N (Mon YYYY).md`, e.g. `Week 49 (Dec 2026).md` = 4 to 8 Dec 2026: built by the script, with dates; later weeks run Wednesday to Tuesday.
 - `3-TRANSFORMATIONS/Theravada/Units/`: `pool.json` (every verse found by the scanner), `used.txt` (verses already used, never propose), `Board.md` (calendar, kept by the script), `Rejected.md`.
-- `3-TRANSFORMATIONS/Theravada/On Hold/Units.md`: verses on hold.
+- `3-TRANSFORMATIONS/Theravada/Rejected/Rejected.md`: rejected verses. `3-TRANSFORMATIONS/Theravada/On Hold/Held.md`: held verses with their date.
 - `3-TRANSFORMATIONS/used.md`: the human-readable used list for all three traditions.
 - Scripts live in `4-SYSTEM/Skills/theravada-verse-board/`. Stage them, run with `python3 -I`, and write changed files back. Ask Tenzin to close the notes in Obsidian first.
 - Never edit anything in `1-SOURCES/`.
@@ -66,3 +66,9 @@ Weeks are named `Week <number> (<Mon> <YYYY>)`. 4 to 8 Dec 2026 is Week 49 (Dec 
 - **Full weeks only:** build a Week card only when every day in it has an approved verse (5 for Week 49, 7 after). With fewer approved, build nothing; keep them in Approved and tell Tenzin how many are still needed.
 
 - **Skills live in this vault.** Run the skill from its folder in `4-SYSTEM/Skills/`, never from another copy. Save every improvement to the skill, its scripts and `3-TRANSFORMATIONS/design.md` back into the vault, and add a line to `4-SYSTEM/Skills/Changelog.md`.
+
+## Used, rejected and held verses (same in all three traditions)
+- **Used:** once a verse is dated in a Week note it is removed from `Candidates.md`. A used verse never stays in the list.
+- **Rejected:** if Tenzin is unhappy with a verse, even after approving it or after it has a date, he types `> Rejected` under it (in Candidates or in the Week note). It moves to `3-TRANSFORMATIONS/Theravada/Rejected/Rejected.md` and is never proposed again. A dated verse's day is freed and refilled from Approved at the next update; with nothing approved, the day stays open until a new verse is approved.
+- **On hold:** `> On hold` sends the verse back to the main pool. It is recorded in `3-TRANSFORMATIONS/Theravada/On Hold/Held.md` with its text and a line `Held on YYYY-MM-DD`. It is not proposed again for 60 days; after that it can come back as a candidate. `> Release` under it in Held.md brings it back sooner.
+- The script does all of this on update (`build_board.py`: `HELD_DAYS = 60`).

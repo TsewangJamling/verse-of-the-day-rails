@@ -9,13 +9,21 @@ D = V + "/1-SOURCES/Text/Tibetan Source Text/"
 LET = lambda s: re.sub(r'[^ཀ-ྼ]', '', s)
 def syl(s): return len([x for x in re.split(r'་', re.sub(r'[༄༅༈༑།\s]+', ' ', s).strip().replace(' ', '་')) if x])
 BUD = LET('བཅོམ་ལྡན་འདས'); SAID = (LET('གསུངས'), LET('བཀའ་སྩལ'))   # the Blessed One ... spoke / said
-# used verses: every Tibetan segment in used.md and the Vajrayana week files
+# used verses: every Tibetan segment in used.md, the Vajrayana week files, the Rejected folder, and verses held less than 60 days ago
+import datetime
+HELD_DAYS = 60
 used = set()
-for f in [V + '/3-TRANSFORMATIONS/used.md'] + glob.glob(V + '/3-TRANSFORMATIONS/Vajrayana/Week *.md'):
-    if os.path.exists(f):
-        for seg in re.split(r'[།\n|]', open(f, encoding='utf-8').read()):
-            k = LET(seg)
-            if len(k) >= 12: used.add(k)
+def add_used(text):
+    for seg in re.split(r'[།\n|]', text):
+        k = LET(seg)
+        if len(k) >= 12: used.add(k)
+for f in [V + '/3-TRANSFORMATIONS/used.md'] + glob.glob(V + '/3-TRANSFORMATIONS/Vajrayana/Week *.md') + glob.glob(V + '/3-TRANSFORMATIONS/Vajrayana/Rejected/*.md'):
+    if os.path.exists(f): add_used(open(f, encoding='utf-8').read())
+for f in glob.glob(V + '/3-TRANSFORMATIONS/Vajrayana/On Hold/*.md'):   # held verses come back after 60 days
+    for blk in re.split(r'\n-{3,}\s*\n', open(f, encoding='utf-8').read()):
+        m = re.search(r'^Held on (\d{4})-(\d{2})-(\d{2})\s*$', blk, re.M)
+        if m and (datetime.date.today() - datetime.date(*map(int, m.groups()))).days >= HELD_DAYS: continue
+        add_used(blk)
 # Vajrayana scope (84000 numbering): Prajnaparamita 8-30, Avatamsaka 44, Ratnakuta 45-93, General Sutras 94-359.
 # Left out: Vinaya (1-7), the late-translated Theravada sutras 31-43 (kept in the Theravada folder), Tantra, Dharani, Tengyur.
 SCOPE = [(8, 30), (44, 44), (45, 93), (94, 359)]

@@ -55,3 +55,4 @@ sources: [chat]
 - A Week card is built only when approved verses exist for every day in it. Fewer than that: no card, the approved verses wait in Candidates.
 
 - Skills live in `4-SYSTEM/Skills/` in this vault. Claude runs them from there and stores every improvement there, with a line in `Changelog.md`.
+- A verse leaves Candidates once it is dated in a Week note. `> Rejected` (even after approval) sends it to `<Tradition>/Rejected/Rejected.md`, never to be proposed again. `> On hold` sends it back to the main pool via `<Tradition>/On Hold/Held.md`, with the date; it can be proposed again after 60 days. Same in all three traditions.
