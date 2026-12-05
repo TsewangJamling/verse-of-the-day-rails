@@ -53,3 +53,5 @@ sources: [chat]
 - No brackets and no `~` in source names; the source name is plain text on the last line of each verse block.
 
 - A Week card is built only when approved verses exist for every day in it. Fewer than that: no card, the approved verses wait in Candidates.
+
+- Skills live in `4-SYSTEM/Skills/` in this vault. Claude runs them from there and stores every improvement there, with a line in `Changelog.md`.

@@ -325,3 +325,84 @@ Kinh Phật Tự Thuyết 6.2:10
 दुसऱ्यावर अवलंबून जगू नका,
 आणि धर्माचा वापर पैसे कमावण्यासाठी करू नका.
 उदान ६.२:१०
+
+## Day 5 · Udāna 2.7:6 · Heedfulness
+Published on 08/12/2026
+**Source:** Pali Canon › Udāna 2.7:6 · [ud2.7](https://suttacentral.net/ud2.7) · Ekaputtakasutta (Udāna 2.7)
+
+**Pali**
+Ye ve divā ca ratto ca,
+Appamattā jahanti piyarūpaṁ;
+Te ve khaṇanti aghamūlaṁ,
+Maccuno āmisaṁ durativattan”ti.
+Udāna 2.7:6
+
+**English** (Bhikkhu Sujato, CC0)
+The diligent, who day and night
+Give up what seems pleasant,
+Dig out the root of gloom—
+Death’s bait so hard to escape.
+Udāna 2.7:6
+
+**Traditional Chinese** (Claude draft · check with a fluent reader)
+那些日夜精進不放逸的人，
+捨棄了看似可愛的事物，
+他們挖出憂惱的根，
+那是死神難以逃脫的誘餌。
+自說經 2.7:6
+
+**Hindi** (Claude draft · check with a fluent reader)
+जो अप्रमत्त दिन और रात
+प्रिय लगने वाली चीज़ों को त्याग देते हैं,
+वे दुख की जड़ को खोद डालते हैं,
+जो मृत्यु का चारा है और जिससे बचना कठिन है।
+उदान २.७:६
+
+**Nepali** (Claude draft · check with a fluent reader)
+जो अप्रमत्त भई दिन र रात
+प्रिय लाग्ने कुराहरू त्याग्छन्,
+तिनले शोकको जरा खन्दछन्,
+जुन मृत्युको चारो हो र जसबाट बच्न कठिन छ।
+उदान २.७:६
+
+**Simplified Chinese** (Claude draft · check with a fluent reader)
+那些日夜精进不放逸的人，
+舍弃了看似可爱的事物，
+他们挖出忧恼的根，
+那是死神难以逃脱的诱饵。
+自说经 2.7:6
+
+**Russian** (Claude draft · check with a fluent reader)
+Кто усердно, днём и ночью,
+Отказывается от приятного,
+Тот вырывает корень скорби —
+Приманку Смерти, от которой так трудно уйти.
+Удана 2.7:6
+
+**Thai** (Claude draft · check with a fluent reader)
+ผู้ไม่ประมาททั้งกลางวันและกลางคืน
+ละสิ่งที่ดูน่ารักน่าชื่นใจ
+ย่อมขุดรากแห่งทุกข์
+อันเป็นเหยื่อของมัจจุ ที่ยากจะหลีกพ้น
+อุทาน ๒.๗:๖
+
+**Burmese** (Claude draft · check with a fluent reader)
+နေ့ညမပြတ် မမေ့မလျော့သူတို့သည်
+နှစ်လိုဖွယ်ရာကို စွန့်ကြကုန်၏။
+ဝမ်းနည်းခြင်း၏ အမြစ်ကို တူးဖျက်ကြကုန်၏၊
+ထိုအမြစ်သည် မရဏာ၏ ငါးစာဖြစ်၍ လွတ်မြောက်ရန် ခက်၏။
+ဥဒါန်း ၂.၇:၆
+
+**Vietnamese** (Claude draft · check with a fluent reader)
+Những ai tinh cần ngày và đêm,
+Bỏ những gì tưởng chừng đáng yêu,
+Đào bật gốc rễ của sầu muộn,
+Mồi nhử của thần chết, thật khó thoát.
+Kinh Phật Tự Thuyết 2.7:6
+
+**Marathi** (Claude draft · check with a fluent reader)
+जे अप्रमत्त दिवस आणि रात्र
+प्रिय वाटणाऱ्या गोष्टी सोडून देतात,
+ते दुःखाचे मूळ उपटून टाकतात,
+जे मृत्यूचे आमिष आहे आणि ज्यातून सुटणे कठीण आहे.
+उदान २.७:६

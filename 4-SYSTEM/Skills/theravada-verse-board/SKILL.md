@@ -29,6 +29,9 @@ One Pali verse a day, taken from every Pali text in `1-SOURCES/Text/Pali Source 
 ## Translating (approved verses only)
 Write a JSON file `{ "<uid>": {"zh","hi","ne","ru","th","my","vi","mr"} }` where uid is the id in the heading's script form (`dhp86`, `ud5.6:20`, `sn7.17:2`). `zh` is Traditional Chinese; Simplified is made from it by `opencc t2s`.
 - Translate from the Pali with the English as reference. Keep the verse line breaks.
+- Before running with `--fill`, install the converter once per session: `pip install --break-system-packages opencc-python-reimplemented` (the script needs `opencc` for Simplified Chinese).
+- Never use `--partial`. A week is built only when every day has an approved verse. If a dated verse is rejected or held later, its day is refilled from Approved at the next update.
+- After the update, check that the Week note has every day and that `Units/Board.md` lists no open days for it.
 - Every translation is at most 350 characters. Check with `python3 -I check_lengths.py <Week file>`.
 - Vietnamese is a Claude draft here (the repo has no Vietnamese). Marathi uses Devanagari.
 - Titles and numerals are added by the script (Thai, Burmese and Devanagari numerals).
@@ -61,3 +64,5 @@ Weeks are named `Week <number> (<Mon> <YYYY>)`. 4 to 8 Dec 2026 is Week 49 (Dec 
 - No brackets and no `~` in source names; the source name is plain text on the last line of each verse block.
 
 - **Full weeks only:** build a Week card only when every day in it has an approved verse (5 for Week 49, 7 after). With fewer approved, build nothing; keep them in Approved and tell Tenzin how many are still needed.
+
+- **Skills live in this vault.** Run the skill from its folder in `4-SYSTEM/Skills/`, never from another copy. Save every improvement to the skill, its scripts and `3-TRANSFORMATIONS/design.md` back into the vault, and add a line to `4-SYSTEM/Skills/Changelog.md`.

@@ -2,6 +2,20 @@
 
 Record of every change to the three verse-board skills (`theravada-verse-board`, `mahayana-verse-board`, `vajrayana-verse-board`) and to `3-TRANSFORMATIONS/design.md`. Newest on top. Add a line here whenever a rule changes.
 
+## 5 Dec 2026
+
+**All three traditions**
+- A Week card is built only when every day in it has an approved verse. Fewer than that: no card, the approved verses wait in Candidates. Never use `--partial`.
+- Skills live in this vault. Claude runs them from `4-SYSTEM/Skills/` and stores every improvement there, with a line here.
+
+**Theravada**
+- Before `--fill`, install the converter: `pip install --break-system-packages opencc-python-reimplemented`.
+- After each update, check the Week note has every day and `Units/Board.md` shows no open days for it.
+- Week 49 got its fifth verse (8 Dec, Udāna 2.7:6) after the first build had only four days.
+
+**Mahayana**
+- Source lines never carry a Sanskrit title, only the name and the Taishō number. A Sanskrit title may appear in a note only if it is attested, never a reconstructed one. T389 survives only in Chinese and is widely thought to be a Chinese composition, so it gets none.
+
 ## 4 Dec 2026
 
 **Vajrayana**

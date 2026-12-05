@@ -8,34 +8,32 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 
 ## Calendar
 
-### Week 1 · 4 Dec 2026 to 8 Dec 2026
+### Week 49 (Dec 2026) · 4 Dec 2026 to 8 Dec 2026
 
 - Fri 4 Dec 2026 · Day 1 · Dīgha Nikāya 31:4 · Speech
 - Sat 5 Dec 2026 · Day 2 · Itivuttaka 26:4 · Generosity
 - Sun 6 Dec 2026 · Day 3 · Dhammapada 168 · Virtue & Conduct
 - Mon 7 Dec 2026 · Day 4 · Udāna 6.2:10 · Effort
+- Tue 8 Dec 2026 · Day 5 · Udāna 2.7:6 · Heedfulness
 
 ## Open days
 
-- Week 1: full
-- Week 2: 9 Dec, 10 Dec, 11 Dec, 12 Dec, 13 Dec, 14 Dec, 15 Dec
-- Week 3: 16 Dec, 17 Dec, 18 Dec, 19 Dec, 20 Dec, 21 Dec, 22 Dec
-- Week 4: 23 Dec, 24 Dec, 25 Dec, 26 Dec, 27 Dec, 28 Dec, 29 Dec
+- Week 49 (Dec 2026): full
+- Week 50 (Dec 2026): 9 Dec, 10 Dec, 11 Dec, 12 Dec, 13 Dec, 14 Dec, 15 Dec
+- Week 51 (Dec 2026): 16 Dec, 17 Dec, 18 Dec, 19 Dec, 20 Dec, 21 Dec, 22 Dec
+- Week 52 (Dec 2026): 23 Dec, 24 Dec, 25 Dec, 26 Dec, 27 Dec, 28 Dec, 29 Dec
 
 ## Approved, waiting for a week (0)
 
 
-## To decide (10)
+## To decide (7)
 
+- Saṁyutta Nikāya 3.5:3 · Self-mastery
 - Aṅguttara Nikāya 5.31:9 · The World
-- Udāna 2.7:6 · Heedfulness
 - Itivuttaka 2:3 · Anger & Forbearance
 - Dhammapada 276 · Meditation
 - Saṁyutta Nikāya 17.35:7 · Karma
-- Majjhima Nikāya 62:29 · Impermanence & Death
-- Sutta Nipāta 2.12:2 · Dhamma & Teachers
 - Sutta Nipāta 1.7:5 · Loving-kindness
-- Majjhima Nikāya 47:13 · Purity
 - Aṅguttara Nikāya 4.19:4 · Fools & Ignorance
 
 ## On hold (0)
