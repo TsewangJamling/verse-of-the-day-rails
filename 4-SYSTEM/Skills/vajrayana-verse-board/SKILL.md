@@ -29,8 +29,9 @@ The scanner marks a stanza as Buddha-spoken when the lead-in names བཅོམ�
 ## Routine
 1. Propose: run `python3 -I scan_bo.py <vault> <outdir>` from this skill's folder (it finds 4-line stanzas, keeps the Buddha-spoken ones, drops verses listed in `3-TRANSFORMATIONS/used.md` and the Vajrayana Week files, and writes `bo_buddha.json`; the pool is regenerated each time, never stored), then screen by the criteria: it must stand alone, with no reference back to earlier text, show the best 7 to 10 in `Candidates.md`.
 2. The person marks each: `> Approved`, `> On hold`, `> Rejected`.
-3. On update: move approved ones up, write the translations (each at most 350 characters), build the Week note (Wednesday to Tuesday; first set 4 to 8 Dec 2026 = `Week 49 (Dec 2026).md`) with dates. Prepare the next week's candidates automatically. Then remove every verse that now has a date in a Week note from `Candidates.md`, so a used verse never stays in the list.
-4. Date rules as Theravada: same theme not within 4 days, different themes in a week.
+3. **Short-name step (every time):** when Tenzin has approved enough verses for a week, first send him the list of sūtras that have no short Tibetan name yet (full Tibetan title from the colophon, Toh number, Sanskrit title). Wait for his short names, add them to the table below, and only then write the translations and build the week card. Accept `> Approve` as well as `> Approved`.
+4. On update: move approved ones up, write the translations (each at most 350 characters), build the Week note (Wednesday to Tuesday; first set 4 to 8 Dec 2026 = `Week 49 (Dec 2026).md`) with dates. Prepare the next week's candidates automatically. Then remove every verse that now has a date in a Week note from `Candidates.md`, so a used verse never stays in the list.
+5. Date rules as Theravada: same theme not within 4 days, different themes in a week.
 
 ## Source names (Vajrayana only; modelled on Udanavarga-rails)
 Layout of an approved day in the Week note, after the Source line and the `**Tibetan title:**` line:
@@ -63,6 +64,10 @@ Daśadigandhakāravidhvaṃsana sūtra
 | 127 | ཏིང་ངེ་འཛིན་གྱི་རྒྱལ་པོའི་མདོ། | Samādhirāja sūtra | 《月燈三昧經》 |
 | 207 | གླང་པོའི་རྩལ་གྱི་མདོ། | Hastikakṣya sūtra | 《象腋經》 |
 | 160 | ཚངས་པས་ཞུས་པའི་མདོ། | Brahmaviśeṣacintiparipṛcchā sūtra (not Brahmaparipṛcchā, another sūtra) | 《思益梵天所問經》 |
+| 198 | བྱམས་པ་འཇུག་པའི་མདོ། | Maitreyaprasthāna sūtra | to confirm |
+| 189 | ཚངས་པའི་དཔལ་ལུང་བསྟན་པའི་མདོ། | Brahmaśrīvyākaraṇa sūtra | to confirm |
+| 124 | དཀོན་མཆོག་འབྱུང་གནས་ཀྱི་མདོ། | Ratnākara sūtra | to confirm |
+| 101 | དགེ་བའི་རྩ་བ་ཡོངས་སུ་འཛིན་པའི་མདོ། | Kuśalamūlasaṃparigraha sūtra | to confirm |
 
 ## Translation rules (from Udanavarga-rails, `tibetan-verse-translation`)
 1. English: our own, written from the Tibetan, in the elevated style of a published verse translation, one line per Tibetan line, faithful, no added ideas. 84000 only as a reference; never copied or pasted.
@@ -91,3 +96,6 @@ Weeks are named `Week <number> (<Mon> <YYYY>)`: Week 49 (Dec 2026) = 4 to 8 Dec 
 
 ## Commit sync (hold and reject happen on commit)
 A git post-commit hook (`4-SYSTEM/hooks/post-commit`, switched on once with `git config core.hooksPath 4-SYSTEM/hooks`) runs `4-SYSTEM/Skills/commit_sync.py` after every commit. It acts on the `> On hold` and `> Rejected` marks Tenzin committed: Theravada through `build_board.py`; Mahayana and Vajrayana by moving the verse out of `Candidates.md` into `On Hold/Held.md` or `Rejected/Rejected.md`, and removing verses already dated in a Week note. A verse marked held or rejected inside a Mahayana or Vajrayana Week card is moved the same way, and its day stays in the card as `OPEN` for Claude to refill. `> Release` typed under a verse in `On Hold/Held.md` puts it back into `Candidates.md` on the next commit. It cannot approve, translate or build weeks: those need Claude, who does them when Tenzin asks. If the hook is not switched on, do the same moves by hand at the next update. Log: `.git/sync-log.txt`.
+
+## Standing step: approvals become a week card
+Whenever Tenzin writes about the verse board (or says he approved or committed), first check `Candidates.md` in all three traditions. If a tradition has enough approved verses for a full week (5 for Week 49, 7 after; `> Approved` or `> Approve` both count), do the whole job without being asked again: first send Tenzin the list of sūtras that have no short Tibetan name yet (full Tibetan title and Sanskrit), wait for his short names, translate the verses, build the next Week card with dates, remove the used verses from Candidates, and prepare the next candidates. Tell Tenzin in a line which week card is ready. With fewer approved than a full week, build nothing and say how many more are needed.

@@ -48,7 +48,7 @@ TT = {  # per text: zh, hi/ne/mr, ru, th, my, vi
  "sn": ("相應部", "संयुत्तनिकाय", "Самъютта-никая", "สังยุตตนิกาย", "သံယုတ္တနိကာယ်", "Kinh Tương Ưng Bộ"),
  "an": ("增支部", "अङ्गुत्तरनिकाय", "Ангуттара-никая", "อังคุตตรนิกาย", "အင်္ဂုတ္တရနိကာယ်", "Kinh Tăng Chi Bộ")}
 FIRST_LEN = ((1 - START.weekday()) % 7) + 1
-APP = re.compile(r"^>\s*(approved|✔)\b", re.I | re.M)
+APP = re.compile(r"^>\s*(approved?|✔)\b", re.I | re.M)
 REJM = re.compile(r"^>\s*(rejected|✘)\b", re.I | re.M)
 HOLDM = re.compile(r"^>\s*(on hold|hold|⏸)\b", re.I | re.M)
 RELM = re.compile(r"^>\s*(release|put back)\b", re.I | re.M)

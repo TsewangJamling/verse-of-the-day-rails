@@ -9,6 +9,12 @@ Record of every change to the three verse-board skills (`theravada-verse-board`,
 - Skills live in this vault. Claude runs them from `4-SYSTEM/Skills/` and stores every improvement there, with a line here.
 
 **All three traditions**
+- Standing step: whenever Tenzin writes about the board, Claude checks all three Candidates files and builds a Week card as soon as a full week is approved (Vajrayana: long-name list first). `> Approve` counts as `> Approved` (the Theravada script accepts both).
+
+**Vajrayana**
+- Short-name step: every time 7 verses are approved, Claude first lists the sūtras that need a short Tibetan name, Tenzin gives the names, then the week card is built. `> Approve` is accepted as well as `> Approved`.
+
+**All three traditions**
 - Commit sync: `commit_sync.py` and the post-commit hook in `4-SYSTEM/hooks/` apply `> On hold` and `> Rejected` marks on commit. Held or rejected verses inside a Mahayana or Vajrayana Week card leave an `OPEN` day for Claude to refill. `> Release` under a held verse puts it back into Candidates (it was missing for Mahayana and Vajrayana; fixed 5 Dec). Switch on once with `git config core.hooksPath 4-SYSTEM/hooks`.
 
 **All three traditions**
