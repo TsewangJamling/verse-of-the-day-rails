@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-TRANSFORMATIONS/Theravada/On Hold/Held.md",
+                "file": "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Held"
+              "title": "Candidates"
             }
           }
         ]
@@ -208,8 +208,10 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "88ccd7e8fc60c120",
   "lastOpenFiles": [
+    "4-SYSTEM/Vajrayana-sources-to-add.md",
+    "3-TRANSFORMATIONS/Theravada/On Hold/Held.md",
     "4-SYSTEM/hooks/post-commit",
     "4-SYSTEM/hooks",
     "4-SYSTEM/Skills/commit_sync.py",
@@ -220,7 +222,6 @@
     "3-TRANSFORMATIONS/Vajrayana/On Hold",
     "3-TRANSFORMATIONS/Mahayana/On Hold/Held.md",
     "3-TRANSFORMATIONS/Mahayana/On Hold",
-    "3-TRANSFORMATIONS/Theravada/On Hold/Held.md",
     "3-TRANSFORMATIONS/Theravada/On Hold",
     "3-TRANSFORMATIONS/Vajrayana/Rejected/Rejected.md",
     "3-TRANSFORMATIONS/Vajrayana/Rejected",
@@ -238,7 +239,6 @@
     "Untitled.canvas",
     "gemini-scribe/Prompts/example-expert.md",
     "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
-    "gemini-scribe/Scheduled-Tasks/Runs",
     "4-SYSTEM/Skills/Changelog.md",
     "3-TRANSFORMATIONS/Theravada/Week 1.md",
     "3-TRANSFORMATIONS/Vajrayana/Week 1.md",
