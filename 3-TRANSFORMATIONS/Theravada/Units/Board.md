@@ -26,9 +26,8 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 ## Approved, waiting for a week (0)
 
 
-## To decide (7)
+## To decide (6)
 
-- Saṁyutta Nikāya 3.5:3 · Self-mastery
 - Aṅguttara Nikāya 5.31:9 · The World
 - Itivuttaka 2:3 · Anger & Forbearance
 - Dhammapada 276 · Meditation
@@ -36,8 +35,9 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 - Sutta Nipāta 1.7:5 · Loving-kindness
 - Aṅguttara Nikāya 4.19:4 · Fools & Ignorance
 
-## On hold (0)
+## On hold (1)
 
+- Saṁyutta Nikāya 3.5:3 · Self-mastery
 
 ## Rejected: 0 verses (see Rejected.md)
 

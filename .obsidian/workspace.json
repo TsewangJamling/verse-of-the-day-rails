@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-TRANSFORMATIONS/Theravada/Candidates.md",
+                "file": "3-TRANSFORMATIONS/Theravada/On Hold/Held.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Candidates"
+              "title": "Held"
             }
           }
         ]
@@ -210,6 +210,8 @@
   },
   "active": "88ccd7e8fc60c120",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Theravada/Candidates.md",
+    "3-TRANSFORMATIONS/Theravada/Week 49 (Dec 2026).md",
     "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
     "3-TRANSFORMATIONS/Vajrayana/On Hold/Held.md",
     "3-TRANSFORMATIONS/Vajrayana/On Hold",
@@ -225,10 +227,8 @@
     "3-TRANSFORMATIONS/Theravada/Rejected",
     "3-TRANSFORMATIONS/used.md",
     "3-TRANSFORMATIONS/Vajrayana/Week 49 (Dec 2026).md",
-    "3-TRANSFORMATIONS/Theravada/Candidates.md",
     "3-TRANSFORMATIONS/Mahayana/Candidates.md",
     "3-TRANSFORMATIONS/Mahayana/Week 49 (Dec 2026).md",
-    "3-TRANSFORMATIONS/Theravada/Week 49 (Dec 2026).md",
     "3-TRANSFORMATIONS/Theravada/Units/Board.md",
     "2026-12-05.md",
     "Untitled 1.canvas",
