@@ -55,6 +55,7 @@ Daśadigandhakāravidhvaṃsana sūtra
 - The source name is the LAST line of every verse block, for the Tibetan and every translation.
 
 ### Approved short names (always reuse; add a row for each new approval)
+Master list with full colophon titles and full Sanskrit: `3-TRANSFORMATIONS/Vajrayana/Sutra Short Names.md`. Every new short name goes into BOTH this table and that file (same turn).
 | Toh | Short Tibetan name | English | Chinese |
 |---|---|---|---|
 | 269 | ཕྱོགས་བཅུའི་མུན་པ་རྣམ་པར་སེལ་བའི་མདོ། | Daśadigandhakāravidhvaṃsana sūtra | 《十方除暗經》 (flagged, own wording) |
@@ -68,6 +69,7 @@ Daśadigandhakāravidhvaṃsana sūtra
 | 189 | ཚངས་པའི་དཔལ་ལུང་བསྟན་པའི་མདོ། | Brahmaśrīvyākaraṇa sūtra | to confirm |
 | 124 | དཀོན་མཆོག་འབྱུང་གནས་ཀྱི་མདོ། | Ratnākara sūtra | to confirm |
 | 101 | དགེ་བའི་རྩ་བ་ཡོངས་སུ་འཛིན་པའི་མདོ། | Kuśalamūlasaṃparigraha sūtra | to confirm |
+| 129 | ཞི་བ་རྣམ་པར་ངེས་པའི་ཏིང་ངེ་འཛིན་གྱི་མདོ། | Praśāntaviniścaya-samādhi sūtra | 《寂照神變三摩地經》 (Xuanzang) |
 
 ## Translation rules (from Udanavarga-rails, `tibetan-verse-translation`)
 1. English: our own, written from the Tibetan, in the elevated style of a published verse translation, one line per Tibetan line, faithful, no added ideas. 84000 only as a reference; never copied or pasted.
