@@ -44,3 +44,5 @@ Weeks are named `Week <number> (<Mon> <YYYY>)`: Week 49 (Dec 2026) = 4 to 8 Dec 
 - Capitals: every line of the English and Vietnamese verse starts with a capital letter, also in the middle of a sentence (for example `Those who are never content` / `Are dissatisfied even in a heavenly palace.`), in candidates and Week notes alike. No double quotation marks in English text.
 - No `~` sign anywhere: the source name is simply the last line of each verse block, with no prefix.
 - No brackets in source names: `Dharmapada T210`, `Kinh Pháp Cú T210`, `《法句經》T210`, like Theravada (`Dīgha Nikāya 31:4`).
+
+- **Full weeks only:** build a Week card only when every day in it has an approved verse (5 for Week 49, 7 after). With fewer approved, build nothing; keep them in Approved and tell Tenzin how many are still needed.

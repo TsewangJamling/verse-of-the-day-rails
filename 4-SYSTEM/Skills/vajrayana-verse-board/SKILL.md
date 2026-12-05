@@ -78,3 +78,5 @@ Weeks are named `Week <number> (<Mon> <YYYY>)`: Week 49 (Dec 2026) = 4 to 8 Dec 
 - Capitals: every line of the English verse starts with a capital letter, also in the middle of a sentence (for example `Those who are never content` / `Are dissatisfied even in a heavenly palace.`), in candidates and Week notes alike. No double quotation marks in English text.
 - No `~` sign anywhere: the source name is simply the last line of each verse block, with no prefix.
 - No brackets and no `~` in source names; the source name is plain text on the last line of each verse block.
+
+- **Full weeks only:** build a Week card only when every day in it has an approved verse (5 for Week 49, 7 after). With fewer approved, build nothing; keep them in Approved and tell Tenzin how many are still needed.

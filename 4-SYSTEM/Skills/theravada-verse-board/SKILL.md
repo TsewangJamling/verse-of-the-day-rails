@@ -59,3 +59,5 @@ Weeks are named `Week <number> (<Mon> <YYYY>)`. 4 to 8 Dec 2026 is Week 49 (Dec 
 - Every translation at most 350 characters.
 - No `~` sign anywhere: the source name is simply the last line of each verse block, with no prefix.
 - No brackets and no `~` in source names; the source name is plain text on the last line of each verse block.
+
+- **Full weeks only:** build a Week card only when every day in it has an approved verse (5 for Week 49, 7 after). With fewer approved, build nothing; keep them in Approved and tell Tenzin how many are still needed.

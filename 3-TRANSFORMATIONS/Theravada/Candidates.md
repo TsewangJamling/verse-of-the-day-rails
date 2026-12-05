@@ -130,7 +130,7 @@ All the world’s stars.
 
 ## Candidate · Udāna 2.7:6 · Heedfulness
 **Source:** Pali Canon › Udāna 2.7:6 · [ud2.7](https://suttacentral.net/ud2.7) · Ekaputtakasutta (Udāna 2.7)
-
+> Approved
 **Pali**
 Udāna 2.7:6
 Ye ve divā ca ratto ca,

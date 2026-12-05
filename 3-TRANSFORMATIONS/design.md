@@ -51,3 +51,5 @@ sources: [chat]
 - The skills live in `4-SYSTEM/Skills/`; keep them updated whenever a rule changes.
 - No `~` sign anywhere: the source name is simply the last line of each verse block, with no prefix.
 - No brackets and no `~` in source names; the source name is plain text on the last line of each verse block.
+
+- A Week card is built only when approved verses exist for every day in it. Fewer than that: no card, the approved verses wait in Candidates.
