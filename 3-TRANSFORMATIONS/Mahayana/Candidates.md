@@ -8,17 +8,6 @@ None yet.
 
 # To decide
 
-## Candidate · 金剛般若波羅蜜經 Diamond Sūtra T235 · Impermanence & Emptiness
-**Source:** Chinese Canon › 金剛般若波羅蜜經 Diamond Sūtra T235 · CBETA `lgT08p0752b2801`
-
-**Chinese (source)**
-一切有為法，如夢、幻、泡、影，如露亦如電，應作如是觀。
-
-**English** (own draft from the Chinese)
-All conditioned things are like a dream, an illusion, a bubble, a shadow,
-Like dew, like lightning.
-See them in this way.
-
 ## Candidate · 金剛般若波羅蜜經 Diamond Sūtra T235 · Wisdom
 **Source:** Chinese Canon › 金剛般若波羅蜜經 Diamond Sūtra T235 · CBETA `lgT08p0752a1701`
 
@@ -31,40 +20,6 @@ Whoever seeks me through sound,
 Walks a wrong path
 And cannot see the Tathāgata.
 
-## Candidate · 佛遺教經 Sūtra of Bequeathed Teachings T389 · Contentment & Letting go
-**Source:** Chinese Canon › 佛遺教經 Sūtra of Bequeathed Teachings T389 · CBETA `pT12p1111c0501`
-
-**Chinese (source)**
-知足之人，雖臥地上猶為安樂；不知足者，雖處天堂亦不稱意。
-
-**English** (own draft from the Chinese)
-Those who are content find ease even lying on the ground.
-Those who are never content
-Are dissatisfied even in a heavenly palace.
-
-## Candidate · 佛說八大人覺經 Sūtra on the Eight Realizations T779 · Generosity
-**Source:** Chinese Canon › 佛說八大人覺經 Sūtra on the Eight Realizations T779 · CBETA `pT17p0715b1801`
-
-**Chinese (source)**
-菩薩布施，等念冤親，不念舊惡，不憎惡人。
-
-**English** (own draft from the Chinese)
-Bodhisattvas give,
-Regarding foes and loved ones alike,
-Not dwelling on old wrongs,
-Not hating those who do harm.
-
-## Candidate · 法句經 Dharmapada T210 · Virtue & Conduct
-**Source:** Chinese Canon › 法句經 Dharmapada T210 · CBETA `lgT04p0567b0101`
-
-**Chinese (source)**
-諸惡莫作，諸善奉行，自淨其意，是諸佛教。
-
-**English** (own draft from the Chinese)
-Do no evil. Practice all that is good.
-Purify your own mind.
-This is the teaching of all the buddhas.
-
 ## Candidate · 法句經 Dharmapada T210 · Anger & Forbearance
 **Source:** Chinese Canon › 法句經 Dharmapada T210 · CBETA `lgT04p0568a0801`
 
@@ -76,17 +31,6 @@ Forbearance overcomes anger.
 Goodness overcomes what is not good.
 Giving overcomes stinginess.
 Truthfulness overcomes deceit.
-
-## Candidate · 法句經 Dharmapada T210 · Self-mastery
-**Source:** Chinese Canon › 法句經 Dharmapada T210 · CBETA `lgT04p0564b1901`
-
-**Chinese (source)**
-千千為敵，一夫勝之，未若自勝，為戰中上。
-
-**English** (own draft from the Chinese)
-A thousand foes, in thousands: one person may defeat them.
-Better still to conquer oneself,
-The highest of all victories.
 
 ## Candidate · 佛遺教經 Sūtra of Bequeathed Teachings T389 · Impermanence & Death
 **Source:** Chinese Canon › 佛遺教經 Sūtra of Bequeathed Teachings T389 · CBETA `pT12p1112b0701`

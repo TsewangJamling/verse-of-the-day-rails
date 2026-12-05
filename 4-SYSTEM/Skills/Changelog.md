@@ -8,6 +8,9 @@ Record of every change to the three verse-board skills (`theravada-verse-board`,
 - A Week card is built only when every day in it has an approved verse. Fewer than that: no card, the approved verses wait in Candidates. Never use `--partial`.
 - Skills live in this vault. Claude runs them from `4-SYSTEM/Skills/` and stores every improvement there, with a line here.
 
+**Mahayana and Vajrayana**
+- After a Week note is built, every verse dated in it is removed from `Candidates.md`. The Week 49 verses (5 each) were still listed as candidates and are now removed.
+
 **Theravada**
 - Before `--fill`, install the converter: `pip install --break-system-packages opencc-python-reimplemented`.
 - After each update, check the Week note has every day and `Units/Board.md` shows no open days for it.
