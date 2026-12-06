@@ -27,12 +27,13 @@ One Pali verse a day, taken from every Pali text in `1-SOURCES/Text/Pali Source 
    - A typed `Published on DD/MM/YYYY` is kept as the verse's date.
 
 ## Translating (approved verses only)
-Write a JSON file `{ "<uid>": {"zh","hi","ne","ru","th","my","vi","mr"} }` where uid is the id in the heading's script form (`dhp86`, `ud5.6:20`, `sn7.17:2`). `zh` is Traditional Chinese; Simplified is made from it by `opencc t2s`.
+Write a JSON file `{ "<uid>": {"zh","hi","ne","ru","th","my","vi","mr","si","bn"} }` where uid is the id in the heading's script form (`dhp86`, `ud5.6:20`, `sn7.17:2`). `zh` is Traditional Chinese; Simplified is made from it by `opencc t2s`.
 - Translate from the Pali with the English as reference. Keep the verse line breaks.
 - Before running with `--fill`, install the converter once per session: `pip install --break-system-packages opencc-python-reimplemented` (the script needs `opencc` for Simplified Chinese).
 - Never use `--partial`. A week is built only when every day has an approved verse. If a dated verse is rejected or held later, its day is refilled from Approved at the next update.
 - After the update, check that the Week note has every day and that `Units/Board.md` lists no open days for it.
 - Every translation is at most 350 characters. Check with `python3 -I check_lengths.py <Week file>`.
+- **Sinhala (`si`) and Bengali (`bn`)** are added to every verse dated 7 Dec 2026 or later (Tenzin, 6 Dec 2026). Verses dated before 7 Dec stay as they are. They come last on the card, after Marathi; the source name in Sinhala script (ASCII digits) and in Bengali script (Bengali digits). Always include `si` and `bn` in the fill file.
 - Vietnamese is a Claude draft here (the repo has no Vietnamese). Marathi uses Devanagari.
 - Titles and numerals are added by the script (Thai, Burmese and Devanagari numerals).
 - Each draft is labelled "Claude draft · check with a fluent reader". Never mark anything complete.

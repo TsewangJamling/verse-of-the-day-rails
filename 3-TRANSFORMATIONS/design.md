@@ -12,7 +12,7 @@ sources: [chat]
 - Weeks run Wednesday to Tuesday. New sets begin 4-8 Dec, then 9-15 Dec, and so on.
 
 ## Languages
-- Theravada (Pali source): English, Traditional Chinese, Hindi, Nepali, Simplified Chinese, Russian, Thai, Burmese, Vietnamese, Marathi.
+- Theravada (Pali source): English, Traditional Chinese, Hindi, Nepali, Simplified Chinese, Russian, Thai, Burmese, Vietnamese, Marathi, and from 7 Dec 2026 also Sinhala and Bengali (earlier verses unchanged).
 - Mahayana (Chinese source): English, Traditional Chinese, Simplified Chinese, Vietnamese.
 - Vajrayana (Tibetan source): English, Traditional Chinese, Hindi, Nepali, Simplified Chinese, Russian.
 - If the repo already has a translation of the source verse, use it.

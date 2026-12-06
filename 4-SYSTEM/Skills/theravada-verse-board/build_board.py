@@ -47,6 +47,10 @@ TT = {  # per text: zh, hi/ne/mr, ru, th, my, vi
  "mn": ("中部", "मज्झिमनिकाय", "Маджджхима-никая", "มัชฌิมนิกาย", "မဇ္ဈိမနိကာယ်", "Kinh Trung Bộ"),
  "sn": ("相應部", "संयुत्तनिकाय", "Самъютта-никая", "สังยุตตนิกาย", "သံယုတ္တနိကာယ်", "Kinh Tương Ưng Bộ"),
  "an": ("增支部", "अङ्गुत्तरनिकाय", "Ангуттара-никая", "อังคุตตรนิกาย", "အင်္ဂုတ္တရနိကာယ်", "Kinh Tăng Chi Bộ")}
+TT2 = {  # per text: Sinhala, Bengali titles
+ "dhp": ("ධම්මපදය", "ধম্মপদ"), "ud": ("උදානය", "উদান"), "iti": ("ඉතිවුත්තකය", "ইতিবুত্তক"),
+ "snp": ("සුත්තනිපාතය", "সুত্তনিপাত"), "dn": ("දීඝ නිකාය", "দীঘনিকায়"), "mn": ("මජ්ඣිම නිකාය", "মজ্ঝিমনিকায়"),
+ "sn": ("සංයුත්ත නිකාය", "সংযুত্তনিকায়"), "an": ("අංගුත්තර නිකාය", "অঙ্গুত্তরনিকায়")}
 FIRST_LEN = ((1 - START.weekday()) % 7) + 1
 APP = re.compile(r"^>\s*(approved?|✔)\b", re.I | re.M)
 REJM = re.compile(r"^>\s*(rejected|✘)\b", re.I | re.M)
@@ -136,7 +140,7 @@ def cap(l):
     for i, ch in enumerate(l):
         if ch.isalpha(): return l[:i] + ch.upper() + l[i + 1:]
     return l
-THAI, BUR, DEV = "๐๑๒๓๔๕๖๗๘๙", "၀၁၂၃၄၅၆၇၈၉", "०१२३४५६७८९"
+THAI, BUR, DEV, BEN = "๐๑๒๓๔๕๖๗๘๙", "၀၁၂၃၄၅၆၇၈၉", "०१२३४५६७८९", "০১২৩৪৫৬৭৮৯"
 def num(n, tbl): return "".join(tbl[int(c)] if c.isdigit() else c for c in n)
 def sc_link(uid):
     m = re.match(r"([a-z]+)(.*)", uid)
@@ -159,6 +163,9 @@ def body_text(uid, tr=None):
         out += draft("Burmese", f"{my_t} {num(nn, BUR)}", tr["my"])
         out += draft("Vietnamese", f"{vi_t} {nn}", cap_lines(tr["vi"]))
         out += draft("Marathi", f"{dev_t} {num(nn, DEV)}", tr["mr"])
+        # Sinhala and Bengali: added from 7 Dec 2026; optional so older fill files still work
+        if tr.get("si"): out += draft("Sinhala", f"{TT2[pre][0]} {nn}", tr["si"])
+        if tr.get("bn"): out += draft("Bengali", f"{TT2[pre][1]} {num(nn, BEN)}", tr["bn"])
     return "\n".join(out).rstrip("\n")
 def cap_lines(t): return "\n".join(cap(l) for l in t.strip().split("\n"))
 def long_repo(uid):
