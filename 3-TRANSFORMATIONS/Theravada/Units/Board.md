@@ -16,27 +16,35 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 - Mon 7 Dec 2026 · Day 4 · Udāna 6.2:10 · Effort
 - Tue 8 Dec 2026 · Day 5 · Udāna 2.7:6 · Heedfulness
 
+### Week 50 (Dec 2026) · 9 Dec 2026 to 15 Dec 2026
+
+- Wed 9 Dec 2026 · Day 6 · Aṅguttara Nikāya 5.31:9 · The World
+- Thu 10 Dec 2026 · Day 7 · Itivuttaka 2:3 · Anger & Forbearance
+- Fri 11 Dec 2026 · Day 8 · Dhammapada 276 · Meditation
+- Sat 12 Dec 2026 · Day 9 · Saṁyutta Nikāya 17.35:7 · Karma
+- Sun 13 Dec 2026 · Day 10 · Sutta Nipāta 1.7:5 · Loving-kindness
+- Mon 14 Dec 2026 · Day 11 · Aṅguttara Nikāya 4.19:4 · Fools & Ignorance
+- Tue 15 Dec 2026 · Day 12 · Udāna 2.3:4 · Happiness & Peace
+
 ## Open days
 
 - Week 49 (Dec 2026): full
-- Week 50 (Dec 2026): 9 Dec, 10 Dec, 11 Dec, 12 Dec, 13 Dec, 14 Dec, 15 Dec
+- Week 50 (Dec 2026): full
 - Week 51 (Dec 2026): 16 Dec, 17 Dec, 18 Dec, 19 Dec, 20 Dec, 21 Dec, 22 Dec
 - Week 52 (Dec 2026): 23 Dec, 24 Dec, 25 Dec, 26 Dec, 27 Dec, 28 Dec, 29 Dec
 
-## Approved, waiting for a week (6)
+## Approved, waiting for a week (0)
 
-- Aṅguttara Nikāya 5.31:9 · The World · ⏳ to translate
-- Itivuttaka 2:3 · Anger & Forbearance · ⏳ to translate
-- Dhammapada 276 · Meditation · ⏳ to translate
-- Saṁyutta Nikāya 17.35:7 · Karma · ⏳ to translate
-- Sutta Nipāta 1.7:5 · Loving-kindness · ⏳ to translate
-- Aṅguttara Nikāya 4.19:4 · Fools & Ignorance · ⏳ to translate
 
-## To decide (3)
+## To decide (7)
 
-- Udāna 2.3:4 · Happiness & Peace
 - Saṁyutta Nikāya 7.8:5 · Wisdom
 - Majjhima Nikāya 92:17 · Dhamma & Teachers
+- Dhammapada 186 · Craving
+- Itivuttaka 96:5 · Purity
+- Aṅguttara Nikāya 4.34:7 · Generosity
+- Saṁyutta Nikāya 3.11:9 · Self-mastery
+- Dhammapada 396 · True Worth
 
 ## On hold (1)
 

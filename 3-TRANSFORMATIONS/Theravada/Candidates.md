@@ -4,134 +4,9 @@ Verses for the coming weeks. Under **To decide**, type `> Approved`, `> On hold`
 
 # Approved (ready for a week)
 
-## Approved · Aṅguttara Nikāya 5.31:9 · The World
-⚠ speaker likely: check the Buddha is speaking. Lead-in: Idaṁ vatvāna sugato athāparaṁ etadavoca satthā:
-**Source:** Pali Canon › Aṅguttara Nikāya 5.31:9 · [an5.31](https://suttacentral.net/an5.31) · Sumanasutta (Aṅguttara Nikāya 5.31)
-> Approved
-**Pali**
-Aṅguttara Nikāya 5.31:9
-“Yathāpi cando vimalo,
-gacchaṁ ākāsadhātuyā;
-Sabbe tārāgaṇe loke,
-ābhāya atirocati.
-
-**English** (Bhikkhu Sujato, CC0)
-Aṅguttara Nikāya 5.31:9
-The moon so immaculate,
-Journeying across the dimension of space;
-Outshines with its radiance
-All the world’s stars.
-
-## Approved · Itivuttaka 2:3 · Anger & Forbearance
-**Source:** Pali Canon › Itivuttaka 2:3 · [iti2](https://suttacentral.net/iti2) · Dosasutta (Itivuttaka 2)
-> Approved
-**Pali**
-Itivuttaka 2:3
-“Yena dosena duṭṭhāse,
-sattā gacchanti duggatiṁ;
-Taṁ dosaṁ sammadaññāya,
-pajahanti vipassino;
-Pahāya na punāyanti,
-imaṁ lokaṁ kudācanan”ti.
-
-**English** (Bhikkhu Sujato, CC0)
-Itivuttaka 2:3
-When overcome by hate
-Beings go to a bad place.
-Having rightly understood that hate,
-The discerning give it up.
-Once they’ve given it up,
-They never return to this world.
-
-## Approved · Dhammapada 276 · Meditation
-**Source:** Pali Canon › Dhammapada 276 · 20. Maggavagga
-> Approved
-**Pali**
-Dhammapada 276
-Tumhehi kiccamātappaṁ,
-akkhātāro tathāgatā;
-Paṭipannā pamokkhanti,
-jhāyino mārabandhanā.
-
-**English** (Bhikkhu Sujato, CC0)
-Dhammapada 276
-You yourselves must do the work,
-The Realized Ones just show the way.
-Meditators practicing absorption
-Are released from Māra’s bonds.
-
-## Approved · Saṁyutta Nikāya 17.35:7 · Karma
-⚠ speaker likely: check the Buddha is speaking. Lead-in: Idaṁ vatvāna sugato athāparaṁ etadavoca satthā:
-**Source:** Pali Canon › Saṁyutta Nikāya 17.35:7 · [sn17.35](https://suttacentral.net/sn17.35) · Acirapakkantasutta (Saṁyutta Nikāya 17.35)
-> Approved
-**Pali**
-Saṁyutta Nikāya 17.35:7
-“Phalaṁ ve kadaliṁ hanti,
-phalaṁ veḷuṁ phalaṁ naḷaṁ;
-Sakkāro kāpurisaṁ hanti,
-gabbho assatariṁ yathā”ti.
-
-**English** (Bhikkhu Sujato, CC0)
-Saṁyutta Nikāya 17.35:7
-The banana plant is destroyed by its own fruit,
-As are the bamboo and the reed.
-Honor destroys a reprobate,
-As pregnancy destroys a mule.
-
-## Approved · Sutta Nipāta 1.7:5 · Loving-kindness
-⚠ speaker unclear: check the Buddha is speaking. Lead-in: taṁ jaññā vasalo iti.
-**Source:** Pali Canon › Sutta Nipāta 1.7:5 · [snp1.7](https://suttacentral.net/snp1.7) · Vasalasutta (Sutta Nipāta 1.7)
-> Approved
-**Pali**
-Sutta Nipāta 1.7:5
-Ekajaṁ vā dvijaṁ vāpi,
-yodha pāṇaṁ vihiṁsati;
-Yassa pāṇe dayā natthi,
-taṁ jaññā vasalo iti.
-
-**English** (Bhikkhu Sujato, CC0)
-Sutta Nipāta 1.7:5
-He harms living creatures
-Born of womb or of egg,
-And has no kindness for creatures:
-Know him as a lowlife.
-
-## Approved · Aṅguttara Nikāya 4.19:4 · Fools & Ignorance
-⚠ speaker unclear: check the Buddha is speaking. Lead-in: kāḷapakkheva candimā.
-**Source:** Pali Canon › Aṅguttara Nikāya 4.19:4 · [an4.19](https://suttacentral.net/an4.19) · Tatiyaagatisutta (Aṅguttara Nikāya 4.19)
-> Approved
-**Pali**
-Aṅguttara Nikāya 4.19:4
-Chandā dosā bhayā mohā,
-yo dhammaṁ nātivattati;
-Āpūrati tassa yaso,
-sukkapakkheva candimā”ti.
-
-**English** (Bhikkhu Sujato, CC0)
-Aṅguttara Nikāya 4.19:4
-If you don’t act against the teaching
-Out of favoritism, hostility, cowardice, and stupidity,
-Your fame swells,
-Like the moon in the waxing fortnight.
+None yet.
 
 # To decide
-
-## Candidate · Udāna 2.3:4 · Happiness & Peace
-**Source:** Pali Canon › Udāna 2.3:4 · [ud2.3](https://suttacentral.net/ud2.3) · Daṇḍasutta (Udāna 2.3)
-
-**Pali**
-Sukhakāmāni bhūtāni,
-yo daṇḍena na hiṁsati;
-Attano sukhamesāno,
-pecca so labhate sukhan”ti.
-Udāna 2.3:4
-
-**English** (Bhikkhu Sujato, CC0)
-Creatures love happiness,
-So if you don’t harm them with a stick
-In search of your own happiness,
-After death you will find happiness.
-Udāna 2.3:4
 
 ## Candidate · Saṁyutta Nikāya 7.8:5 · Wisdom
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: kuhanāparivārito.
@@ -168,3 +43,94 @@ The supreme king of the teaching.
 By the teaching I roll forth the wheel
 Which cannot be rolled back.
 Majjhima Nikāya 92:17
+
+## Candidate · Dhammapada 186 · Craving
+**Source:** Pali Canon › Dhammapada 186 · 14. Buddhavagga
+
+**Pali**
+Na kahāpaṇavassena,
+titti kāmesu vijjati;
+Appassādā dukhā kāmā,
+iti viññāya paṇḍito.
+Dhammapada 186
+
+**English** (Bhikkhu Sujato, CC0)
+Even if it were raining money,
+You’d not be sated in sensual pleasures.
+An astute person understands that sensual pleasures
+Offer little gratification and much suffering.
+Dhammapada 186
+
+## Candidate · Itivuttaka 96:5 · Purity
+**Source:** Pali Canon › Itivuttaka 96:5 · [iti96](https://suttacentral.net/iti96) · Kāmayogasutta (Itivuttaka 96)
+
+**Pali**
+Ye ca kho chinnasaṁsayā,
+khīṇamānapunabbhavā;
+Te ve pāraṅgatā loke,
+ye pattā āsavakkhayan”ti.
+Itivuttaka 96:5
+
+**English** (Bhikkhu Sujato, CC0)
+Those who have cut off doubt,
+And ended conceit and future lives,
+They’re the ones in this world who’ve truly crossed over,
+Having reached the ending of defilements.
+Itivuttaka 96:5
+
+## Candidate · Aṅguttara Nikāya 4.34:7 · Generosity
+⚠ speaker unclear: check the Buddha is speaking. Lead-in: puññakkhette anuttare.
+**Source:** Pali Canon › Aṅguttara Nikāya 4.34:7 · [an4.34](https://suttacentral.net/an4.34) · Aggappasādasutta (Aṅguttara Nikāya 4.34)
+
+**Pali**
+Aggasmiṁ dānaṁ dadataṁ,
+aggaṁ puññaṁ pavaḍḍhati;
+Aggaṁ āyu ca vaṇṇo ca,
+yaso kitti sukhaṁ balaṁ.
+Aṅguttara Nikāya 4.34:7
+
+**English** (Bhikkhu Sujato, CC0)
+Giving gifts to the best,
+The best of merit grows:
+The best lifespan, beauty,
+Fame, reputation, happiness, and strength.
+Aṅguttara Nikāya 4.34:7
+
+## Candidate · Saṁyutta Nikāya 3.11:9 · Self-mastery
+⚠ speaker likely: check the Buddha is speaking. Lead-in: Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imā gāthāyo abhāsi:
+**Source:** Pali Canon › Saṁyutta Nikāya 3.11:9 · [sn3.11](https://suttacentral.net/sn3.11) · Sattajaṭilasutta (Saṁyutta Nikāya 3.11)
+
+**Pali**
+“Na vaṇṇarūpena naro sujāno,
+Na vissase ittaradassanena;
+Susaññatānañhi viyañjanena,
+Asaññatā lokamimaṁ caranti.
+Saṁyutta Nikāya 3.11:9
+
+**English** (Bhikkhu Sujato, CC0)
+It’s not easy to know a man by his appearance.
+You shouldn’t trust them at first sight.
+For undisciplined men live in this world
+Disguised as the disciplined.
+Saṁyutta Nikāya 3.11:9
+
+## Candidate · Dhammapada 396 · True Worth
+**Source:** Pali Canon › Dhammapada 396 · 26. Brāhmaṇavagga
+
+**Pali**
+Na cāhaṁ brāhmaṇaṁ brūmi,
+yonijaṁ mattisambhavaṁ;
+Bhovādi nāma so hoti,
+sace hoti sakiñcano;
+Akiñcanaṁ anādānaṁ,
+tamahaṁ brūmi brāhmaṇaṁ.
+Dhammapada 396
+
+**English** (Bhikkhu Sujato, CC0)
+I don’t call someone a brahmin
+After the mother’s womb they’re born from.
+If they still have attachments,
+They’re just someone who says worthy.
+Having nothing, taking nothing:
+That’s who I declare a brahmin.
+Dhammapada 396
