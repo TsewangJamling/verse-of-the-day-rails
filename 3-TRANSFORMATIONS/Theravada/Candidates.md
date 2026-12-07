@@ -116,4 +116,56 @@ Like the moon in the waxing fortnight.
 
 # To decide
 
-None. Ask Claude for more candidates.
+## Candidate · Udāna 2.3:4 · Happiness & Peace
+**Source:** Pali Canon › Udāna 2.3:4 · [ud2.3](https://suttacentral.net/ud2.3) · Daṇḍasutta (Udāna 2.3)
+
+**Pali**
+Sukhakāmāni bhūtāni,
+yo daṇḍena na hiṁsati;
+Attano sukhamesāno,
+pecca so labhate sukhan”ti.
+Udāna 2.3:4
+
+**English** (Bhikkhu Sujato, CC0)
+Creatures love happiness,
+So if you don’t harm them with a stick
+In search of your own happiness,
+After death you will find happiness.
+Udāna 2.3:4
+
+## Candidate · Saṁyutta Nikāya 7.8:5 · Wisdom
+⚠ speaker unclear: check the Buddha is speaking. Lead-in: kuhanāparivārito.
+**Source:** Pali Canon › Saṁyutta Nikāya 7.8:5 · [sn7.8](https://suttacentral.net/sn7.8) · Aggikasutta (Saṁyutta Nikāya 7.8)
+
+**Pali**
+Pubbenivāsaṁ yo vedī,
+saggāpāyañca passati;
+Atho jātikkhayaṁ patto,
+abhiññāvosito muni.
+Saṁyutta Nikāya 7.8:5
+
+**English** (Bhikkhu Sujato, CC0)
+One who knows their past lives,
+Sees heaven and places of loss,
+And has attained the ending of rebirth,
+Is a sage of perfect insight.
+Saṁyutta Nikāya 7.8:5
+
+## Candidate · Majjhima Nikāya 92:17 · Dhamma & Teachers
+⚠ speaker unclear: check the Buddha is speaking. Lead-in: rajjaṁ kārehi gotama”.
+**Source:** Pali Canon › Majjhima Nikāya 92:17 · [mn92](https://suttacentral.net/mn92) · Selasutta (Majjhima Nikāya 92)
+
+**Pali**
+“Rājāhamasmi selāti,
+dhammarājā anuttaro;
+Dhammena cakkaṁ vattemi,
+cakkaṁ appaṭivattiyaṁ”.
+Majjhima Nikāya 92:17
+
+**English** (Bhikkhu Sujato, CC0)
+I am a king, Sela,
+The supreme king of the teaching.
+By the teaching I roll forth the wheel
+Which cannot be rolled back.
+Majjhima Nikāya 92:17
+
