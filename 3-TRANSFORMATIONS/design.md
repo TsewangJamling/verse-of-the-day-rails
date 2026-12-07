@@ -16,6 +16,7 @@ sources: [chat]
 - Mahayana (Chinese source): English, Traditional Chinese, Simplified Chinese, Vietnamese.
 - Vajrayana (Tibetan source): English, Traditional Chinese, Hindi, Nepali, Simplified Chinese, Russian.
 - If the repo already has a translation of the source verse, use it.
+- Chinese style: Theravada and Vajrayana Chinese follow `4-SYSTEM/Skills/chinese-translation-style.md` (from Week 50). Mahayana Chinese is unchanged. Source-name lines are unchanged in all three.
 
 ## Source line
 - Theravada: the Pali.

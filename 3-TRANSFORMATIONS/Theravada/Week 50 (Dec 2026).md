@@ -21,10 +21,10 @@ All the world’s stars.
 Aṅguttara Nikāya 5.31:9
 
 **Traditional Chinese** (Claude draft · check with a fluent reader)
-皓月無垢染，
-行於虛空界，
-以其光輝照耀，
-勝過世間群星。
+猶如月無垢，
+行於虛空界。
+世間諸星宿，
+光耀皆勝之。
 增支部 5.31:9
 
 **Hindi** (Claude draft · check with a fluent reader)
@@ -42,10 +42,10 @@ Aṅguttara Nikāya 5.31:9
 अङ्गुत्तरनिकाय ५.३१:९
 
 **Simplified Chinese** (Claude draft · check with a fluent reader)
-皓月无垢染，
-行于虚空界，
-以其光辉照耀，
-胜过世间群星。
+犹如月无垢，
+行于虚空界。
+世间诸星宿，
+光耀皆胜之。
 增支部 5.31:9
 
 **Russian** (Claude draft · check with a fluent reader)
@@ -120,12 +120,12 @@ They never return to this world.
 Itivuttaka 2:3
 
 **Traditional Chinese** (Claude draft · check with a fluent reader)
-眾生為瞋恚所惱，
-便趣向惡道。
-智者如實了知此瞋，
-便能斷除；
-斷除之後，
-不再回到此世。
+瞋恚之所染，
+眾生墮惡趣。
+正知此瞋已，
+智者能捨離。
+捨已不復來，
+終不還此世。
 如是語經 2:3
 
 **Hindi** (Claude draft · check with a fluent reader)
@@ -147,12 +147,12 @@ Itivuttaka 2:3
 इतिवुत्तक २:३
 
 **Simplified Chinese** (Claude draft · check with a fluent reader)
-众生为瞋恚所恼，
-便趣向恶道。
-智者如实了知此瞋，
-便能断除；
-断除之后，
-不再回到此世。
+嗔恚之所染，
+众生堕恶趣。
+正知此嗔已，
+智者能舍离。
+舍已不复来，
+终不还此世。
 如是语经 2:3
 
 **Russian** (Claude draft · check with a fluent reader)
@@ -237,10 +237,10 @@ Are released from Māra’s bonds.
 Dhammapada 276
 
 **Traditional Chinese** (Claude draft · check with a fluent reader)
-汝等當自努力，
-如來只是指示道路；
-行道修禪定者，
-得脫魔羅之繫縛。
+汝當自精勤，
+如來唯示道。
+入道得解脫，
+禪者離魔縛。
 法句經 276
 
 **Hindi** (Claude draft · check with a fluent reader)
@@ -258,10 +258,10 @@ Dhammapada 276
 धम्मपद २७६
 
 **Simplified Chinese** (Claude draft · check with a fluent reader)
-汝等当自努力，
-如来只是指示道路；
-行道修禅定者，
-得脱魔罗之系缚。
+汝当自精勤，
+如来唯示道。
+入道得解脱，
+禅者离魔缚。
 法句经 276
 
 **Russian** (Claude draft · check with a fluent reader)
@@ -332,10 +332,10 @@ As pregnancy destroys a mule.
 Saṁyutta Nikāya 17.35:7
 
 **Traditional Chinese** (Claude draft · check with a fluent reader)
-芭蕉因結果而自毀，
-竹與蘆葦亦然；
-供養恭敬毀滅惡人，
-如懷胎毀滅騾子。
+芭蕉因果死，
+竹蘆亦復然。
+恭敬害小人，
+如騾以胎亡。
 相應部 17.35:7
 
 **Hindi** (Claude draft · check with a fluent reader)
@@ -353,10 +353,10 @@ Saṁyutta Nikāya 17.35:7
 संयुत्तनिकाय १७.३५:७
 
 **Simplified Chinese** (Claude draft · check with a fluent reader)
-芭蕉因结果而自毁，
-竹与芦苇亦然；
-供养恭敬毁灭恶人，
-如怀胎毁灭骡子。
+芭蕉因果死，
+竹芦亦复然。
+恭敬害小人，
+如骡以胎亡。
 相应部 17.35:7
 
 **Russian** (Claude draft · check with a fluent reader)
@@ -427,10 +427,10 @@ Know him as a lowlife.
 Sutta Nipāta 1.7:5
 
 **Traditional Chinese** (Claude draft · check with a fluent reader)
-凡傷害有情，
 胎生或卵生，
-於眾生無悲憫，
-當知其為賤人。
+於此害有情。
+於彼無慈悲，
+當知是賤人。
 經集 1.7:5
 
 **Hindi** (Claude draft · check with a fluent reader)
@@ -448,10 +448,10 @@ Sutta Nipāta 1.7:5
 सुत्तनिपात १.७:५
 
 **Simplified Chinese** (Claude draft · check with a fluent reader)
-凡伤害有情，
 胎生或卵生，
-于众生无悲悯，
-当知其为贱人。
+于此害有情。
+于彼无慈悲，
+当知是贱人。
 经集 1.7:5
 
 **Russian** (Claude draft · check with a fluent reader)
@@ -522,10 +522,10 @@ Like the moon in the waxing fortnight.
 Aṅguttara Nikāya 4.19:4
 
 **Traditional Chinese** (Claude draft · check with a fluent reader)
-不因偏愛、瞋恚、怖畏、愚癡
-而違背正法者，
-其名譽日益增長，
-猶如白半月之月。
+不因愛憎怖癡故，
+不越正法之行者。
+聲譽自然日增長，
+猶如白月漸盈圓。
 增支部 4.19:4
 
 **Hindi** (Claude draft · check with a fluent reader)
@@ -543,10 +543,10 @@ Aṅguttara Nikāya 4.19:4
 अङ्गुत्तरनिकाय ४.१९:४
 
 **Simplified Chinese** (Claude draft · check with a fluent reader)
-不因偏爱、瞋恚、怖畏、愚痴
-而违背正法者，
-其名誉日益增长，
-犹如白半月之月。
+不因爱憎怖痴故，
+不越正法之行者。
+声誉自然日增长，
+犹如白月渐盈圆。
 增支部 4.19:4
 
 **Russian** (Claude draft · check with a fluent reader)
@@ -617,10 +617,10 @@ After death you will find happiness.
 Udāna 2.3:4
 
 **Traditional Chinese** (Claude draft · check with a fluent reader)
-眾生皆愛樂，
-不以棍棒傷害他們者，
-為求自己安樂，
-死後必得安樂。
+眾生皆求樂，
+不以杖害者。
+自求己安樂，
+命終得安樂。
 自說經 2.3:4
 
 **Hindi** (Claude draft · check with a fluent reader)
@@ -638,10 +638,10 @@ Udāna 2.3:4
 उदान २.३:४
 
 **Simplified Chinese** (Claude draft · check with a fluent reader)
-众生皆爱乐，
-不以棍棒伤害他们者，
-为求自己安乐，
-死后必得安乐。
+众生皆求乐，
+不以杖害者。
+自求己安乐，
+命终得安乐。
 自说经 2.3:4
 
 **Russian** (Claude draft · check with a fluent reader)

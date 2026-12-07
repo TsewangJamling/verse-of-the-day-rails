@@ -2,6 +2,13 @@
 
 Record of every change to the three verse-board skills (`theravada-verse-board`, `mahayana-verse-board`, `vajrayana-verse-board`) and to `3-TRANSFORMATIONS/design.md`. Newest on top. Add a line here whenever a rule changes.
 
+## 7 Dec 2026
+
+**Theravada and Vajrayana (Chinese only; Mahayana unchanged)**
+- New shared file `chinese-translation-style.md`: Traditional and Simplified Chinese follow the house style of Tenzin's POW/VOD prompt (fixed meter per verse, one source line = one Chinese line, ，。 couplets, classical rhythm with everyday words, canon wording only where a Chinese parallel is confirmed, vocabulary list, script checks). Source-name lines are not changed in any tradition.
+- Week 50 Chinese redone for both traditions.
+- `build_board.py`: after `opencc t2s`, 瞋 becomes 嗔 and 著 becomes 着.
+
 ## 5 Dec 2026
 
 **All three traditions**

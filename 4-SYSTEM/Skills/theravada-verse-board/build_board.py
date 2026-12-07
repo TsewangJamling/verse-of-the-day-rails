@@ -156,7 +156,7 @@ def body_text(uid, tr=None):
     def draft(label, head, text): return [f"**{label}** (Claude draft · check with a fluent reader)"] + text.strip().split("\n") + [head, ""]
     if tr:
         import opencc
-        zt = tr["zh"].strip(); zs = "\n".join(opencc.OpenCC("t2s").convert(l) for l in zt.split("\n"))
+        zt = tr["zh"].strip(); zs = "\n".join(opencc.OpenCC("t2s").convert(l).replace("瞋", "嗔").replace("著", "着") for l in zt.split("\n"))
         out += draft("Traditional Chinese", f"{zh_t} {nn}", zt) + draft("Hindi", f"{dev_t} {num(nn, DEV)}", tr["hi"])
         out += draft("Nepali", f"{dev_t} {num(nn, DEV)}", tr["ne"]) + draft("Simplified Chinese", f"{opencc.OpenCC('t2s').convert(zh_t)} {nn}", zs)
         out += draft("Russian", f"{ru_t} {nn}", tr["ru"]) + draft("Thai", f"{th_t} {num(nn, THAI)}", tr["th"])

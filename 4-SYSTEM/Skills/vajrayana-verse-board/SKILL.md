@@ -74,7 +74,7 @@ Master list with full colophon titles and full Sanskrit: `3-TRANSFORMATIONS/Vajr
 ## Translation rules (from Udanavarga-rails, `tibetan-verse-translation`)
 1. English: our own, written from the Tibetan, in the elevated style of a published verse translation, one line per Tibetan line, faithful, no added ideas. 84000 only as a reference; never copied or pasted.
 2. Other languages are translated from the Tibetan with the English as guide, natural for an ordinary native reader, one verse line per Tibetan line where possible.
-3. Traditional Chinese: classical canonical style, one line per Tibetan line (usually five characters each), no modern particles; Simplified is a plain script conversion (opencc `t2s`).
+3. Traditional Chinese: follow `4-SYSTEM/Skills/chinese-translation-style.md` (from Week 50, Tenzin, 7 Dec 2026): one line per Tibetan line, one meter per verse (7-syllable Tibetan lines = 5 characters; 10 or more = 7), ，。 couplets, classical rhythm with everyday words, canon wording where a Chinese parallel is confirmed. The last line (《sutra title》) is unchanged. Simplified is a script conversion (opencc `t2s`, then 瞋→嗔 and 著→着).
 4. Every language at most 350 characters (spaces and punctuation counted, line breaks as one space), the Tibetan source included.
 5. Order: English, Hindi, Nepali, Traditional Chinese, Simplified Chinese, Russian. Notes go in chat, not in the file. Never touch the Tibetan text, ids, dates or approval lines.
 - Punctuation: in `Candidates.md` keep the Tibetan exactly as in the source. Only after Tenzin approves a verse, in the Week card, a ཚིགས་བཅད། stanza (equal-length lines) gets a double shad `།།` at the end of every line. Do not do this for ཚིགས་ལྷུག verses.

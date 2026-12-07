@@ -29,6 +29,7 @@ One Pali verse a day, taken from every Pali text in `1-SOURCES/Text/Pali Source 
 ## Translating (approved verses only)
 Write a JSON file `{ "<uid>": {"zh","hi","ne","ru","th","my","vi","mr","si","bn"} }` where uid is the id in the heading's script form (`dhp86`, `ud5.6:20`, `sn7.17:2`). `zh` is Traditional Chinese; Simplified is made from it by `opencc t2s`.
 - Translate from the Pali with the English as reference. Keep the verse line breaks.
+- **Chinese (`zh`) follows `4-SYSTEM/Skills/chinese-translation-style.md`** (from Week 50, Tenzin, 7 Dec 2026): fixed meter per verse (5 characters; 7 if 5 would lose a key word), one Pali line = one Chinese line, ，。 couplets, classical rhythm with everyday words, canon wording where a Chinese parallel is confirmed. The source-name line is unchanged (e.g. `增支部 5.31:9`). Simplified comes from `opencc t2s`; the script then sets 瞋→嗔 and 著→着.
 - Before running with `--fill`, install the converter once per session: `pip install --break-system-packages opencc-python-reimplemented` (the script needs `opencc` for Simplified Chinese).
 - Never use `--partial`. A week is built only when every day has an approved verse. If a dated verse is rejected or held later, its day is refilled from Approved at the next update.
 - After the update, check that the Week note has every day and that `Units/Board.md` lists no open days for it.
