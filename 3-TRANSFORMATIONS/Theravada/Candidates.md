@@ -11,7 +11,7 @@ None yet.
 ## Candidate · Aṅguttara Nikāya 5.31:9 · The World
 ⚠ speaker likely: check the Buddha is speaking. Lead-in: Idaṁ vatvāna sugato athāparaṁ etadavoca satthā:
 **Source:** Pali Canon › Aṅguttara Nikāya 5.31:9 · [an5.31](https://suttacentral.net/an5.31) · Sumanasutta (Aṅguttara Nikāya 5.31)
-
+> Approved
 **Pali**
 Aṅguttara Nikāya 5.31:9
 “Yathāpi cando vimalo,
