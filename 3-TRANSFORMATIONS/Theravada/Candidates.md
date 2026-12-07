@@ -4,11 +4,7 @@ Verses for the coming weeks. Under **To decide**, type `> Approved`, `> On hold`
 
 # Approved (ready for a week)
 
-None yet.
-
-# To decide
-
-## Candidate · Aṅguttara Nikāya 5.31:9 · The World
+## Approved · Aṅguttara Nikāya 5.31:9 · The World
 ⚠ speaker likely: check the Buddha is speaking. Lead-in: Idaṁ vatvāna sugato athāparaṁ etadavoca satthā:
 **Source:** Pali Canon › Aṅguttara Nikāya 5.31:9 · [an5.31](https://suttacentral.net/an5.31) · Sumanasutta (Aṅguttara Nikāya 5.31)
 > Approved
@@ -26,9 +22,11 @@ Journeying across the dimension of space;
 Outshines with its radiance
 All the world’s stars.
 
+# To decide
+
 ## Candidate · Itivuttaka 2:3 · Anger & Forbearance
 **Source:** Pali Canon › Itivuttaka 2:3 · [iti2](https://suttacentral.net/iti2) · Dosasutta (Itivuttaka 2)
-
+> Approved
 **Pali**
 Itivuttaka 2:3
 “Yena dosena duṭṭhāse,
@@ -49,7 +47,7 @@ They never return to this world.
 
 ## Candidate · Dhammapada 276 · Meditation
 **Source:** Pali Canon › Dhammapada 276 · 20. Maggavagga
-
+> Approved
 **Pali**
 Dhammapada 276
 Tumhehi kiccamātappaṁ,
@@ -67,7 +65,7 @@ Are released from Māra’s bonds.
 ## Candidate · Saṁyutta Nikāya 17.35:7 · Karma
 ⚠ speaker likely: check the Buddha is speaking. Lead-in: Idaṁ vatvāna sugato athāparaṁ etadavoca satthā:
 **Source:** Pali Canon › Saṁyutta Nikāya 17.35:7 · [sn17.35](https://suttacentral.net/sn17.35) · Acirapakkantasutta (Saṁyutta Nikāya 17.35)
-
+> Approved
 **Pali**
 Saṁyutta Nikāya 17.35:7
 “Phalaṁ ve kadaliṁ hanti,
@@ -85,7 +83,7 @@ As pregnancy destroys a mule.
 ## Candidate · Sutta Nipāta 1.7:5 · Loving-kindness
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: taṁ jaññā vasalo iti.
 **Source:** Pali Canon › Sutta Nipāta 1.7:5 · [snp1.7](https://suttacentral.net/snp1.7) · Vasalasutta (Sutta Nipāta 1.7)
-
+> Approved
 **Pali**
 Sutta Nipāta 1.7:5
 Ekajaṁ vā dvijaṁ vāpi,
@@ -103,7 +101,7 @@ Know him as a lowlife.
 ## Candidate · Aṅguttara Nikāya 4.19:4 · Fools & Ignorance
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: kāḷapakkheva candimā.
 **Source:** Pali Canon › Aṅguttara Nikāya 4.19:4 · [an4.19](https://suttacentral.net/an4.19) · Tatiyaagatisutta (Aṅguttara Nikāya 4.19)
-
+> Approved
 **Pali**
 Aṅguttara Nikāya 4.19:4
 Chandā dosā bhayā mohā,
