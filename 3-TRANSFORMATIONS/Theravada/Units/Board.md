@@ -23,17 +23,17 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 - Week 51 (Dec 2026): 16 Dec, 17 Dec, 18 Dec, 19 Dec, 20 Dec, 21 Dec, 22 Dec
 - Week 52 (Dec 2026): 23 Dec, 24 Dec, 25 Dec, 26 Dec, 27 Dec, 28 Dec, 29 Dec
 
-## Approved, waiting for a week (1)
+## Approved, waiting for a week (6)
 
 - Aṅguttara Nikāya 5.31:9 · The World · ⏳ to translate
+- Itivuttaka 2:3 · Anger & Forbearance · ⏳ to translate
+- Dhammapada 276 · Meditation · ⏳ to translate
+- Saṁyutta Nikāya 17.35:7 · Karma · ⏳ to translate
+- Sutta Nipāta 1.7:5 · Loving-kindness · ⏳ to translate
+- Aṅguttara Nikāya 4.19:4 · Fools & Ignorance · ⏳ to translate
 
-## To decide (5)
+## To decide (0)
 
-- Itivuttaka 2:3 · Anger & Forbearance
-- Dhammapada 276 · Meditation
-- Saṁyutta Nikāya 17.35:7 · Karma
-- Sutta Nipāta 1.7:5 · Loving-kindness
-- Aṅguttara Nikāya 4.19:4 · Fools & Ignorance
 
 ## On hold (1)
 

@@ -22,9 +22,7 @@ Journeying across the dimension of space;
 Outshines with its radiance
 All the world’s stars.
 
-# To decide
-
-## Candidate · Itivuttaka 2:3 · Anger & Forbearance
+## Approved · Itivuttaka 2:3 · Anger & Forbearance
 **Source:** Pali Canon › Itivuttaka 2:3 · [iti2](https://suttacentral.net/iti2) · Dosasutta (Itivuttaka 2)
 > Approved
 **Pali**
@@ -45,7 +43,7 @@ The discerning give it up.
 Once they’ve given it up,
 They never return to this world.
 
-## Candidate · Dhammapada 276 · Meditation
+## Approved · Dhammapada 276 · Meditation
 **Source:** Pali Canon › Dhammapada 276 · 20. Maggavagga
 > Approved
 **Pali**
@@ -62,7 +60,7 @@ The Realized Ones just show the way.
 Meditators practicing absorption
 Are released from Māra’s bonds.
 
-## Candidate · Saṁyutta Nikāya 17.35:7 · Karma
+## Approved · Saṁyutta Nikāya 17.35:7 · Karma
 ⚠ speaker likely: check the Buddha is speaking. Lead-in: Idaṁ vatvāna sugato athāparaṁ etadavoca satthā:
 **Source:** Pali Canon › Saṁyutta Nikāya 17.35:7 · [sn17.35](https://suttacentral.net/sn17.35) · Acirapakkantasutta (Saṁyutta Nikāya 17.35)
 > Approved
@@ -80,7 +78,7 @@ As are the bamboo and the reed.
 Honor destroys a reprobate,
 As pregnancy destroys a mule.
 
-## Candidate · Sutta Nipāta 1.7:5 · Loving-kindness
+## Approved · Sutta Nipāta 1.7:5 · Loving-kindness
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: taṁ jaññā vasalo iti.
 **Source:** Pali Canon › Sutta Nipāta 1.7:5 · [snp1.7](https://suttacentral.net/snp1.7) · Vasalasutta (Sutta Nipāta 1.7)
 > Approved
@@ -98,7 +96,7 @@ Born of womb or of egg,
 And has no kindness for creatures:
 Know him as a lowlife.
 
-## Candidate · Aṅguttara Nikāya 4.19:4 · Fools & Ignorance
+## Approved · Aṅguttara Nikāya 4.19:4 · Fools & Ignorance
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: kāḷapakkheva candimā.
 **Source:** Pali Canon › Aṅguttara Nikāya 4.19:4 · [an4.19](https://suttacentral.net/an4.19) · Tatiyaagatisutta (Aṅguttara Nikāya 4.19)
 > Approved
@@ -115,3 +113,7 @@ If you don’t act against the teaching
 Out of favoritism, hostility, cowardice, and stupidity,
 Your fame swells,
 Like the moon in the waxing fortnight.
+
+# To decide
+
+None. Ask Claude for more candidates.
