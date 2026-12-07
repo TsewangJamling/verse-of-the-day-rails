@@ -32,12 +32,11 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 - Sutta Nipāta 1.7:5 · Loving-kindness · ⏳ to translate
 - Aṅguttara Nikāya 4.19:4 · Fools & Ignorance · ⏳ to translate
 
-## To decide (4)
+## To decide (3)
 
 - Udāna 2.3:4 · Happiness & Peace
 - Saṁyutta Nikāya 7.8:5 · Wisdom
 - Majjhima Nikāya 92:17 · Dhamma & Teachers
-- Sutta Nipāta 2.1:12 · Speech
 
 ## On hold (1)
 

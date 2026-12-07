@@ -168,4 +168,3 @@ The supreme king of the teaching.
 By the teaching I roll forth the wheel
 Which cannot be rolled back.
 Majjhima Nikāya 92:17
-
