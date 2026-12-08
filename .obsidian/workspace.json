@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-TRANSFORMATIONS/Vajrayana/Week 49 (Dec 2026).md",
-                "mode": "source",
+                "file": "3-TRANSFORMATIONS/Mahayana/Week 50 (Dec 2026).md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Week 49 (Dec 2026)"
+              "title": "Week 50 (Dec 2026)"
             }
           }
         ]
@@ -210,20 +210,20 @@
   },
   "active": "77b374d9b61bfc28",
   "lastOpenFiles": [
-    "3-TRANSFORMATIONS/Vajrayana/Sutra Short Names.md",
+    "3-TRANSFORMATIONS/Vajrayana/Week 50 (Dec 2026).md",
+    "3-TRANSFORMATIONS/Theravada/Week 50 (Dec 2026).md",
     "3-TRANSFORMATIONS/Theravada/Week 49 (Dec 2026).md",
+    "3-TRANSFORMATIONS/Vajrayana/Week 49 (Dec 2026).md",
+    "3-TRANSFORMATIONS/Vajrayana/Sutra Short Names.md",
     "3-TRANSFORMATIONS/Mahayana/Week 49 (Dec 2026).md",
     "3-TRANSFORMATIONS/Mahayana/Candidates.md",
     "3-TRANSFORMATIONS/Theravada/Candidates.md",
-    "3-TRANSFORMATIONS/Vajrayana/Week 50 (Dec 2026).md",
     "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
     "3-TRANSFORMATIONS/Mahayana/Week 50 (Dec 2026).md",
     "4-SYSTEM/Skills/chinese-translation-style.md",
-    "3-TRANSFORMATIONS/Theravada/Week 50 (Dec 2026).md",
     "3-TRANSFORMATIONS/Mahayana/On Hold/Held.md",
     "3-TRANSFORMATIONS/Theravada/On Hold/Held.md",
     "3-TRANSFORMATIONS/Vajrayana/On Hold/Held.md",
-    "3-TRANSFORMATIONS/Vajrayana/Week 49 (Dec 2026).md",
     "3-TRANSFORMATIONS/Vajrayana/Rejected/Rejected.md",
     "4-SYSTEM/Vajrayana-sources-to-add.md",
     "4-SYSTEM/hooks/post-commit",
