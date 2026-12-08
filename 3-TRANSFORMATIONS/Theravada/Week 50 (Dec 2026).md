@@ -110,7 +110,7 @@ Pahāya na punāyanti,
 imaṁ lokaṁ kudācanan”ti.
 Itivuttaka 2:3
 
-**English** (Bhikkhu Sujato, CC0)
+**English** (Bhikkhu Sujato, CC0) manually modified
 When overcome by hate
 Beings go to a state of misery.
 Having rightly understood that hate,
@@ -608,11 +608,11 @@ Attano sukhamesāno,
 pecca so labhate sukhan”ti.
 Udāna 2.3:4
 
-**English** (Bhikkhu Sujato, CC0)
-Creatures love happiness,
-So if you don’t harm them with a stick
-In search of your own happiness,
-After death you will find happiness.
+**English** (Bhikkhu Sujato, CC0) manually modified
+One who, while seeking happiness for oneself,
+Does not harm with violence other beings
+Who also desire happiness,
+Finds happiness in the next life.
 Udāna 2.3:4
 
 **Traditional Chinese** (Claude draft · check with a fluent reader)
