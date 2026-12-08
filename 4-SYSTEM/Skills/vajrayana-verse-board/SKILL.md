@@ -55,14 +55,14 @@ Daśadigandhakāravidhvaṃsana sūtra
 - The source name is the LAST line of every verse block, for the Tibetan and every translation.
 
 ### Approved short names (always reuse; add a row for each new approval)
-Master list with full colophon titles and full Sanskrit: `3-TRANSFORMATIONS/Vajrayana/Sutra Short Names.md`. Every new short name goes into BOTH this table and that file (same turn).
+Master list with full colophon titles and full Sanskrit: `3-TRANSFORMATIONS/Vajrayana/Sutra Short Names.md`. **That file is the master:** Tenzin may edit a name there at any time, so read it fresh every time a card is built and use the short name exactly as listed there, whatever this table says. Every new short name goes into BOTH this table and that file (same turn).
 | Toh | Short Tibetan name | English | Chinese |
 |---|---|---|---|
 | 269 | ཕྱོགས་བཅུའི་མུན་པ་རྣམ་པར་སེལ་བའི་མདོ། | Daśadigandhakāravidhvaṃsana sūtra | 《十方除暗經》 (flagged, own wording) |
 | 152 | བློ་གྲོས་རྒྱ་མཚོས་ཞུས་པའི་མདོ། | Sāgaramatiparipṛcchā sūtra | 《海意菩薩所問淨印法門經》 |
 | 156 | ཀླུའི་རྒྱལ་པོ་མ་དྲོས་པས་ཞུས་པའི་མདོ། | Anavataptanāgarājaparipṛcchā sūtra | to confirm |
 | 56 | བྱང་ཆུབ་སེམས་དཔའི་སྡེ་སྣོད་ཀྱི་མདོ། | Bodhisattvapiṭaka sūtra | 《菩薩藏經》 |
-| 127 | ཏིང་ངེ་འཛིན་གྱི་རྒྱལ་པོའི་མདོ། | Samādhirāja sūtra | 《月燈三昧經》 |
+| 127 | ཏིང་ངེ་འཛིན་རྒྱལ་པོའི་མདོ། | Samādhirāja sūtra | 《月燈三昧經》 |
 | 207 | གླང་པོའི་རྩལ་གྱི་མདོ། | Hastikakṣya sūtra | 《象腋經》 |
 | 160 | ཚངས་པས་ཞུས་པའི་མདོ། | Brahmaviśeṣacintiparipṛcchā sūtra (not Brahmaparipṛcchā, another sūtra) | 《思益梵天所問經》 |
 | 198 | བྱམས་པ་འཇུག་པའི་མདོ། | Maitreyaprasthāna sūtra | to confirm |
