@@ -112,11 +112,10 @@ Itivuttaka 2:3
 
 **English** (Bhikkhu Sujato, CC0)
 When overcome by hate
-Beings go to a bad place.
+Beings go to a state of misery.
 Having rightly understood that hate,
-The discerning give it up.
-Once they’ve given it up,
-They never return to this world.
+By discerning that hate and letting it go, 
+They never come to this world again.
 Itivuttaka 2:3
 
 **Traditional Chinese** (Claude draft · check with a fluent reader)
