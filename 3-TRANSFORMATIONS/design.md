@@ -60,3 +60,5 @@ sources: [chat]
 - A git post-commit hook applies `> On hold` and `> Rejected` marks on commit (see the skills, "Commit sync"). Approving, translating and building weeks still need Claude.
 - Vajrayana: before building a week card, Claude lists the sūtras that still need a short Tibetan name; Tenzin gives the names; then the card is built.
 - Standing step, all three traditions: when 7 days are approved in a tradition, Claude builds its next Week card (Vajrayana: after Tenzin has shortened the long sūtra names).
+
+- **Hand-edited English (Theravada):** the Sujato English often needs small edits, and Tenzin makes them by hand, in Candidates or in Week cards, at any time. Those edits are final. Never regenerate, overwrite or "fix" an English block from the source when updating, moving, filling or rebuilding; copy the block exactly as it stands in the file. A block that starts `**English** (Bhikkhu Sujato, CC0) manually modified` has been edited; keep that label. `build_board.py --fill` keeps an existing English block verbatim. Translate the other languages from the edited English where it differs from Sujato.

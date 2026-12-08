@@ -253,7 +253,12 @@ if "--fill" in A:
         if not it: print("fill: not in play:", uid); continue
         i = it["blk"].find("\n**Source:**")
         pre = "\n".join(l for l in it["blk"][:i].split("\n") if not l.startswith("⚠"))
-        it["blk"] = pre + "\n" + body_text(uid, tr); filled.append(uid)
+        new_body = body_text(uid, tr)
+        # Tenzin edits the Sujato English by hand (in Candidates or Week cards): keep his English block, never regenerate it
+        m_old = re.search(r"(?ms)^\*\*English\*\*.*?(?=^\*\*(?!English)|\Z)", it["blk"][i:])
+        m_new = re.search(r"(?ms)^\*\*English\*\*.*?(?=^\*\*(?!English)|\Z)", new_body)
+        if m_old and m_new: new_body = new_body[:m_new.start()] + m_old.group(0).rstrip("\n") + "\n\n" + new_body[m_new.end():]
+        it["blk"] = pre + "\n" + new_body; filled.append(uid)
 
 # ---------- build the next week from the approved, translated verses ----------
 placed, shortfall = [], None

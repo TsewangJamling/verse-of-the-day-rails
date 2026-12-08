@@ -60,3 +60,5 @@ A git post-commit hook (`4-SYSTEM/hooks/post-commit`, switched on once with `git
 
 ## Standing step: approvals become a week card
 Whenever Tenzin writes about the verse board (or says he approved or committed), first check `Candidates.md` in all three traditions. If a tradition has enough approved verses for a full week (5 for Week 49, 7 after; `> Approved` or `> Approve` both count), do the whole job without being asked again: translate the verses, build the next Week card with dates, remove the used verses from Candidates, and prepare the next candidates. Tell Tenzin in a line which week card is ready. With fewer approved than a full week, build nothing and say how many more are needed.
+
+**Language order in every Week card (all three traditions):** after the source language (Pali, Chinese or Tibetan), the translations always come in this order: English, Tibetan, Traditional Chinese, Hindi, Nepali, Simplified Chinese, Russian, Thai, Burmese, Vietnamese, Marathi, Sinhala, Bengali. A tradition may have only some of these languages; keep the same relative order and skip the missing ones. Never reorder otherwise.

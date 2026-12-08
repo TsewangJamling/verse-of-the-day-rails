@@ -76,7 +76,7 @@ Master list with full colophon titles and full Sanskrit: `3-TRANSFORMATIONS/Vajr
 2. Other languages are translated from the Tibetan with the English as guide, natural for an ordinary native reader, one verse line per Tibetan line where possible.
 3. Traditional Chinese: follow `4-SYSTEM/Skills/chinese-translation-style.md` (from Week 50, Tenzin, 7 Dec 2026): one line per Tibetan line, one meter per verse (7-syllable Tibetan lines = 5 characters; 10 or more = 7), ，。 couplets, classical rhythm with everyday words, canon wording where a Chinese parallel is confirmed. The last line (《sutra title》) is unchanged. Simplified is a script conversion (opencc `t2s`, then 瞋→嗔 and 著→着).
 4. Every language at most 350 characters (spaces and punctuation counted, line breaks as one space), the Tibetan source included.
-5. Order: English, Hindi, Nepali, Traditional Chinese, Simplified Chinese, Russian. Notes go in chat, not in the file. Never touch the Tibetan text, ids, dates or approval lines.
+5. Order: English, Traditional Chinese, Hindi, Nepali, Simplified Chinese, Russian. See the language-order rule at the end of this file. Notes go in chat, not in the file. Never touch the Tibetan text, ids, dates or approval lines.
 - Punctuation: in `Candidates.md` keep the Tibetan exactly as in the source. Only after Tenzin approves a verse, in the Week card, a ཚིགས་བཅད། stanza (equal-length lines) gets a double shad `།།` at the end of every line. Do not do this for ཚིགས་ལྷུག verses.
 
 ## Week names
@@ -101,3 +101,5 @@ A git post-commit hook (`4-SYSTEM/hooks/post-commit`, switched on once with `git
 
 ## Standing step: approvals become a week card
 Whenever Tenzin writes about the verse board (or says he approved or committed), first check `Candidates.md` in all three traditions. If a tradition has enough approved verses for a full week (5 for Week 49, 7 after; `> Approved` or `> Approve` both count), do the whole job without being asked again: first send Tenzin the list of sūtras that have no short Tibetan name yet (full Tibetan title and Sanskrit), wait for his short names, translate the verses, build the next Week card with dates, remove the used verses from Candidates, and prepare the next candidates. Tell Tenzin in a line which week card is ready. With fewer approved than a full week, build nothing and say how many more are needed.
+
+**Language order in every Week card (all three traditions):** after the source language (Pali, Chinese or Tibetan), the translations always come in this order: English, Tibetan, Traditional Chinese, Hindi, Nepali, Simplified Chinese, Russian, Thai, Burmese, Vietnamese, Marathi, Sinhala, Bengali. A tradition may have only some of these languages; keep the same relative order and skip the missing ones. Never reorder otherwise.

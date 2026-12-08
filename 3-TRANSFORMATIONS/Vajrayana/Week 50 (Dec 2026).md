@@ -20,6 +20,13 @@ Should give up all careless conduct
 And always apply themselves with care.
 Anavataptanāgarājaparipṛcchā sūtra
 
+#### Traditional Chinese
+若有智慧菩薩眾，
+欲得諸佛之菩提。
+應當捨離諸放逸，
+常於不逸勤精進。
+《無熱惱龍王所問經》
+
 #### Hindi
 जो बुद्धिमान बोधिसत्त्व
 बुद्ध की बोधि पाना चाहते हैं,
@@ -33,13 +40,6 @@ Anavataptanāgarājaparipṛcchā sūtra
 उनीहरूले सबै प्रमादी आचरण त्यागेर
 सधैँ अप्रमादमा लागिरहून्।
 अनवतप्तनागराजपरिपृच्छा सूत्र
-
-#### Traditional Chinese
-若有智慧菩薩眾，
-欲得諸佛之菩提。
-應當捨離諸放逸，
-常於不逸勤精進。
-《無熱惱龍王所問經》
 
 #### Simplified Chinese
 若有智慧菩萨众，
@@ -73,6 +73,13 @@ All the supreme beings yet to come
 Who wish to benefit the world will praise patience too.
 Ratnākara sūtra
 
+#### Traditional Chinese
+人中師子世間智，
+過去一切皆讚忍。
+未來欲利世間者，
+一切人尊當讚忍。
+《寶源經》
+
 #### Hindi
 मनुष्यों में सिंह, लोक में श्रेष्ठ और ज्ञानी,
 अतीत के सभी ने क्षान्ति की प्रशंसा की।
@@ -86,13 +93,6 @@ Ratnākara sūtra
 लोकको हित चाहने जो श्रेष्ठजन आउन बाँकी छन्,
 ती सबैले पनि क्षान्तिको प्रशंसा गर्नेछन्।
 रत्नाकर सूत्र
-
-#### Traditional Chinese
-人中師子世間智，
-過去一切皆讚忍。
-未來欲利世間者，
-一切人尊當讚忍。
-《寶源經》
 
 #### Simplified Chinese
 人中师子世间智，
@@ -126,6 +126,13 @@ So it is with hearing the supreme Dharma
 And showing respect to the Sangha.
 Brahmaśrīvyākaraṇa sūtra
 
+#### Traditional Chinese
+於佛生淨信，
+福德非微少。
+聞妙法敬僧，
+其福亦如是。
+《梵吉祥授記經》
+
 #### Hindi
 बुद्ध में श्रद्धा से
 थोड़ा पुण्य कभी नहीं होता।
@@ -139,13 +146,6 @@ Brahmaśrīvyākaraṇa sūtra
 उत्तम धर्म सुन्नु
 र सङ्घलाई आदर गर्नु पनि त्यस्तै हो।
 ब्रह्मश्रीव्याकरण सूत्र
-
-#### Traditional Chinese
-於佛生淨信，
-福德非微少。
-聞妙法敬僧，
-其福亦如是。
-《梵吉祥授記經》
 
 #### Simplified Chinese
 于佛生净信，
@@ -179,6 +179,13 @@ Faith in the buddhas is hard to find.
 The awakening mind is hard to find.
 Maitreyaprasthāna sūtra
 
+#### Traditional Chinese
+人身難可得，
+佛出難可值。
+信佛難可得，
+菩提心難得。
+《彌勒發趣經》
+
 #### Hindi
 मानव-जीवन पाना कठिन है।
 बुद्ध का प्रकट होना भी कठिन है।
@@ -192,13 +199,6 @@ Maitreyaprasthāna sūtra
 बुद्धहरूमा श्रद्धा पाउन गाह्रो छ।
 बोधिचित्त पाउन पनि गाह्रो छ।
 मैत्रेयप्रस्थान सूत्र
-
-#### Traditional Chinese
-人身難可得，
-佛出難可值。
-信佛難可得，
-菩提心難得。
-《彌勒發趣經》
 
 #### Simplified Chinese
 人身难可得，
@@ -232,6 +232,13 @@ Will in all their lives
 Practice the conduct of awakening.
 Praśāntaviniścaya-samādhi sūtra
 
+#### Traditional Chinese
+具念且聰慧，
+有智無所畏。
+彼於一切生，
+當修菩提行。
+《寂照神變三摩地經》
+
 #### Hindi
 जो स्मृतिमान और बुद्धिमान,
 प्रज्ञावान और निर्भय हैं,
@@ -245,13 +252,6 @@ Praśāntaviniścaya-samādhi sūtra
 तिनीहरूले आफ्ना सबै जन्महरूमा
 बोधिको आचरण गर्नेछन्।
 प्रशान्तविनिश्चय-समाधि सूत्र
-
-#### Traditional Chinese
-具念且聰慧，
-有智無所畏。
-彼於一切生，
-當修菩提行。
-《寂照神變三摩地經》
 
 #### Simplified Chinese
 具念且聪慧，
@@ -285,6 +285,13 @@ By relying on them again and again
 One becomes just like them.
 Bodhisattvapiṭaka sūtra
 
+#### Traditional Chinese
+隨所親近友，
+隨所承事人。
+數數而依止，
+終成如彼人。
+《菩薩藏經》
+
 #### Hindi
 जैसे कोई मित्रों की संगति करता है,
 जैसे कोई दूसरों के निकट रहता है,
@@ -298,13 +305,6 @@ Bodhisattvapiṭaka sūtra
 बारम्बार तिनको आश्रय लिँदा
 ऊ तिनै जस्तो हुन्छ।
 बोधिसत्त्वपिटक सूत्र
-
-#### Traditional Chinese
-隨所親近友，
-隨所承事人。
-數數而依止，
-終成如彼人。
-《菩薩藏經》
 
 #### Simplified Chinese
 随所亲近友，
@@ -338,6 +338,13 @@ Like the udumbara flower,
 They appear in the world only now and then.
 Kuśalamūlasaṃparigraha sūtra
 
+#### Traditional Chinese
+縱歷億千劫，
+照世者希有。
+如優曇缽華，
+世間時一現。
+《攝善根經》
+
 #### Hindi
 करोड़ों कल्पों में भी
 जगत को आलोकित करने वाले दुर्लभ हैं।
@@ -351,13 +358,6 @@ Kuśalamūlasaṃparigraha sūtra
 उदुम्बरको फूलजस्तै
 तिनी संसारमा कहिलेकाहीँ मात्र देखा पर्छन्।
 कुशलमूलसंपरिग्रह सूत्र
-
-#### Traditional Chinese
-縱歷億千劫，
-照世者希有。
-如優曇缽華，
-世間時一現。
-《攝善根經》
 
 #### Simplified Chinese
 纵历亿千劫，

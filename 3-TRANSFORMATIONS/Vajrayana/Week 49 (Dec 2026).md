@@ -20,6 +20,13 @@ Do not look down on any being,
 And no fear will ever come to you.
 Daśadigandhakāravidhvaṃsana sūtra
 
+#### Traditional Chinese
+常於諸眾生
+平等心相待
+不輕彼眾生
+汝無怖畏生
+《十方除暗經》
+
 #### Hindi
 सदा सभी प्राणियों के प्रति
 समता का भाव रखो।
@@ -33,13 +40,6 @@ Daśadigandhakāravidhvaṃsana sūtra
 कुनै प्राणीलाई तुच्छ नठान,
 तिमीलाई कहिल्यै भय हुने छैन।
 दशदिगन्धकारविध्वंसन सूत्र
-
-#### Traditional Chinese
-常於諸眾生
-平等心相待
-不輕彼眾生
-汝無怖畏生
-《十方除暗經》
 
 #### Simplified Chinese
 常于诸众生
@@ -73,6 +73,13 @@ Should grasp at no phenomena at all
 And reject no phenomena at all.
 Hastikakṣya sūtra
 
+#### Traditional Chinese
+欲得佛智慧
+無上一切知
+於法不取著
+於法亦不捨
+《象腋經》
+
 #### Hindi
 जो अनुत्तर सर्वज्ञ
 बुद्ध-ज्ञान पाना चाहते हैं,
@@ -86,13 +93,6 @@ Hastikakṣya sūtra
 उनले कुनै पनि धर्मलाई नथामून्
 र कुनै पनि धर्मलाई नत्यागून्।
 हस्तिकक्ष्य सूत्र
-
-#### Traditional Chinese
-欲得佛智慧
-無上一切知
-於法不取著
-於法亦不捨
-《象腋經》
 
 #### Simplified Chinese
 欲得佛智慧
@@ -126,6 +126,13 @@ Look upon all beings with love.
 This is how the mind of omniscience is refined.
 Sāgaramatiparipṛcchā sūtra
 
+#### Traditional Chinese
+身語意調伏
+學十善業道
+慈眼視眾生
+此淨一切智
+《海意菩薩所問淨印法門經》
+
 #### Hindi
 काया, वाणी और मन को संयमित करो।
 दस शुभ कर्मपथों का अभ्यास करो।
@@ -139,13 +146,6 @@ Sāgaramatiparipṛcchā sūtra
 मैत्रीले सबै प्राणीलाई हेर।
 यही सर्वज्ञताको लागि चित्त शुद्ध पार्ने उपाय हो।
 सागरमतिपरिपृच्छा सूत्र
-
-#### Traditional Chinese
-身語意調伏
-學十善業道
-慈眼視眾生
-此淨一切智
-《海意菩薩所問淨印法門經》
 
 #### Simplified Chinese
 身语意调伏
@@ -179,6 +179,13 @@ So those who seek the Dharma here
 Are never satisfied with the Dharma.
 Brahmaviśeṣacintiparipṛcchā sūtra
 
+#### Traditional Chinese
+如海無厭足
+求諸河流水
+求法者亦然
+於法無厭足
+《思益梵天所問經》
+
 #### Hindi
 जैसे महासागर कभी तृप्त नहीं होता,
 सब नदियों का जल खोजता रहता है,
@@ -192,13 +199,6 @@ Brahmaviśeṣacintiparipṛcchā sūtra
 त्यसरी नै यहाँ धर्म खोज्नेहरू
 धर्मबाट कहिल्यै तृप्त हुँदैनन्।
 ब्रह्मविशेषचिन्तिपरिपृच्छा सूत्र
-
-#### Traditional Chinese
-如海無厭足
-求諸河流水
-求法者亦然
-於法無厭足
-《思益梵天所問經》
 
 #### Simplified Chinese
 如海无厌足
@@ -232,6 +232,13 @@ By teaching the Dharma extensively,
 One gains vast qualities.
 Samādhirāja sūtra
 
+#### Traditional Chinese
+佛法甚廣大
+說法亦廣大
+廣說於諸法
+獲廣大功德
+《月燈三昧經》
+
 #### Hindi
 बुद्ध का धर्म विशाल है,
 और उसकी विधियाँ भी विशालता से सिखाई गई हैं।
@@ -245,13 +252,6 @@ Samādhirāja sūtra
 धर्मलाई व्यापक रूपमा सिकाउँदा
 विशाल गुण प्राप्त हुन्छन्।
 समाधिराज सूत्र
-
-#### Traditional Chinese
-佛法甚廣大
-說法亦廣大
-廣說於諸法
-獲廣大功德
-《月燈三昧經》
 
 #### Simplified Chinese
 佛法甚广大
