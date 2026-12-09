@@ -1,0 +1,12 @@
+#!/bin/sh
+# Runs after every commit in this vault: acts on the > On hold / > Rejected marks you committed.
+# Log: .git/sync-log.txt. If Python is missing, it does nothing.
+cd "$(git rev-parse --show-toplevel)" || exit 0
+PY=""
+for c in python3 python py; do
+  if command -v "$c" >/dev/null 2>&1 && "$c" -c "import sys" >/dev/null 2>&1; then PY="$c"; break; fi
+done
+[ -z "$PY" ] && exit 0
+export PYTHONUTF8=1
+{ date; "$PY" -I 4-SYSTEM/Skills/commit_sync.py; } >> "$(git rev-parse --git-dir)/sync-log.txt" 2>&1
+exit 0
