@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-TRANSFORMATIONS/design.md",
+                "file": "3-TRANSFORMATIONS/Mahayana/Candidates.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "design"
+              "title": "Candidates"
             }
           }
         ]
@@ -210,6 +210,16 @@
   },
   "active": "77b374d9b61bfc28",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
+    "3-TRANSFORMATIONS/Theravada/Candidates.md",
+    "3-TRANSFORMATIONS/Theravada/Units/Board.md",
+    "4-SYSTEM/Skills/chinese-translation-style.md",
+    "4-SYSTEM/Vajrayana-sources-to-add.md",
+    "2026-12-05.md",
+    "Untitled.canvas",
+    "Untitled 1.canvas",
+    "3-TRANSFORMATIONS/used.md",
+    "3-TRANSFORMATIONS/design.md",
     "3-TRANSFORMATIONS/Vajrayana/Week 50 (Dec 2026).md",
     "3-TRANSFORMATIONS/Vajrayana/Sutra Short Names.md",
     "3-TRANSFORMATIONS/Theravada/Week 50 (Dec 2026).md",
@@ -219,13 +229,9 @@
     "3-TRANSFORMATIONS/Vajrayana/Week 49 (Dec 2026).md",
     "3-TRANSFORMATIONS/Mahayana/Week 49 (Dec 2026).md",
     "3-TRANSFORMATIONS/Mahayana/Candidates.md",
-    "3-TRANSFORMATIONS/Theravada/Candidates.md",
-    "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
-    "4-SYSTEM/Skills/chinese-translation-style.md",
     "3-TRANSFORMATIONS/Mahayana/On Hold/Held.md",
     "3-TRANSFORMATIONS/Theravada/On Hold/Held.md",
     "3-TRANSFORMATIONS/Vajrayana/On Hold/Held.md",
-    "4-SYSTEM/Vajrayana-sources-to-add.md",
     "4-SYSTEM/hooks/post-commit",
     "4-SYSTEM/hooks",
     "4-SYSTEM/Skills/commit_sync.py",
@@ -237,16 +243,9 @@
     "3-TRANSFORMATIONS/Mahayana/Rejected",
     "3-TRANSFORMATIONS/Theravada/Rejected/Rejected.md",
     "3-TRANSFORMATIONS/Theravada/Rejected",
-    "3-TRANSFORMATIONS/used.md",
-    "3-TRANSFORMATIONS/Theravada/Units/Board.md",
-    "2026-12-05.md",
-    "Untitled 1.canvas",
-    "Untitled.canvas",
     "gemini-scribe/Prompts/example-expert.md",
     "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
     "4-SYSTEM/Skills/Changelog.md",
-    "3-TRANSFORMATIONS/Theravada/Week 1.md",
-    "3-TRANSFORMATIONS/Vajrayana/Week 1.md",
-    "3-TRANSFORMATIONS/Mahayana/Week 1.md"
+    "3-TRANSFORMATIONS/Theravada/Week 1.md"
   ]
 }
