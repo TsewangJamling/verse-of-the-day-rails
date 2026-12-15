@@ -11,7 +11,7 @@ None yet.
 ## Toh 315 Pitṛmātṛ · Parents
 **Source:** Tibetan Kangyur (Degé) › Toh 315 · folio `p340` · spoken by the Buddha
 **Tibetan title:** ཕ་མའི་མདོ།
-
+> Approved
 ཕ་མ་གཉིས་ནི་ཚངས་པ་སྟེ།
 དེ་བཞིན་དང་པོ་སློབ་དཔོན་ཡིན།
 བུ་ཡི་ཀུན་སྦྱིན་འོས་གྱུར་པ།
@@ -27,7 +27,7 @@ Pitṛmātṛ sūtra
 ## Toh 345 Sūkarikāvadāna · Refuge
 **Source:** Tibetan Kangyur (Degé) › Toh 345 · folio `p583` · spoken by the Buddha
 **Tibetan title:** ཕག་མོའི་རྟོགས་པ་བརྗོད་པ་ཞེས་བྱ་བའི་མདོ།
-
+> Approved
 གང་དག་སངས་རྒྱས་སྐྱབས་དོང་བ།
 དེ་དག་ངན་འགྲོར་མི་འགྲོ་སྟེ།
 མི་ཡི་ལུས་རྣམས་སྤངས་ནས་སུ།
@@ -45,7 +45,7 @@ _Check: Spoken by the Buddha to Śakra; the verse itself stands alone._
 ## Toh 158 Brahmaparipṛcchā · Mindfulness of the Body
 **Source:** Tibetan Kangyur (Degé) › Toh 158 · folio `p19` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་ཚངས་པས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-
+> Approved
 ལུས་ཀྱི་སྐྱོན་རྣམས་རབ་ཤེས་ན།
 ལུས་ཡོད་སྐྱོན་རྣམས་མི་སྟོན་ཏོ།
 ལུས་ལ་དྲན་པ་ལེགས་གནས་ན།
@@ -63,7 +63,7 @@ _Check: Spoken to Brahmā._
 ## Toh 84 Vimalaśraddhāparipṛcchā · Honesty
 **Source:** Tibetan Kangyur (Degé) › Toh 84 · folio `p194` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་བུ་མོ་རྣམ་དག་དད་པས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-
+> Approved
 སེམས་འདུན་དཔའ་བོ་གང་ཡིན་པ།
 གཡོ་སྒྱུ་དག་ནི་སྤོང་བྱེད་ཅིང་།
 རྟག་པར་དྲང་པོར་སྤྱོད་པས་ན།
@@ -79,7 +79,7 @@ Vimalaśraddhāparipṛcchā sūtra
 ## Toh 229 Tathāgatasaṃgīti · Learning & Respect
 **Source:** Tibetan Kangyur (Degé) › Toh 229 · folio `p483` · spoken by the Buddha
 **Tibetan title:** དེ་བཞིན་གཤེགས་པ་བགྲོ་བ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-
+> Approved
 དགེ་སློང་ཚུལ་ཁྲིམས་ལྡན་རྣམས་ལ།
 གུས་པ་དག་ནི་རྟག་བྱེད་ཅིང་།
 དངོས་པོ་ཀུན་གྱིས་འདྲི་བྱེད་པ།
@@ -95,7 +95,7 @@ Tathāgatasaṃgīti sūtra
 ## Toh 163 Ratnajālipariprcchā · Faith
 **Source:** Tibetan Kangyur (Degé) › Toh 163 · folio `p298` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་རིན་ཆེན་དྲ་བ་ཅན་གྱིས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-
+> Approved
 གང་ཞིག་འཇིག་རྟེན་མགོན་པོའི་མཚན།
 ཐོས་ནས་སོམ་ཉི་མི་ཟ་ཞིང་།
 ངས་མཐོང་བ་ལའང་ཡིད་ཆེས་པ།
@@ -111,7 +111,7 @@ Ratnajālipariprcchā sūtra
 ## Toh 165 Kṣemaṅkaraparipṛcchā · Forbearance
 **Source:** Tibetan Kangyur (Degé) › Toh 165 · folio `p337` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་བདེ་བྱེད་ཀྱིས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-
+> Approved
 ཀུན་ཏུ་སྤྱོས་ཀྱང་གཤེ་བར་མི་བྱེད་ལ།
 གནོད་བྱས་གཞན་ལ་དེ་ནི་གནོད་མི་བྱེད།
 དེ་ནི་མི་ལུས་སྤང་བ་བྱས་ནས་ཀྱང་།
@@ -129,7 +129,7 @@ _Check: Line 1 is the one to check: I read ཀུན་ཏུ་སྤྱོས�
 ## Toh 26 Prajñāpāramitā Sūryagarbha · Qualities of a Bodhisattva
 **Source:** Tibetan Kangyur (Degé) › Toh 26 · folio `p354` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཉི་མའི་སྙིང་པོ་ཐེག་པ་ཆེན་པོའི་མདོ།
-
+> Approved
 མང་ཐོས་དམ་པའི་ཆོས་ལ་བརྩོན།
 སེམས་ཅན་ཀུན་ལ་བྱམས་པར་ལྡན།
 བརྩོན་འགྲུས་གོ་ཆ་ཕུན་སུམ་ཚོགས།
@@ -145,7 +145,7 @@ Prajñāpāramitā Sūryagarbha sūtra
 ## Toh 257 Sūryagarbha · Compassion
 **Source:** Tibetan Kangyur (Degé) › Toh 257 · folio `p384` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་ཤིན་ཏུ་རྒྱས་པ་ཆེན་པོའི་སྡེ་ཉི་མའི་སྙིང་པོ་ཞེས་བྱ་བའི་མདོ།
-
+> Approved
 ང་ནི་སེམས་ཅན་ཆུ་བོ་རྒལ།
 ང་ལ་ཡང་སྲེད་མེད་པ་ཡིན།
 སེམས་ཅན་རྣམས་ལ་ཐུགས་བརྩེའི་ཕྱིར།

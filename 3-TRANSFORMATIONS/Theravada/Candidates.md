@@ -11,7 +11,7 @@ None yet.
 ## Candidate · Saṁyutta Nikāya 7.8:5 · Wisdom
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: kuhanāparivārito.
 **Source:** Pali Canon › Saṁyutta Nikāya 7.8:5 · [sn7.8](https://suttacentral.net/sn7.8) · Aggikasutta (Saṁyutta Nikāya 7.8)
-
+> Approved
 **Pali**
 Pubbenivāsaṁ yo vedī,
 saggāpāyañca passati;
@@ -29,7 +29,7 @@ Saṁyutta Nikāya 7.8:5
 ## Candidate · Majjhima Nikāya 92:17 · Dhamma & Teachers
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: rajjaṁ kārehi gotama”.
 **Source:** Pali Canon › Majjhima Nikāya 92:17 · [mn92](https://suttacentral.net/mn92) · Selasutta (Majjhima Nikāya 92)
-
+> Approved
 **Pali**
 “Rājāhamasmi selāti,
 dhammarājā anuttaro;
@@ -46,7 +46,7 @@ Majjhima Nikāya 92:17
 
 ## Candidate · Dhammapada 186 · Craving
 **Source:** Pali Canon › Dhammapada 186 · 14. Buddhavagga
-
+> Approved
 **Pali**
 Na kahāpaṇavassena,
 titti kāmesu vijjati;
@@ -63,7 +63,7 @@ Dhammapada 186
 
 ## Candidate · Itivuttaka 96:5 · Purity
 **Source:** Pali Canon › Itivuttaka 96:5 · [iti96](https://suttacentral.net/iti96) · Kāmayogasutta (Itivuttaka 96)
-
+> Approved
 **Pali**
 Ye ca kho chinnasaṁsayā,
 khīṇamānapunabbhavā;
@@ -81,7 +81,7 @@ Itivuttaka 96:5
 ## Candidate · Aṅguttara Nikāya 4.34:7 · Generosity
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: puññakkhette anuttare.
 **Source:** Pali Canon › Aṅguttara Nikāya 4.34:7 · [an4.34](https://suttacentral.net/an4.34) · Aggappasādasutta (Aṅguttara Nikāya 4.34)
-
+> Approved
 **Pali**
 Aggasmiṁ dānaṁ dadataṁ,
 aggaṁ puññaṁ pavaḍḍhati;
@@ -99,7 +99,7 @@ Aṅguttara Nikāya 4.34:7
 ## Candidate · Saṁyutta Nikāya 3.11:9 · Self-mastery
 ⚠ speaker likely: check the Buddha is speaking. Lead-in: Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imā gāthāyo abhāsi:
 **Source:** Pali Canon › Saṁyutta Nikāya 3.11:9 · [sn3.11](https://suttacentral.net/sn3.11) · Sattajaṭilasutta (Saṁyutta Nikāya 3.11)
-
+> Approved
 **Pali**
 “Na vaṇṇarūpena naro sujāno,
 Na vissase ittaradassanena;
@@ -116,7 +116,7 @@ Saṁyutta Nikāya 3.11:9
 
 ## Candidate · Dhammapada 396 · True Worth
 **Source:** Pali Canon › Dhammapada 396 · 26. Brāhmaṇavagga
-
+> Approved
 **Pali**
 Na cāhaṁ brāhmaṇaṁ brūmi,
 yonijaṁ mattisambhavaṁ;

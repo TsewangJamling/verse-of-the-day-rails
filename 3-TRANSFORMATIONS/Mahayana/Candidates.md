@@ -10,7 +10,7 @@ None yet.
 
 ## Sūtra of Bequeathed Teachings T389 · Contentment
 **Source:** Chinese Canon › 《佛遺教經》T389 · 佛垂般涅槃略說教誡經 · `pT12p1111c0501`
-
+> Approved
 **Chinese (source)**
 知足之人，雖臥地上猶為安樂；不知足者，雖處天堂亦不稱意。
 《佛遺教經》T389
@@ -24,7 +24,7 @@ Sūtra of Bequeathed Teachings T389
 
 ## Sūtra of Bequeathed Teachings T389 · Dhamma & Teachers
 **Source:** Chinese Canon › 《佛遺教經》T389 · 佛垂般涅槃略說教誡經 · `pT12p1112a1401`
-
+> Approved
 **Chinese (source)**
 我如良醫，知病說藥，服與不服，非醫咎也。
 《佛遺教經》T389
@@ -38,7 +38,7 @@ Sūtra of Bequeathed Teachings T389
 
 ## Sūtra on the Eight Realizations T779 · Generosity
 **Source:** Chinese Canon › 《八大人覺經》T779 · 佛說八大人覺經 · `pT17p0715b1801`
-
+> Approved
 **Chinese (source)**
 菩薩布施，等念冤親，不念舊惡，不憎惡人。
 《八大人覺經》T779
@@ -52,7 +52,7 @@ Sūtra on the Eight Realizations T779
 
 ## Diamond Sūtra T235 · Wisdom
 **Source:** Chinese Canon › 《金剛經》T235 · 金剛般若波羅蜜經 · `lgT08p0752a1701`
-
+> Approved
 **Chinese (source)**
 若以色見我，以音聲求我，是人行邪道，不能見如來。
 《金剛經》T235
@@ -66,7 +66,7 @@ Diamond Sūtra T235
 
 ## Lotus Sūtra T262 · Faith & Refuge
 **Source:** Chinese Canon › 《法華經》T262 · 16如來壽量品 · `lgT09p0043b1201`
-
+> Approved
 **Chinese (source)**
 汝等有智者，勿於此生疑，當斷令永盡，佛語實不虛。
 《法華經》T262
@@ -80,7 +80,7 @@ Lotus Sūtra T262
 
 ## Dharmapada T210 · Anger & Forbearance
 **Source:** Chinese Canon › 《法句經》T210 · 25忿怒品 · `lgT04p0568a0801`
-
+> Approved
 **Chinese (source)**
 忍辱勝恚，善勝不善，勝者能施，至誠勝欺。
 《法句經》T210
@@ -94,7 +94,7 @@ Dharmapada T210
 
 ## Dharmapada T210 · Friends & Company
 **Source:** Chinese Canon › 《法句經》T210 · 2教學品 · `lgT04p0559b2301`
-
+> Approved
 **Chinese (source)**
 學無朋類，不得善友，寧獨守善，不與愚偕。
 《法句經》T210
@@ -108,7 +108,7 @@ Dharmapada T210
 
 ## Dharmapada T210 · Karma
 **Source:** Chinese Canon › 《法句經》T210 · 17惡行品 · `lgT04p0564c2101`
-
+> Approved
 **Chinese (source)**
 擊人得擊、行怨得怨、罵人得罵、施怒得怒。
 《法句經》T210
@@ -122,7 +122,7 @@ Dharmapada T210
 
 ## Lotus Sūtra T262 · Skillful Means
 **Source:** Chinese Canon › 《法華經》T262 · 14安樂行品 · `lgT09p0039a2201`
-
+> Approved
 **Chinese (source)**
 我得佛道，以諸方便，為說此法，令住其中。
 《法華經》T262
