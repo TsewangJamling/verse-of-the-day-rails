@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
+                "file": "1-SOURCES/Text/Tibetan Source Text/bo-toh315.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Candidates"
+              "title": "bo-toh315"
             }
           }
         ]
@@ -210,6 +210,7 @@
   },
   "active": "77b374d9b61bfc28",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
     "3-TRANSFORMATIONS/Theravada/Week 51 (Dec 2026).md",
     "3-TRANSFORMATIONS/Theravada/Candidates.md",
     "3-TRANSFORMATIONS/Theravada/Units/Board.md",
@@ -224,7 +225,6 @@
     "3-TRANSFORMATIONS/Vajrayana/Week 50 (Dec 2026).md",
     "3-TRANSFORMATIONS/used.md",
     "3-TRANSFORMATIONS/Vajrayana/Week 49 (Dec 2026).md",
-    "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
     "4-SYSTEM/Skills/chinese-translation-style.md",
     "4-SYSTEM/Vajrayana-sources-to-add.md",
     "2026-12-05.md",
