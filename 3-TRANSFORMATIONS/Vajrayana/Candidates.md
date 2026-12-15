@@ -34,10 +34,10 @@ Prajñāpāramitā Sūryagarbha sūtra
 སྲོག་ཆགས་རྣམས་ལ་ཆོས་སྟོན་ཏོ།།
 
 **English** (own draft from the Tibetan)
-I bring beings across the river,
+I have crossed the river of beings’ existence,
 And in me there is no craving.
 Out of compassion for beings,
 I teach the Dharma to living creatures.
 Sūryagarbha sūtra
 
-_Check: Line 1 (ང་ནི་སེམས་ཅན་ཆུ་བོ་རྒལ) is elliptical; I read it as “I bring beings across”, to be checked._
+_Check: Line 1 (ང་ནི་སེམས་ཅན་ཆུ་བོ་རྒལ) is elliptical. 84000 reads “I have crossed the river of existence”; the sems can is kept here as “beings’ existence”. Please confirm._

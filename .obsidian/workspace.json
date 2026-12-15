@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Translations/en-toh229-84000.md",
-                "mode": "source",
+                "file": "3-TRANSFORMATIONS/Vajrayana/Week 51 (Dec 2026).md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "en-toh229-84000"
+              "title": "Week 51 (Dec 2026)"
             }
           }
         ],
@@ -225,6 +225,9 @@
   },
   "active": "4a0d9112aebdecc9",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Vajrayana/Week 49 (Dec 2026).md",
+    "3-TRANSFORMATIONS/Vajrayana/Week 50 (Dec 2026).md",
+    "1-SOURCES/Translations/en-toh229-84000.md",
     "3-TRANSFORMATIONS/Vajrayana/Sutra Short Names.md",
     "1-SOURCES/Text/Tibetan Source Text/bo-toh315.md",
     "3-TRANSFORMATIONS/Vajrayana/Week 51 (Dec 2026).md",
@@ -240,9 +243,7 @@
     "3-TRANSFORMATIONS/Mahayana/On Hold/Held.md",
     "3-TRANSFORMATIONS/Mahayana/Rejected/Rejected.md",
     "3-TRANSFORMATIONS/Mahayana/Week 49 (Dec 2026).md",
-    "3-TRANSFORMATIONS/Vajrayana/Week 50 (Dec 2026).md",
     "3-TRANSFORMATIONS/used.md",
-    "3-TRANSFORMATIONS/Vajrayana/Week 49 (Dec 2026).md",
     "4-SYSTEM/Skills/chinese-translation-style.md",
     "4-SYSTEM/Vajrayana-sources-to-add.md",
     "2026-12-05.md",
@@ -261,7 +262,6 @@
     "3-TRANSFORMATIONS/Vajrayana/Rejected",
     "3-TRANSFORMATIONS/Mahayana/Rejected",
     "3-TRANSFORMATIONS/Theravada/Rejected",
-    "gemini-scribe/Prompts/example-expert.md",
     "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json"
   ]
 }

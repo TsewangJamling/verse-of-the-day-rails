@@ -26,6 +26,7 @@ sources: [chat]
 ## Copyright
 - Use is non-commercial.
 - 84000 English is never shipped. Vajrayana English is our own, written from the Tibetan in the style of 84000, with 84000 as reference only.
+- Vajrayana: for every verse, check `1-SOURCES/Translations/en-toh<N>-84000.md` once before writing the English (context, meaning, notes, edition variants), take the day-heading English title from it, then write our own version from the Tibetan. Degé wins over 84000 where they differ; say so in chat. Added 15 Dec 2026.
 - Anything with even slight copyright doubt is avoided.
 
 ## Approval flow (all three traditions)
