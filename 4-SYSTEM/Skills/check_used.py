@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Used-verse check for all three traditions.
 Usage:  python3 -I check_used.py <vault>            report only
-        python3 -I check_used.py <vault> --update   also write every verse dated in a Week note into 3-TRANSFORMATIONS/Used Index.md
+        python3 -I check_used.py <vault> --update   also write every verse dated in a Week note into 3-TRANSFORMATIONS/<Tradition>/Used Index <Tradition>.md (one file per tradition)
 What it does:
  1. reads every Week note of Theravada, Mahayana, Vajrayana and lists each dated verse (week, day, date, reference, theme, opening);
  2. checks that the index holds all of them (with --update it rewrites the index);
@@ -50,24 +50,22 @@ for trad in ('Theravada', 'Mahayana', 'Vajrayana'):
                              key=opening(trad, body), show=readable(trad, body)))
     entries[trad] = rows
 bad = 0
-idx_path = T + 'Used Index.md'
-old = open(idx_path, encoding='utf-8').read() if os.path.exists(idx_path) else ''
-out = ['---', 'name: used-index', 'description: Every verse dated in a Week note, with an opening indicator, per tradition. Written by check_used.py --update; check candidates against it before proposing or counting approvals', '---', '',
-       '# Used verses index', '', 'Kept by `4-SYSTEM/Skills/check_used.py --update` after every Week note is built. The opening is only an indicator (Pali: first line; Chinese: first 10 characters; Tibetan: first line). Verses before 4 Dec 2026 are in `used.md`.', '']
+HEAD = ['---', 'name: used-index-%s', 'description: Every %s verse dated in a Week note, with an opening indicator. Written by check_used.py --update; check candidates against it before proposing or counting approvals', '---', '',
+        '# Used index: %s', '', 'Kept by `4-SYSTEM/Skills/check_used.py --update` after every Week note is built. The opening is only an indicator (Pali: first line; Chinese: first 10 characters; Tibetan: first line). Verses before 4 Dec 2026 are in `3-TRANSFORMATIONS/used.md`.', '',
+        '| Week | Day | Date | Reference | Theme | Opening |', '| --- | --- | --- | --- | --- | --- |']
+n = lambda s: re.sub(r'\s', '', s)
 for trad, rows in entries.items():
-    out += ['## ' + trad, '', '| Week | Day | Date | Reference | Theme | Opening |', '| --- | --- | --- | --- | --- | --- |']
+    out = [h.replace('%s', trad) for h in HEAD]
     seen = {}
     for r in rows:
         out.append('| %s | %s | %s | %s | %s | %s |' % (r['week'], r['day'], r['date'], r['ref'], r['theme'], r['show']))
         if r['key'] in seen: print('DUPLICATE in Week notes (%s): %s and %s' % (trad, seen[r['key']], r['week'] + ' day ' + r['day'])); bad = 1
         seen[r['key']] = r['week'] + ' day ' + r['day']
-    out.append('')
-text = '\n'.join(out)
-if UPD:
-    open(idx_path, 'w', encoding='utf-8').write(text); print('index written:', {k: len(v) for k, v in entries.items()})
-else:
-    n = lambda s: re.sub(r'\s', '', s)
-    if n(text) != n(old): print('INDEX OUT OF DATE: run with --update'); bad = 1
+    text = '\n'.join(out) + '\n'
+    p = '%s%s/Used Index %s.md' % (T, trad, trad)
+    old = open(p, encoding='utf-8').read() if os.path.exists(p) else ''
+    if UPD: open(p, 'w', encoding='utf-8').write(text); print('index written:', trad, len(rows))
+    elif n(text) != n(old): print('INDEX OUT OF DATE (%s): run with --update' % trad); bad = 1
 used_md = open(T + 'used.md', encoding='utf-8').read() if os.path.exists(T + 'used.md') else ''
 U = dict(Theravada=pali(used_md), Mahayana=cjk(used_md), Vajrayana=tib(used_md))
 for trad in entries:

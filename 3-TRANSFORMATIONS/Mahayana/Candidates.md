@@ -8,90 +8,6 @@ None yet.
 
 # To decide
 
-## Sūtra of Bequeathed Teachings T389 · Dhamma & Teachers
-**Source:** Chinese Canon › 《佛遺教經》T389 · 佛垂般涅槃略說教誡經 · `pT12p1112a1401`
-> Approved
-**Chinese (source)**
-我如良醫，知病說藥，服與不服，非醫咎也。
-《佛遺教經》T389
-
-**English** (own draft from the Chinese)
-I am like a good physician
-Who knows the illness and prescribes the medicine.
-Whether it is taken or not
-Is no fault of the physician.
-Sūtra of Bequeathed Teachings T389
-
-## Lotus Sūtra T262 · Faith & Refuge
-**Source:** Chinese Canon › 《法華經》T262 · 16如來壽量品 · `lgT09p0043b1201`
-> Approved
-**Chinese (source)**
-汝等有智者，勿於此生疑，當斷令永盡，佛語實不虛。
-《法華經》T262
-
-**English** (own draft from the Chinese)
-You who are wise,
-Do not doubt in this matter.
-Cut it off until it is gone for good:
-The Buddha's word is true and never false.
-Lotus Sūtra T262
-
-## Dharmapada T210 · Friends & Company
-**Source:** Chinese Canon › 《法句經》T210 · 2教學品 · `lgT04p0559b2301`
-> Approved
-**Chinese (source)**
-學無朋類，不得善友，寧獨守善，不與愚偕。
-《法句經》T210
-
-**English** (own draft from the Chinese)
-If you find no equal
-And no good friend,
-Better to walk alone in goodness
-Than to join the foolish.
-Dharmapada T210
-
-## Dharmapada T210 · Karma
-**Source:** Chinese Canon › 《法句經》T210 · 17惡行品 · `lgT04p0564c2101`
-> Approved
-**Chinese (source)**
-擊人得擊、行怨得怨、罵人得罵、施怒得怒。
-《法句經》T210
-
-**English** (own draft from the Chinese)
-Strike others and be struck,
-Do harm and receive harm,
-Revile others and be reviled,
-Give out anger and receive anger.
-Dharmapada T210
-
-## Lotus Sūtra T262 · Skillful Means
-**Source:** Chinese Canon › 《法華經》T262 · 14安樂行品 · `lgT09p0039a2201`
-> Approved
-**Chinese (source)**
-我得佛道，以諸方便，為說此法，令住其中。
-《法華經》T262
-
-**English** (own draft from the Chinese)
-Having attained the Buddha's way,
-I used skillful means
-To teach this Dharma
-And set them firmly within it.
-Lotus Sūtra T262
-
-## Sūtra of Bequeathed Teachings T389 · Conscience
-**Source:** Chinese Canon › 《佛遺教經》T389 · 佛垂般涅槃略說教誡經 · `pT12p1111a2701`
-> Approved
-**Chinese (source)**
-慚恥之服，於諸莊嚴最為第一，慚如鐵鉤，能制人非法。
-《佛遺教經》T389
-
-**English** (own draft from the Chinese)
-The robe of conscience
-Is the finest of all adornments;
-Conscience is like an iron hook
-That holds people back from wrongdoing.
-Sūtra of Bequeathed Teachings T389
-
 ## Sūtra of Bequeathed Teachings T389 · Moderation
 **Source:** Chinese Canon › 《佛遺教經》T389 · 佛垂般涅槃略說教誡經 · `pT12p1111a2201`
 > Approved
@@ -105,20 +21,6 @@ Whether it is good or bad, let no craving rise or fall,
 But take only what sustains the body
 And ends hunger and thirst.
 Sūtra of Bequeathed Teachings T389
-
-## Dharmapada T210 · Honesty
-**Source:** Chinese Canon › 《法句經》T210 · 2教學品 · `lgT04p0559c1001`
-> Approved
-**Chinese (source)**
-能行說之可，不能勿空語，虛偽無誠信，智者所屏棄。
-《法句經》T210
-
-**English** (own draft from the Chinese)
-Speak of what you are able to do;
-What you cannot do, never promise in empty words.
-The deceitful, who keep no faith,
-Are cast aside by the wise.
-Dharmapada T210
 
 ## Dharmapada T210 · Meditation
 **Source:** Chinese Canon › 《法句經》T210 · 5戒慎品 · `lgT04p0560c2201`
@@ -189,3 +91,57 @@ Like a burning house,
 Filled with every kind of suffering,
 Truly terrifying.
 Lotus Sūtra T262
+
+## Dharmapada T210 · Diligence
+**Source:** Chinese Canon › 《法句經》T210 · 2教學品 · `lgT04p0559c1001`
+
+**Chinese (source)**
+若人壽百歲，邪學志不善，不如生一日，精進受正法。
+《法句經》T210
+
+**English** (own draft from the Chinese)
+Though one live a hundred years
+With wrong learning and an unwholesome aim,
+Better to live a single day
+Striving to receive the true Dharma.
+Dharmapada T210
+
+## Dharmapada T210 · Equanimity
+**Source:** Chinese Canon › 《法句經》T210 · 15羅漢品 · `lgT04p0564b0101`
+
+**Chinese (source)**
+不怒如地、不動如山，真人無垢，生死世絕。
+《法句經》T210
+
+**English** (own draft from the Chinese)
+Unangered like the earth, unmoved like a mountain,
+The true person is free of stain,
+And the cycle of birth and death is cut off.
+Dharmapada T210
+
+## Dharmapada T210 · Self-mastery
+**Source:** Chinese Canon › 《法句經》T210 · 25忿怒品 · `lgT04p0568a0801`
+
+**Chinese (source)**
+恚能自制，如止奔車，是為善御，棄冥入明。
+《法句經》T210
+
+**English** (own draft from the Chinese)
+One who can restrain anger, like stopping a runaway cart,
+Is a good charioteer:
+They leave the dark and enter the light.
+Dharmapada T210
+
+## Dharmapada T210 · Good Teachers
+**Source:** Chinese Canon › 《法句經》T210 · 34沙門品 · `lgT04p0572a0601`
+
+**Chinese (source)**
+生當行淨，求善師友，智者成人，度苦致喜。
+《法句經》T210
+
+**English** (own draft from the Chinese)
+In life, practice purity,
+Seek good teachers and friends.
+The wise grow into maturity,
+Cross over suffering and gain joy.
+Dharmapada T210
