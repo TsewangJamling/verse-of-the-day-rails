@@ -64,14 +64,14 @@ Master list with full colophon titles and full Sanskrit: `3-TRANSFORMATIONS/Vajr
 | 56 | བྱང་ཆུབ་སེམས་དཔའི་སྡེ་སྣོད་ཀྱི་མདོ། | Bodhisattvapiṭaka sūtra | 《菩薩藏經》 |
 | 127 | ཏིང་ངེ་འཛིན་རྒྱལ་པོའི་མདོ། | Samādhirāja sūtra | 《月燈三昧經》 |
 | 207 | གླང་པོའི་རྩལ་གྱི་མདོ། | Hastikakṣya sūtra | 《象腋經》 |
-| 160 | ཚངས་པས་ཞུས་པའི་མདོ། | Brahmaviśeṣacintiparipṛcchā sūtra (not Brahmaparipṛcchā, another sūtra) | 《思益梵天所問經》 |
+| 160 | ཚངས་པ་ཁྱད་པར་སེམས་ཀྱིས་ཞུས་པའི་མདོ། | Brahmaviśeṣacintiparipṛcchā sūtra (not Brahmaparipṛcchā, another sūtra) | 《思益梵天所問經》 |
 | 198 | བྱམས་པ་འཇུག་པའི་མདོ། | Maitreyaprasthāna sūtra | to confirm |
 | 189 | ཚངས་པའི་དཔལ་ལུང་བསྟན་པའི་མདོ། | Brahmaśrīvyākaraṇa sūtra | to confirm |
 | 124 | དཀོན་མཆོག་འབྱུང་གནས་ཀྱི་མདོ། | Ratnākara sūtra | to confirm |
 | 101 | དགེ་བའི་རྩ་བ་ཡོངས་སུ་འཛིན་པའི་མདོ། | Kuśalamūlasaṃparigraha sūtra | to confirm |
 | 129 | ཞི་བ་རྣམ་པར་ངེས་པའི་ཏིང་ངེ་འཛིན་གྱི་མདོ། | Praśāntaviniścaya-samādhi sūtra | 《寂照神變三摩地經》 (Xuanzang) |
 | 84 | བུ་མོ་རྣམ་དག་དད་པས་ཞུས་པའི་མདོ། | Vimalaśraddhāparipṛcchā sūtra | 《淨信童女所問經》 (flagged, own wording) |
-| 158 | ཚངས་པས་ཞུས་པའི་མདོ། | Brahmaparipṛcchā sūtra (same short Tibetan name as Toh 160, a different sūtra) | 《梵天所問經》 (flagged, own wording) |
+| 158 | ཚངས་པས་ཞུས་པའི་མདོ། | Brahmaparipṛcchā sūtra (not Brahmaviśeṣacintiparipṛcchā, Toh 160) | 《梵天所問經》 (flagged, own wording) |
 | 163 | རིན་ཆེན་དྲ་བ་ཅན་གྱིས་ཞུས་པའི་མདོ། | Ratnajāliparipṛcchā sūtra | 《寶網經》 (flagged, to confirm) |
 | 165 | བདེ་བྱེད་ཀྱིས་ཞུས་པའི་མདོ། | Kṣemaṅkaraparipṛcchā sūtra | 《安樂作所問經》 (flagged, own wording) |
 | 229 | དེ་བཞིན་གཤེགས་པ་བགྲོ་བའི་མདོ། | Tathāgatasaṃgīti sūtra | 《如來集會經》 (flagged, own wording) |

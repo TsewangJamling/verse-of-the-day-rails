@@ -55,7 +55,7 @@ Pitṛmātṛ sūtra
 они и люди, и боги.
 Питри-матри сутра
 
-## Day 2 · Thu 17 Dec · Toh 158 The Questions of Brahmā · Mindfulness of the Body
+## Day 2 · Thu 17 Dec · Toh 158 Brahmā’s Question · Mindfulness of the Body
 Published on 17/12/2026
 **Source:** Tibetan Kangyur (Degé) › Toh 158 · folio `p19` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་ཚངས་པས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
@@ -108,7 +108,7 @@ Brahmaparipṛcchā sūtra
 достигается безупречное состояние покоя.
 Брахмапарипричха сутра
 
-## Day 3 · Fri 18 Dec · Toh 345 The Account of the Sow · Refuge
+## Day 3 · Fri 18 Dec · Toh 345 The Exemplary Tale About a Sow · Refuge
 Published on 18/12/2026
 **Source:** Tibetan Kangyur (Degé) › Toh 345 · folio `p583` · spoken by the Buddha
 **Tibetan title:** ཕག་མོའི་རྟོགས་པ་བརྗོད་པ་ཞེས་བྱ་བའི་མདོ།
@@ -267,7 +267,7 @@ Ratnajāliparipṛcchā sūtra
 достоин приношений.
 Ратнаджали-парипричха сутра
 
-## Day 6 · Mon 21 Dec · Toh 229 The Tathāgata's Council · Learning & Respect
+## Day 6 · Mon 21 Dec · Toh 229 Discussions of Thus-Gone Ones · Learning & Respect
 Published on 21/12/2026
 **Source:** Tibetan Kangyur (Degé) › Toh 229 · folio `p483` · spoken by the Buddha
 **Tibetan title:** དེ་བཞིན་གཤེགས་པ་བགྲོ་བ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
@@ -320,7 +320,7 @@ Tathāgatasaṃgīti sūtra
 так возрастает мудрость.
 Татхагата-сангити сутра
 
-## Day 7 · Tue 22 Dec · Toh 165 The Questions of Kṣemaṅkara · Forbearance
+## Day 7 · Tue 22 Dec · Toh 165 The Question of Kṣemaṅkara · Forbearance
 Published on 22/12/2026
 **Source:** Tibetan Kangyur (Degé) › Toh 165 · folio `p337` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་བདེ་བྱེད་ཀྱིས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
