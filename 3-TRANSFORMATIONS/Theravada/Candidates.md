@@ -8,129 +8,129 @@ None yet.
 
 # To decide
 
-## Candidate · Saṁyutta Nikāya 7.8:5 · Wisdom
-⚠ speaker unclear: check the Buddha is speaking. Lead-in: kuhanāparivārito.
-**Source:** Pali Canon › Saṁyutta Nikāya 7.8:5 · [sn7.8](https://suttacentral.net/sn7.8) · Aggikasutta (Saṁyutta Nikāya 7.8)
-> Approved
+## Candidate · Majjhima Nikāya 49:27 · Contentment & Letting go
+⚠ speaker unclear: check the Buddha is speaking. Lead-in: Antarahito imaṁ gāthaṁ abhāsiṁ:
+**Source:** Pali Canon › Majjhima Nikāya 49:27 · [mn49](https://suttacentral.net/mn49) · Brahmanimantanikasutta (Majjhima Nikāya 49)
+
 **Pali**
-Pubbenivāsaṁ yo vedī,
-saggāpāyañca passati;
-Atho jātikkhayaṁ patto,
-abhiññāvosito muni.
-Saṁyutta Nikāya 7.8:5
+‘Bhavevāhaṁ bhayaṁ disvā,
+bhavañca vibhavesinaṁ;
+Bhavaṁ nābhivadiṁ kiñci,
+nandiñca na upādiyin’ti.
+Majjhima Nikāya 49:27
 
 **English** (Bhikkhu Sujato, CC0)
-One who knows their past lives,
-Sees heaven and places of loss,
-And has attained the ending of rebirth,
-Is a sage of perfect insight.
-Saṁyutta Nikāya 7.8:5
+‘Seeing the danger in existence—
+That life in any existence will cease to be—
+I didn’t affirm any kind of existence,
+And didn’t grasp at relishing.’
+Majjhima Nikāya 49:27
 
-## Candidate · Majjhima Nikāya 92:17 · Dhamma & Teachers
-⚠ speaker unclear: check the Buddha is speaking. Lead-in: rajjaṁ kārehi gotama”.
-**Source:** Pali Canon › Majjhima Nikāya 92:17 · [mn92](https://suttacentral.net/mn92) · Selasutta (Majjhima Nikāya 92)
-> Approved
+## Candidate · Sutta Nipāta 1.7:30 · Karma
+⚠ speaker unclear: check the Buddha is speaking. Lead-in: Duggatyā garahāya vā.
+**Source:** Pali Canon › Sutta Nipāta 1.7:30 · [snp1.7](https://suttacentral.net/snp1.7) · Vasalasutta (Sutta Nipāta 1.7)
+
 **Pali**
-“Rājāhamasmi selāti,
-dhammarājā anuttaro;
-Dhammena cakkaṁ vattemi,
-cakkaṁ appaṭivattiyaṁ”.
-Majjhima Nikāya 92:17
+Na jaccā vasalo hoti,
+Na jaccā hoti brāhmaṇo;
+Kammunā vasalo hoti,
+Kammunā hoti brāhmaṇo”ti.
+Sutta Nipāta 1.7:30
 
 **English** (Bhikkhu Sujato, CC0)
-I am a king, Sela,
-The supreme king of the teaching.
-By the teaching I roll forth the wheel
-Which cannot be rolled back.
-Majjhima Nikāya 92:17
+You’re not a lowlife by birth,
+Nor by birth are you a brahmin.
+You’re a lowlife by your deeds,
+By deeds you’re a brahmin.
+Sutta Nipāta 1.7:30
 
-## Candidate · Dhammapada 186 · Craving
-**Source:** Pali Canon › Dhammapada 186 · 14. Buddhavagga
-> Approved
+## Candidate · Itivuttaka 91:3 · Virtue & Conduct
+**Source:** Pali Canon › Itivuttaka 91:3 · [iti91](https://suttacentral.net/iti91) · Jīvikasutta (Itivuttaka 91)
+
 **Pali**
-Na kahāpaṇavassena,
-titti kāmesu vijjati;
-Appassādā dukhā kāmā,
-iti viññāya paṇḍito.
-Dhammapada 186
+“Gihibhogā parihīno,
+Sāmaññatthañca dubbhago;
+Paridhaṁsamāno pakireti,
+Chavālātaṁva nassati.
+Itivuttaka 91:3
 
 **English** (Bhikkhu Sujato, CC0)
-Even if it were raining money,
-You’d not be sated in sensual pleasures.
-An astute person understands that sensual pleasures
-Offer little gratification and much suffering.
-Dhammapada 186
+They’ve left behind the pleasures of the lay life,
+And miss out on the goal of the ascetic life.
+Ruining it, they throw it away,
+And perish like a funeral firebrand.
+Itivuttaka 91:3
 
-## Candidate · Itivuttaka 96:5 · Purity
-**Source:** Pali Canon › Itivuttaka 96:5 · [iti96](https://suttacentral.net/iti96) · Kāmayogasutta (Itivuttaka 96)
-> Approved
+## Candidate · Udāna 1.1:4 · Wisdom
+**Source:** Pali Canon › Udāna 1.1:4 · [ud1.1](https://suttacentral.net/ud1.1) · Paṭhamabodhisutta (Udāna 1.1)
+
 **Pali**
-Ye ca kho chinnasaṁsayā,
-khīṇamānapunabbhavā;
-Te ve pāraṅgatā loke,
-ye pattā āsavakkhayan”ti.
-Itivuttaka 96:5
+“Yadā have pātubhavanti dhammā,
+Ātāpino jhāyato brāhmaṇassa;
+Athassa kaṅkhā vapayanti sabbā,
+Yato pajānāti sahetudhamman”ti.
+Udāna 1.1:4
 
 **English** (Bhikkhu Sujato, CC0)
-Those who have cut off doubt,
-And ended conceit and future lives,
-They’re the ones in this world who’ve truly crossed over,
-Having reached the ending of defilements.
-Itivuttaka 96:5
+When things become clear
+To the keen, meditating brahmin,
+His doubts are dispelled,
+Since he understands each thing and its cause.
+Udāna 1.1:4
 
-## Candidate · Aṅguttara Nikāya 4.34:7 · Generosity
-⚠ speaker unclear: check the Buddha is speaking. Lead-in: puññakkhette anuttare.
-**Source:** Pali Canon › Aṅguttara Nikāya 4.34:7 · [an4.34](https://suttacentral.net/an4.34) · Aggappasādasutta (Aṅguttara Nikāya 4.34)
-> Approved
+## Candidate · Saṁyutta Nikāya 21.4:5 · Path to Freedom
+⚠ speaker likely: check the Buddha is speaking. Lead-in: Idaṁ vatvāna sugato athāparaṁ etadavoca satthā:
+**Source:** Pali Canon › Saṁyutta Nikāya 21.4:5 · [sn21.4](https://suttacentral.net/sn21.4) · Navasutta (Saṁyutta Nikāya 21.4)
+
 **Pali**
-Aggasmiṁ dānaṁ dadataṁ,
-aggaṁ puññaṁ pavaḍḍhati;
-Aggaṁ āyu ca vaṇṇo ca,
-yaso kitti sukhaṁ balaṁ.
-Aṅguttara Nikāya 4.34:7
+“Nayidaṁ sithilamārabbha,
+nayidaṁ appena thāmasā;
+Nibbānaṁ adhigantabbaṁ,
+sabbadukkhappamocanaṁ.
+Saṁyutta Nikāya 21.4:5
 
 **English** (Bhikkhu Sujato, CC0)
-Giving gifts to the best,
-The best of merit grows:
-The best lifespan, beauty,
-Fame, reputation, happiness, and strength.
-Aṅguttara Nikāya 4.34:7
+Not by being slack,
+Or with little strength
+May this be realized—extinguishment,
+The release from all suffering.
+Saṁyutta Nikāya 21.4:5
 
-## Candidate · Saṁyutta Nikāya 3.11:9 · Self-mastery
-⚠ speaker likely: check the Buddha is speaking. Lead-in: Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imā gāthāyo abhāsi:
-**Source:** Pali Canon › Saṁyutta Nikāya 3.11:9 · [sn3.11](https://suttacentral.net/sn3.11) · Sattajaṭilasutta (Saṁyutta Nikāya 3.11)
-> Approved
+## Candidate · Dhammapada 75 · Dhamma & Teachers
+**Source:** Pali Canon › Dhammapada 75 · 5. Bālavagga
+
 **Pali**
-“Na vaṇṇarūpena naro sujāno,
-Na vissase ittaradassanena;
-Susaññatānañhi viyañjanena,
-Asaññatā lokamimaṁ caranti.
-Saṁyutta Nikāya 3.11:9
+Aññā hi lābhūpanisā,
+aññā nibbānagāminī;
+Evametaṁ abhiññāya,
+bhikkhu buddhassa sāvako;
+Sakkāraṁ nābhinandeyya,
+vivekamanubrūhaye.
+Dhammapada 75
 
 **English** (Bhikkhu Sujato, CC0)
-It’s not easy to know a man by his appearance.
-You shouldn’t trust them at first sight.
-For undisciplined men live in this world
-Disguised as the disciplined.
-Saṁyutta Nikāya 3.11:9
+For the means to profit and the path to quenching
+Are two quite different things.
+A mendicant disciple of the Buddha,
+Understanding what this really means,
+Would never delight in honors,
+But rather would foster seclusion.
+Dhammapada 75
 
-## Candidate · Dhammapada 396 · True Worth
-**Source:** Pali Canon › Dhammapada 396 · 26. Brāhmaṇavagga
-> Approved
+## Candidate · Sutta Nipāta 5.14:7 · Meditation
+⚠ speaker unclear: check the Buddha is speaking. Lead-in: taṁ suṇoma vaco tava”.
+**Source:** Pali Canon › Sutta Nipāta 5.14:7 · [snp5.14](https://suttacentral.net/snp5.14) · Udayamāṇavapucchā (Sutta Nipāta 5.14)
+
 **Pali**
-Na cāhaṁ brāhmaṇaṁ brūmi,
-yonijaṁ mattisambhavaṁ;
-Bhovādi nāma so hoti,
-sace hoti sakiñcano;
-Akiñcanaṁ anādānaṁ,
-tamahaṁ brūmi brāhmaṇaṁ.
-Dhammapada 396
+“Ajjhattañca bahiddhā ca,
+Vedanaṁ nābhinandato;
+Evaṁ satassa carato,
+Viññāṇaṁ uparujjhatī”ti.
+Sutta Nipāta 5.14:7
 
 **English** (Bhikkhu Sujato, CC0)
-I don’t call someone a brahmin
-After the mother’s womb they’re born from.
-If they still have attachments,
-They’re just someone who says worthy.
-Having nothing, taking nothing:
-That’s who I declare a brahmin.
-Dhammapada 396
+Not taking pleasure in feeling
+Internally and externally—
+For one living mindfully,
+That’s how consciousness ceases.
+Sutta Nipāta 5.14:7
