@@ -1,0 +1,83 @@
+#!/usr/bin/env python3
+"""Used-verse check for all three traditions.
+Usage:  python3 -I check_used.py <vault>            report only
+        python3 -I check_used.py <vault> --update   also write every verse dated in a Week note into 3-TRANSFORMATIONS/Used Index.md
+What it does:
+ 1. reads every Week note of Theravada, Mahayana, Vajrayana and lists each dated verse (week, day, date, reference, theme, opening);
+ 2. checks that the index holds all of them (with --update it rewrites the index);
+ 3. checks every block in each tradition's Candidates.md against the index, the Week notes and 3-TRANSFORMATIONS/used.md
+    and prints ALREADY USED for any match (compared by the opening of the source text, never by theme).
+The opening is: Pali = first 24 letters of the first line (diacritics and case ignored); Chinese = first 10 characters;
+Tibetan = first 20 Tibetan letters. Exit code 1 if anything is wrong."""
+import re, sys, glob, os, unicodedata
+V = sys.argv[1]; UPD = '--update' in sys.argv
+T = V + '/3-TRANSFORMATIONS/'
+def pali(s):
+    s = unicodedata.normalize('NFD', s.lower()); s = ''.join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r'[^a-z]', '', s)
+cjk = lambda s: re.sub(r'[^㐀-鿿]', '', s)
+tib = lambda s: re.sub(r'[^ཀ-ྼ]', '', s)
+def opening(trad, body):
+    if trad == 'Theravada':
+        m = re.search(r'\*\*Pali\*\*\n(.+)\n', body); return pali(m.group(1))[:24] if m else None
+    if trad == 'Mahayana':
+        m = re.search(r'\*\*Chinese \(source\)\*\*\n(.+)\n', body); return cjk(m.group(1))[:10] if m else None
+    L = body.split('\n')
+    for i, l in enumerate(L):
+        if l.startswith('**Tibetan title'):
+            for x in L[i+1:]:
+                if x.startswith('>') or not x.strip(): continue
+                return tib(x)[:20]
+    return None
+def readable(trad, body):
+    if trad == 'Theravada': m = re.search(r'\*\*Pali\*\*\n(.+)\n', body); return m.group(1).strip().rstrip(',;.') if m else ''
+    if trad == 'Mahayana': m = re.search(r'\*\*Chinese \(source\)\*\*\n(.+)\n', body); return cjk(m.group(1))[:10] + '…' if m else ''
+    k = opening(trad, body) or ''
+    for l in body.split('\n'):
+        if tib(l)[:20] == k and k: return re.sub(r'[།\s]+$', '', l)
+    return k
+entries = {}
+for trad in ('Theravada', 'Mahayana', 'Vajrayana'):
+    rows = []
+    for f in sorted(glob.glob(T + trad + '/Week *.md')):
+        wk = os.path.basename(f)[:-3]; t = open(f, encoding='utf-8').read()
+        for m in re.finditer(r'^## Day (\d+) · ([^\n]+)\n(.*?)(?=^## Day |\Z)', t, re.M | re.S):
+            head = m.group(2); body = m.group(3); parts = head.split(' · ')
+            d = re.search(r'Published on (\S+)', body)
+            if trad == 'Theravada': ref, theme = parts[0], parts[-1]
+            else: ref, theme = ' · '.join(parts[1:-1]), parts[-1]
+            rows.append(dict(week=wk, day=m.group(1), date=d.group(1) if d else '', ref=ref, theme=theme,
+                             key=opening(trad, body), show=readable(trad, body)))
+    entries[trad] = rows
+bad = 0
+idx_path = T + 'Used Index.md'
+old = open(idx_path, encoding='utf-8').read() if os.path.exists(idx_path) else ''
+out = ['---', 'name: used-index', 'description: Every verse dated in a Week note, with an opening indicator, per tradition. Written by check_used.py --update; check candidates against it before proposing or counting approvals', '---', '',
+       '# Used verses index', '', 'Kept by `4-SYSTEM/Skills/check_used.py --update` after every Week note is built. The opening is only an indicator (Pali: first line; Chinese: first 10 characters; Tibetan: first line). Verses before 4 Dec 2026 are in `used.md`.', '']
+for trad, rows in entries.items():
+    out += ['## ' + trad, '', '| Week | Day | Date | Reference | Theme | Opening |', '| --- | --- | --- | --- | --- | --- |']
+    seen = {}
+    for r in rows:
+        out.append('| %s | %s | %s | %s | %s | %s |' % (r['week'], r['day'], r['date'], r['ref'], r['theme'], r['show']))
+        if r['key'] in seen: print('DUPLICATE in Week notes (%s): %s and %s' % (trad, seen[r['key']], r['week'] + ' day ' + r['day'])); bad = 1
+        seen[r['key']] = r['week'] + ' day ' + r['day']
+    out.append('')
+text = '\n'.join(out)
+if UPD:
+    open(idx_path, 'w', encoding='utf-8').write(text); print('index written:', {k: len(v) for k, v in entries.items()})
+else:
+    n = lambda s: re.sub(r'\s', '', s)
+    if n(text) != n(old): print('INDEX OUT OF DATE: run with --update'); bad = 1
+used_md = open(T + 'used.md', encoding='utf-8').read() if os.path.exists(T + 'used.md') else ''
+U = dict(Theravada=pali(used_md), Mahayana=cjk(used_md), Vajrayana=tib(used_md))
+for trad in entries:
+    keys = {r['key']: r['week'] + ' day ' + r['day'] for r in entries[trad]}
+    p = T + trad + '/Candidates.md'
+    if not os.path.exists(p): continue
+    for b in re.split(r'\n(?=## )', open(p, encoding='utf-8').read())[1:]:
+        k = opening(trad, b); h = b.split('\n')[0][:70]
+        if not k: print('NO OPENING FOUND:', trad, h); bad = 1; continue
+        if k in keys: print('ALREADY USED (%s): %s  -> %s' % (trad, h, keys[k])); bad = 1
+        elif k in U[trad]: print('ALREADY USED (%s): %s  -> used.md' % (trad, h)); bad = 1
+print('checked; problems found' if bad else 'checked; no problems')
+sys.exit(bad)
