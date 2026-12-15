@@ -51,6 +51,7 @@ Weeks are named `Week <number> (<Mon> <YYYY>)`: Week 49 (Dec 2026) = 4 to 8 Dec 
 
 ## Used, rejected and held verses (same in all three traditions)
 - **Used:** once a verse is dated in a Week note it is removed from `Candidates.md`. A used verse never stays in the list.
+- **Check before counting approvals (15 Dec 2026):** before saying how many approved verses are ready, compare the Chinese source line of each approved block with every Week note. A verse already dated there is removed from `Candidates.md` and not counted. Do the same check when proposing new candidates.
 - **Rejected:** if Tenzin is unhappy with a verse, even after approving it or after it has a date, he types `> Rejected` under it (in Candidates or in the Week note). It moves to `3-TRANSFORMATIONS/Mahayana/Rejected/Rejected.md` and is never proposed again. A dated verse's day is freed and refilled from Approved at the next update; with nothing approved, the day stays open until a new verse is approved.
 - **On hold:** `> On hold` sends the verse back to the main pool. It is recorded in `3-TRANSFORMATIONS/Mahayana/On Hold/Held.md` with its text and a line `Held on YYYY-MM-DD`. It is not proposed again for 60 days; after that it can come back as a candidate. `> Release` under it in Held.md brings it back sooner.
 - On update Claude moves each marked block by hand into those files (adding the `Held on` date) and the scanner (`scan_zh.py`) leaves out Week-note verses, rejected verses and holds younger than 60 days.
