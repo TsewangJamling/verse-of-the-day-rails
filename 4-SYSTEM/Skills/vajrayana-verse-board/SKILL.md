@@ -70,6 +70,13 @@ Master list with full colophon titles and full Sanskrit: `3-TRANSFORMATIONS/Vajr
 | 124 | དཀོན་མཆོག་འབྱུང་གནས་ཀྱི་མདོ། | Ratnākara sūtra | to confirm |
 | 101 | དགེ་བའི་རྩ་བ་ཡོངས་སུ་འཛིན་པའི་མདོ། | Kuśalamūlasaṃparigraha sūtra | to confirm |
 | 129 | ཞི་བ་རྣམ་པར་ངེས་པའི་ཏིང་ངེ་འཛིན་གྱི་མདོ། | Praśāntaviniścaya-samādhi sūtra | 《寂照神變三摩地經》 (Xuanzang) |
+| 84 | བུ་མོ་རྣམ་དག་དད་པས་ཞུས་པའི་མདོ། | Vimalaśraddhāparipṛcchā sūtra | 《淨信童女所問經》 (flagged, own wording) |
+| 158 | ཚངས་པས་ཞུས་པའི་མདོ། | Brahmaparipṛcchā sūtra (same short Tibetan name as Toh 160, a different sūtra) | 《梵天所問經》 (flagged, own wording) |
+| 163 | རིན་ཆེན་དྲ་བ་ཅན་གྱིས་ཞུས་པའི་མདོ། | Ratnajāliparipṛcchā sūtra | 《寶網經》 (flagged, to confirm) |
+| 165 | བདེ་བྱེད་ཀྱིས་ཞུས་པའི་མདོ། | Kṣemaṅkaraparipṛcchā sūtra | 《安樂作所問經》 (flagged, own wording) |
+| 229 | དེ་བཞིན་གཤེགས་པ་བགྲོ་བའི་མདོ། | Tathāgatasaṃgīti sūtra | 《如來集會經》 (flagged, own wording) |
+| 315 | ཕ་མའི་མདོ། | Pitṛmātṛ sūtra | 《父母經》 (flagged, own wording) |
+| 345 | ཕག་མོའི་རྟོགས་པ་བརྗོད་པའི་མདོ། | Sūkarikāvadāna sūtra | 《母豬譬喻經》 (flagged, own wording) |
 
 ## Translation rules (from Udanavarga-rails, `tibetan-verse-translation`)
 1. English: our own, written from the Tibetan, in the elevated style of a published verse translation, one line per Tibetan line, faithful, no added ideas. 84000 only as a reference; never copied or pasted.
