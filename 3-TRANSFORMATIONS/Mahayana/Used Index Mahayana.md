@@ -28,3 +28,10 @@ Kept by `4-SYSTEM/Skills/check_used.py --update` after every Week note is built.
 | Week 51 (Dec 2026) | 5 | 20/12/2026 | 佛遺教經 Sūtra of Bequeathed Teachings T389 | Conscience | 慚恥之服於諸莊嚴最為… |
 | Week 51 (Dec 2026) | 6 | 21/12/2026 | 妙法蓮華經 Lotus Sūtra T262 | Skillful Means | 我得佛道以諸方便為說… |
 | Week 51 (Dec 2026) | 7 | 22/12/2026 | 法句經 Dharmapada T210 | Honesty | 能行說之可不能勿空語… |
+| Week 52 (Dec 2026) | 1 | 23/12/2026 | 法句經 Dharmapada T210 | Learning | 學當先求解觀察別是非… |
+| Week 52 (Dec 2026) | 2 | 24/12/2026 | 妙法蓮華經 Lotus Sūtra T262 | Compassion | 我為法王於法自在安隱… |
+| Week 52 (Dec 2026) | 3 | 25/12/2026 | 法句經 Dharmapada T210 | Heedfulness | 放逸如自禁能却之為賢… |
+| Week 52 (Dec 2026) | 4 | 26/12/2026 | 佛遺教經 Sūtra of Bequeathed Teachings T389 | Moderation | 汝等比丘受諸飲食當如… |
+| Week 52 (Dec 2026) | 5 | 27/12/2026 | 法句經 Dharmapada T210 | Meditation | 以戒降心守意正定內學… |
+| Week 52 (Dec 2026) | 6 | 28/12/2026 | 妙法蓮華經 Lotus Sūtra T262 | The World | 三界無安猶如火宅眾苦… |
+| Week 52 (Dec 2026) | 7 | 29/12/2026 | 法句經 Dharmapada T210 | Equanimity | 不怒如地不動如山真人… |

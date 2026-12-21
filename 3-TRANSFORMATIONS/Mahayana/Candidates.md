@@ -8,90 +8,6 @@ None yet.
 
 # To decide
 
-## Sūtra of Bequeathed Teachings T389 · Moderation
-**Source:** Chinese Canon › 《佛遺教經》T389 · 佛垂般涅槃略說教誡經 · `pT12p1111a2201`
-> Approved
-**Chinese (source)**
-汝等比丘，受諸飲食當如服藥，於好於惡勿生增減，趣得支身以除飢渴。
-《佛遺教經》T389
-
-**English** (own draft from the Chinese)
-Monks, take your food as you would take medicine;
-Whether it is good or bad, let no craving rise or fall,
-But take only what sustains the body
-And ends hunger and thirst.
-Sūtra of Bequeathed Teachings T389
-
-## Dharmapada T210 · Meditation
-**Source:** Chinese Canon › 《法句經》T210 · 5戒慎品 · `lgT04p0560c2201`
-> Approved
-**Chinese (source)**
-以戒降心，守意正定，內學正觀，無忘正智。
-《法句經》T210
-
-**English** (own draft from the Chinese)
-Tame the mind with discipline,
-Guard the thought in right concentration,
-Train inwardly in right seeing,
-And never lose right wisdom.
-Dharmapada T210
-
-## Dharmapada T210 · Heedfulness
-**Source:** Chinese Canon › 《法句經》T210 · 10放逸品 · `lgT04p0562b2101`
-> Approved
-**Chinese (source)**
-放逸如自禁，能却之為賢，已昇智慧閣，去危為即安。
-《法句經》T210
-
-**English** (own draft from the Chinese)
-One who restrains their own heedlessness
-And turns it back is wise.
-Having climbed the tower of wisdom,
-They leave danger behind and are at once at ease.
-Dharmapada T210
-
-## Dharmapada T210 · Learning
-**Source:** Chinese Canon › 《法句經》T210 · 2教學品 · `lgT04p0559c1001`
-> Approved
-**Chinese (source)**
-學當先求解，觀察別是非，受諦應誨彼，慧然不復惑。
-《法句經》T210
-
-**English** (own draft from the Chinese)
-In study, first seek understanding;
-Examine, and tell right from wrong.
-Having received the truth, teach it to others,
-And wisdom will end confusion.
-Dharmapada T210
-
-## Lotus Sūtra T262 · Compassion
-**Source:** Chinese Canon › 《法華經》T262 · 3譬喻品 · `lgT09p0013c1901`
-> Approved
-**Chinese (source)**
-我為法王，於法自在，安隱眾生，故現於世。
-《法華經》T262
-
-**English** (own draft from the Chinese)
-I am the king of the Dharma,
-Sovereign over the Dharma.
-For the peace and safety of beings
-I appear in the world.
-Lotus Sūtra T262
-
-## Lotus Sūtra T262 · The World
-**Source:** Chinese Canon › 《法華經》T262 · 3譬喻品 · `lgT09p0013c1901`
-> Approved
-**Chinese (source)**
-三界無安，猶如火宅，眾苦充滿，甚可怖畏。
-《法華經》T262
-
-**English** (own draft from the Chinese)
-The three realms are without safety,
-Like a burning house,
-Filled with every kind of suffering,
-Truly terrifying.
-Lotus Sūtra T262
-
 ## Dharmapada T210 · Diligence
 **Source:** Chinese Canon › 《法句經》T210 · 2教學品 · `lgT04p0559c1001`
 > Approved
@@ -106,18 +22,6 @@ Better to live a single day
 Striving to receive the true Dharma.
 Dharmapada T210
 
-## Dharmapada T210 · Equanimity
-**Source:** Chinese Canon › 《法句經》T210 · 15羅漢品 · `lgT04p0564b0101`
-> Approved
-**Chinese (source)**
-不怒如地、不動如山，真人無垢，生死世絕。
-《法句經》T210
-
-**English** (own draft from the Chinese)
-Unangered like the earth, unmoved like a mountain,
-The true person is free of stain,
-And the cycle of birth and death is cut off.
-Dharmapada T210
 
 ## Dharmapada T210 · Self-mastery
 **Source:** Chinese Canon › 《法句經》T210 · 25忿怒品 · `lgT04p0568a0801`
@@ -132,6 +36,7 @@ Is a good charioteer:
 They leave the dark and enter the light.
 Dharmapada T210
 
+
 ## Dharmapada T210 · Good Teachers
 **Source:** Chinese Canon › 《法句經》T210 · 34沙門品 · `lgT04p0572a0601`
 > Approved
@@ -144,4 +49,133 @@ In life, practice purity,
 Seek good teachers and friends.
 The wise grow into maturity,
 Cross over suffering and gain joy.
+Dharmapada T210
+
+## Diamond Sūtra T235 · Non-attachment
+**Source:** Chinese Canon › 《金剛經》T235 · 金剛般若波羅蜜經 · `pT08p0749c2011`
+**Chinese (source)**
+不應住色生心，不應住聲、香、味、觸、法生心，應無所住而生其心。
+《金剛經》T235
+
+**English** (own draft from the Chinese)
+Let the mind not settle on form,
+Nor settle on sound, smell, taste, touch or thought;
+Let it arise
+Without settling anywhere.
+Diamond Sūtra T235
+
+## Diamond Sūtra T235 · Knowing Minds
+**Source:** Chinese Canon › 《金剛經》T235 · 金剛般若波羅蜜經 · `pT08p0751b2410`
+**Chinese (source)**
+爾所國土中，所有眾生若干種心，如來悉知。
+《金剛經》T235
+
+**English** (own draft from the Chinese)
+In all those lands, however many kinds of mind
+Beings may have,
+The Tathāgata knows them all.
+Diamond Sūtra T235
+
+## Amitābha Sūtra T366 · Faith
+**Source:** Chinese Canon › 《阿彌陀經》T366 · 佛說阿彌陀經 · `pT12p0348a1301`
+**Chinese (source)**
+是故舍利弗！諸善男子、善女人若有信者，應當發願生彼國土。
+《阿彌陀經》T366
+
+**English** (own draft from the Chinese)
+Therefore, Śāriputra,
+Good sons and good daughters who have faith
+Should make the vow
+To be born in that land.
+Amitābha Sūtra T366
+
+## Sūtra on the Eight Realizations T779 · Contentment
+**Source:** Chinese Canon › 《八大人覺經》T779 · 佛說八大人覺經 · `pT17p0715b1201`
+**Chinese (source)**
+心無厭足，唯得多求，增長罪惡；菩薩不爾，常念知足，安貧守道，唯慧是業。
+《八大人覺經》T779
+
+**English** (own draft from the Chinese)
+A mind never satisfied only seeks more, and sin grows.
+Bodhisattvas are not so:
+They keep contentment in mind,
+Live simply, hold to the path, and make wisdom their work.
+Sūtra on the Eight Realizations T779
+
+## Sūtra of Bequeathed Teachings T389 · Virtue
+**Source:** Chinese Canon › 《佛遺教經》T389 · 佛垂般涅槃略說教誡經 · `pT12p1110c1701`
+**Chinese (source)**
+若人能持淨戒，是則能有善法；若無淨戒，諸善功德皆不得生。
+《佛遺教經》T389
+
+**English** (own draft from the Chinese)
+One who can keep pure conduct
+Can have all good qualities;
+Without pure conduct,
+No good merit can arise.
+Sūtra of Bequeathed Teachings T389
+
+## Lotus Sūtra T262 · Healing
+**Source:** Chinese Canon › 《法華經》T262 · 妙法蓮華經 · `pT09p0043a0701`
+**Chinese (source)**
+譬如良醫，智慧聰達，明練方藥，善治眾病。
+《法華經》T262
+
+**English** (own draft from the Chinese)
+Suppose there is a good physician,
+Wise, clear-minded,
+Skilled in the art of medicines,
+Able to heal many illnesses.
+Lotus Sūtra T262
+
+## Lotus Sūtra T262 · Rare Chance
+**Source:** Chinese Canon › 《法華經》T262 · 妙法蓮華經 · `lgT09p0032a0801`
+**Chinese (source)**
+欲捨諸懈怠，應當聽此經，是經難得聞，信受者亦難。
+《法華經》T262
+
+**English** (own draft from the Chinese)
+If you wish to cast off all laziness,
+Listen to this sūtra.
+It is hard to hear,
+And hard to receive with faith.
+Lotus Sūtra T262
+
+## Ekottara Āgama T125 · Non-hatred
+**Source:** Chinese Canon › 《增壹阿含經》T125 · 增壹阿含經 · `pT02p0627b2501`
+**Chinese (source)**
+怨怨不休息，自古有此法，無怨能勝怨，此法終不朽。
+《增壹阿含經》T125
+
+**English** (own draft from the Chinese)
+Hatred by hatred never rests;
+This has always been the way.
+By freedom from hatred, hatred is overcome;
+This law never fades.
+Ekottara Āgama T125
+
+## Ekottara Āgama T125 · Merit
+**Source:** Chinese Canon › 《增壹阿含經》T125 · 增壹阿含經 · `pT02p0602b1302`
+**Chinese (source)**
+云何為三？施為福業，平等為福業，思惟為福業。
+《增壹阿含經》T125
+
+**English** (own draft from the Chinese)
+What are the three?
+Giving is a work of merit,
+Equanimity is a work of merit,
+Reflection is a work of merit.
+Ekottara Āgama T125
+
+## Dharmapada T210 · Gift of Dharma
+**Source:** Chinese Canon › 《法句經》T210 · 法句經 · `lgT04p0571a0301`
+**Chinese (source)**
+眾施經施勝、眾味道味勝、眾樂法樂勝，愛盡勝眾苦。
+《法句經》T210
+
+**English** (own draft from the Chinese)
+Of all gifts, the gift of the sūtras is best;
+Of all flavors, the flavor of the path;
+Of all joys, the joy of Dharma;
+And the end of craving surpasses every sorrow.
 Dharmapada T210
