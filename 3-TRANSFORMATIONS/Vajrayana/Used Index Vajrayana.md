@@ -28,3 +28,10 @@ Kept by `4-SYSTEM/Skills/check_used.py --update` after every Week note is built.
 | Week 51 (Dec 2026) | 5 | 20/12/2026 | Toh 163 The Questions of Ratnajālin | Faith | གང་ཞིག་འཇིག་རྟེན་མགོན་པོའི་མཚན |
 | Week 51 (Dec 2026) | 6 | 21/12/2026 | Toh 229 Discussions of Thus-Gone Ones | Learning & Respect | དགེ་སློང་ཚུལ་ཁྲིམས་ལྡན་རྣམས་ལ |
 | Week 51 (Dec 2026) | 7 | 22/12/2026 | Toh 165 The Question of Kṣemaṅkara | Forbearance | ཀུན་ཏུ་སྤྱོས་ཀྱང་གཤེ་བར་མི་བྱེད་ལ |
+| Week 52 (Dec 2026) | 1 | 23/12/2026 | Toh 26 The Sūryagarbha Perfection of Wisdom | Qualities of a Bodhisattva | མང་ཐོས་དམ་པའི་ཆོས་ལ་བརྩོན |
+| Week 52 (Dec 2026) | 2 | 24/12/2026 | Toh 151 The Questions of Pratibhānamati | Mind and Speech | འཇིག་རྟེན་ནག་པོ་འབྱུང་བའི་ཕྱིར |
+| Week 52 (Dec 2026) | 3 | 25/12/2026 | Toh 257 The Quintessence of the Sun | Compassion | ང་ནི་སེམས་ཅན་ཆུ་བོ་རྒལ |
+| Week 52 (Dec 2026) | 4 | 26/12/2026 | Toh 106 Unraveling the Intent | One Vehicle | ཐེག་པ་ཆེ་དང་ཐེག་པ་དམན་པ་ལ |
+| Week 52 (Dec 2026) | 5 | 27/12/2026 | Toh 136 The Four Boys’ Absorption | Peace for the Weary | ང་ནི་འཇིག་རྟེན་བདེ་སྩོལ་ཅིང་ |
+| Week 52 (Dec 2026) | 6 | 28/12/2026 | Toh 131 The Absorption of the Thus-Gone One’s Wisdom Seal | Guarding Awakening | ཕྲག་དོག་ཅན་དང་ཤེས་ཀྱི་ཁེ་འདོད་དང་ |
+| Week 52 (Dec 2026) | 7 | 29/12/2026 | Toh 122 Wisdom at the Hour of Death | Meditation on Emptiness | ཆོས་རྣམས་རང་བཞིན་རྣམ་དག་པས |

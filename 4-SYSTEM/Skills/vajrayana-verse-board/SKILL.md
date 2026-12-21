@@ -77,6 +77,15 @@ Master list with full colophon titles and full Sanskrit: `3-TRANSFORMATIONS/Vajr
 | 229 | དེ་བཞིན་གཤེགས་པ་བགྲོ་བའི་མདོ། | Tathāgatasaṃgīti sūtra | 《如來集會經》 (flagged, own wording) |
 | 315 | ཕ་མའི་མདོ། | Pitṛmātṛ sūtra | 《父母經》 (flagged, own wording) |
 | 345 | ཕག་མོའི་རྟོགས་པ་བརྗོད་པའི་མདོ། | Sūkarikāvadāna sūtra | 《母豬譬喻經》 (flagged, own wording) |
+| 26 | ཤེར་ཕྱིན་ཉི་མའི་སྙིང་པོའི་མདོ། | Sūryagarbhaprajñāpāramitā sūtra | 《般若波羅蜜多日藏經》 (flagged, own wording) |
+| 106 | དགོངས་པ་ངེས་འགྲེལ་གྱི་མདོ། | Saṃdhinirmocana sūtra | 《解深密經》 |
+| 122 | འདའ་ཀ་ཡེ་ཤེས་ཀྱི་མདོ། | Atyayajñāna sūtra | 《臨終智經》 (flagged, own wording) |
+| 125 | གསེར་གྱི་མདོ། | Suvarṇa sūtra | 《黃金經》 (84000 Chinese title) |
+| 131 | དེ་བཞིན་གཤེགས་པའི་ཡེ་ཤེས་ཀྱི་ཕྱག་རྒྱའི་ཏིང་ངེ་འཛིན་གྱི་མདོ། | Tathāgatajñānamudrāsamādhi sūtra | 《如來智印三昧經》 (flagged, to confirm) |
+| 136 | ཁྱེའུ་བཞིའི་ཏིང་ངེ་འཛིན་གྱི་མདོ། | Caturdārakasamādhi sūtra | 《四童子入定經》 (84000 Chinese title) |
+| 145 | དཀོན་མཆོག་ཏ་ལ་ལའི་གཟུངས། | Ratnolkādhāraṇī | 《寶炬陀羅尼經》 (flagged, own wording) |
+| 151 | སྤོབས་པའི་བློ་གྲོས་ཀྱིས་ཞུས་པའི་མདོ། | Pratibhānamatiparipṛcchā sūtra | 《辯慧所問經》 (flagged, own wording) |
+| 257 | ཉི་མའི་སྙིང་པོའི་མདོ། | Sūryagarbha sūtra | 《日藏經》 (flagged, own wording) |
 
 ## Translation rules (from Udanavarga-rails, `tibetan-verse-translation`)
 0. **84000 check (every verse, every time, before any English is written; Tenzin, 15 Dec 2026).** Open `1-SOURCES/Translations/en-toh<N>-84000.md` for the Toh. It is reference only: read it, never copy or adapt it. Use it once, to (a) find the verse and its context (who speaks, to whom, in what episode), (b) understand the meaning, including its notes (edition variants, tentative renderings), (c) see how a Western translator reads the Tibetan, and (d) take the **English title** for the Week-card heading from it (the title without "The Noble Great Vehicle Sūtra" / "The Noble Mahāyāna Sūtra"; never invent a title). Then write our own English from the Tibetan, in our own words. If the Degé Tibetan and 84000 differ (a variant reading in its notes), follow the Degé, keep our English true to it, and tell Tenzin in chat. If no 84000 file exists, say so in the candidate so the verse gets a closer check. Do this at the candidate stage and again before building the Week card; the check is part of the routine, not optional.
