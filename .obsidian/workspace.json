@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-TRANSFORMATIONS/Theravada/Week 51 (Dec 2026).md",
-                "mode": "preview",
+                "file": "3-TRANSFORMATIONS/Mahayana/Candidates.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Week 51 (Dec 2026)"
+              "title": "Candidates"
             }
           }
         ],
@@ -223,17 +223,18 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "ecc88d1373d0c559",
+  "active": "4a0d9112aebdecc9",
   "lastOpenFiles": [
-    "3-TRANSFORMATIONS/Used Index.md",
-    "3-TRANSFORMATIONS/Theravada/Week 51 (Dec 2026).md",
     "3-TRANSFORMATIONS/Mahayana/Week 51 (Dec 2026).md",
+    "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
+    "3-TRANSFORMATIONS/Theravada/Candidates.md",
+    "3-TRANSFORMATIONS/Mahayana/Candidates.md",
+    "3-TRANSFORMATIONS/Theravada/Week 51 (Dec 2026).md",
+    "3-TRANSFORMATIONS/Used Index.md",
     "3-TRANSFORMATIONS/Vajrayana/Used Index Vajrayana.md",
     "3-TRANSFORMATIONS/Mahayana/Used Index Mahayana.md",
     "3-TRANSFORMATIONS/Theravada/Used Index Theravada.md",
-    "3-TRANSFORMATIONS/Mahayana/Candidates.md",
     "3-TRANSFORMATIONS/Vajrayana/Week 51 (Dec 2026).md",
-    "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
     "4-SYSTEM/Skills/check_used.py",
     "3-TRANSFORMATIONS/used.md",
     "3-TRANSFORMATIONS/Mahayana/Week 50 (Dec 2026).md",
@@ -242,7 +243,6 @@
     "1-SOURCES/Translations/en-toh229-84000.md",
     "3-TRANSFORMATIONS/Vajrayana/Sutra Short Names.md",
     "1-SOURCES/Text/Tibetan Source Text/bo-toh315.md",
-    "3-TRANSFORMATIONS/Theravada/Candidates.md",
     "3-TRANSFORMATIONS/Theravada/Units/Board.md",
     "3-TRANSFORMATIONS/Vajrayana/On Hold/Held.md",
     "3-TRANSFORMATIONS/Vajrayana/Rejected/Rejected.md",
