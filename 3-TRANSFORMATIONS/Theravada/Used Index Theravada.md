@@ -28,3 +28,10 @@ Kept by `4-SYSTEM/Skills/check_used.py --update` after every Week note is built.
 | Week 51 (Dec 2026) | 17 | 20/12/2026 | Aṅguttara Nikāya 4.34:7 | Generosity | Aggasmiṁ dānaṁ dadataṁ |
 | Week 51 (Dec 2026) | 18 | 21/12/2026 | Saṁyutta Nikāya 3.11:9 | Self-mastery | “Na vaṇṇarūpena naro sujāno |
 | Week 51 (Dec 2026) | 19 | 22/12/2026 | Dhammapada 396 | True Worth | Na cāhaṁ brāhmaṇaṁ brūmi |
+| Week 52 (Dec 2026) | 20 | 23/12/2026 | Majjhima Nikāya 49:27 | Contentment & Letting go | ‘Bhavevāhaṁ bhayaṁ disvā |
+| Week 52 (Dec 2026) | 21 | 24/12/2026 | Sutta Nipāta 1.7:30 | Karma | Na jaccā vasalo hoti |
+| Week 52 (Dec 2026) | 22 | 25/12/2026 | Itivuttaka 91:3 | Virtue & Conduct | “Gihibhogā parihīno |
+| Week 52 (Dec 2026) | 23 | 26/12/2026 | Udāna 1.1:4 | Wisdom | “Yadā have pātubhavanti dhammā |
+| Week 52 (Dec 2026) | 24 | 27/12/2026 | Saṁyutta Nikāya 21.4:5 | Path to Freedom | “Nayidaṁ sithilamārabbha |
+| Week 52 (Dec 2026) | 25 | 28/12/2026 | Dhammapada 75 | Dhamma & Teachers | Aññā hi lābhūpanisā |
+| Week 52 (Dec 2026) | 26 | 29/12/2026 | Sutta Nipāta 5.14:7 | Meditation | “Ajjhattañca bahiddhā ca |

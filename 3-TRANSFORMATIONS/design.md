@@ -49,7 +49,8 @@ sources: [chat]
 - The source name is the last line of every verse block (source verse and each translation). Theravada: e.g. `Dīgha Nikāya 31:4`. Mahayana: e.g. `Dharmapada (T210)`, never "Chinese Dharmapada". Vajrayana: short Tibetan name after the Tibetan verse, Sanskrit equivalent in the translations, with the table of approved names in its skill.
 - Every line of English (and Vietnamese) starts with a capital letter.
 - Tibetan: double shad `།།` on every line only in the Week card and only for ཚིགས་བཅད། stanzas; candidates keep the source punctuation. Verses of 4 to 6 lines; the Tibetan and every translation at most 350 characters.
-- The same sūtra or theme never twice in one week; if the pool runs out, at least 3 days apart.
+- **Variety priority (Tenzin, 21 Dec 2026):** the aim is different themes AND different sources in a week. Theme is the stricter rule: the same theme never twice in a week. Source (text / sūtra / Toh) is the softer rule: aim for a different source every day, but when the approved verses force a repeat, repeating a source is better than repeating a theme. A source may repeat in a week, never on consecutive days and as far apart as the verses allow. Never hold a card back only because a source repeats. This replaces the earlier "at least 3 days apart" rule.
+- Candidate floor (21 Dec 2026): each tradition's Candidates.md holds at least 8 undecided verses (aim 10), not counting approved ones, with different themes and at most 2 from one source (Vajrayana: one per Toh), at least 5 different sources. Checked by `check_used.py` (BOARD HEALTH) at the start of every board message and topped up in the same turn.
 - The skills live in `4-SYSTEM/Skills/`; keep them updated whenever a rule changes.
 - No `~` sign anywhere: the source name is simply the last line of each verse block, with no prefix.
 - No brackets and no `~` in source names; the source name is plain text on the last line of each verse block.

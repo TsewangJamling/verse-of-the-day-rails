@@ -36,25 +36,37 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 - Mon 21 Dec 2026 · Day 18 · Saṁyutta Nikāya 3.11:9 · Self-mastery
 - Tue 22 Dec 2026 · Day 19 · Dhammapada 396 · True Worth
 
+### Week 52 (Dec 2026) · 23 Dec 2026 to 29 Dec 2026
+
+- Wed 23 Dec 2026 · Day 20 · Majjhima Nikāya 49:27 · Anger & Forbearance
+- Thu 24 Dec 2026 · Day 21 · Sutta Nipāta 1.7:30 · Karma
+- Fri 25 Dec 2026 · Day 22 · Itivuttaka 91:3 · Impermanence & Death
+- Sat 26 Dec 2026 · Day 23 · Udāna 1.1:4 · Wisdom
+- Sun 27 Dec 2026 · Day 24 · Saṁyutta Nikāya 21.4:5 · Path to Freedom
+- Mon 28 Dec 2026 · Day 25 · Dhammapada 75 · Dhamma & Teachers
+- Tue 29 Dec 2026 · Day 26 · Sutta Nipāta 5.14:7 · Meditation
+
 ## Open days
 
 - Week 51 (Dec 2026): full
-- Week 52 (Dec 2026): 23 Dec, 24 Dec, 25 Dec, 26 Dec, 27 Dec, 28 Dec, 29 Dec
+- Week 52 (Dec 2026): full
 - Week 1 (Jan 2027): 30 Dec, 31 Dec, 1 Jan, 2 Jan, 3 Jan, 4 Jan, 5 Jan
 - Week 2 (Jan 2027): 6 Jan, 7 Jan, 8 Jan, 9 Jan, 10 Jan, 11 Jan, 12 Jan
 
 ## Approved, waiting for a week (0)
 
 
-## To decide (7)
+## To decide (9)
 
-- Majjhima Nikāya 49:27 · Anger & Forbearance
-- Sutta Nipāta 1.7:30 · Karma
-- Itivuttaka 91:3 · Impermanence & Death
-- Udāna 1.1:4 · Wisdom
-- Saṁyutta Nikāya 21.4:5 · Path to Freedom
-- Dhammapada 75 · Dhamma & Teachers
-- Sutta Nipāta 5.14:7 · Meditation
+- Sutta Nipāta 1.4:7 · Speech
+- Udāna 3.10:9 · Happiness & Peace
+- Itivuttaka 42:3 · Impermanence & Death
+- Saṁyutta Nikāya 22.76:10 · Self-mastery
+- Dhammapada 55 · Virtue & Conduct
+- Sutta Nipāta 4.13:19 · Purity
+- Saṁyutta Nikāya 6.14:10 · Heedfulness
+- Itivuttaka 88:3 · Craving
+- Aṅguttara Nikāya 3.128:8 · Fools & Ignorance
 
 ## On hold (1)
 

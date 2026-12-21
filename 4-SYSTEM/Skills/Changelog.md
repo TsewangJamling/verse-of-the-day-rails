@@ -2,6 +2,18 @@
 
 Record of every change to the three verse-board skills (`theravada-verse-board`, `mahayana-verse-board`, `vajrayana-verse-board`) and to `3-TRANSFORMATIONS/design.md`. Newest on top. Add a line here whenever a rule changes.
 
+## 21 Dec 2026
+
+**All three traditions**
+- Candidate floor: every Candidates.md keeps at least 8 undecided verses (aim 10), not counting approved ones, and is topped up in the same turn after every update. Cause of the old failure: the list was only filled when a week was built, Mahayana and Vajrayana ended with 0 undecided, and Tenzin could only approve what he was shown.
+- Variety of the list: different themes, at most 2 from one source (Vajrayana one per Toh), at least 5 sources; Mahayana at most 2 Dharmapada T210. 7-day test before showing.
+- Variety priority: different themes AND different sources; theme never repeats in a week; a source may repeat (never on consecutive days) rather than a theme. Replaces the "3 days apart" rule.
+- `check_used.py` now prints BOARD HEALTH for each tradition (approved, undecided, themes, sources, buildable or not) and fails below the floor.
+- Run it at the start of every board message; report a shortfall only after testing the week with the new rule.
+
+**Theravada**
+- `build_board.py --propose` counted approved verses towards the 10, so a full Approved list produced no proposals; it now counts only undecided verses and tops up to 10 whenever fewer than 8 are left.
+
 ## 7 Dec 2026
 
 **Theravada and Vajrayana (Chinese only; Mahayana unchanged)**

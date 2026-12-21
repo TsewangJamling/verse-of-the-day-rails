@@ -77,5 +77,46 @@ for trad in entries:
         if not k: print('NO OPENING FOUND:', trad, h); bad = 1; continue
         if k in keys: print('ALREADY USED (%s): %s  -> %s' % (trad, h, keys[k])); bad = 1
         elif k in U[trad]: print('ALREADY USED (%s): %s  -> used.md' % (trad, h)); bad = 1
+# ---- BOARD HEALTH (21 Dec 2026): candidate floor and variety, per tradition ----
+FLOOR, MAXSRC = 8, {'Theravada': 2, 'Mahayana': 2, 'Vajrayana': 1}
+APPR = re.compile(r'^>\s*(approved?|\u2714)\b', re.I | re.M)
+OFF = re.compile(r'^>\s*(on hold|hold|rejected)\b', re.I | re.M)
+def source_of(trad, ref):
+    ref = ref.strip()
+    if trad == 'Theravada': return re.sub(r'\s[\d.:]+$', '', ref)
+    if trad == 'Vajrayana':
+        m = re.match(r'(Toh \d+)', ref); return m.group(1) if m else ref
+    return ref
+def buildable(items, n=7):
+    """items: list of (source, theme). Can n days be filled with distinct themes and no source on consecutive days?"""
+    def go(day, used, prev, themes):
+        if day == n: return True
+        for i, (s, th) in enumerate(items):
+            if i in used or th in themes or s == prev: continue
+            if go(day + 1, used | {i}, s, themes | {th}): return True
+        return False
+    return len(items) >= n and go(0, frozenset(), None, frozenset())
+for trad in ('Theravada', 'Mahayana', 'Vajrayana'):
+    p = T + trad + '/Candidates.md'
+    if not os.path.exists(p): continue
+    appr, und = [], []
+    for b in re.split(r'\n(?=## )', open(p, encoding='utf-8').read())[1:]:
+        if OFF.search(b): continue
+        parts = re.sub(r'^## (Candidate|Approved) \u00b7 ', '## ', b.split('\n')[0])[3:].split(' \u00b7 ')
+        ref, theme = parts[0], parts[-1].strip()
+        (appr if (APPR.search(b) or b.startswith('## Approved')) else und).append((source_of(trad, ref), theme))
+    msgs = []
+    if len(und) < FLOOR: msgs.append('BELOW FLOOR: %d undecided, need at least %d (aim 10), top up now' % (len(und), FLOOR))
+    from collections import Counter
+    dt = [k for k, v in Counter(th for _, th in und).items() if v > 1]
+    if dt: msgs.append('same theme twice among undecided: ' + ', '.join(dt))
+    ds = [k for k, v in Counter(s for s, _ in und).items() if v > MAXSRC[trad]]
+    if ds: msgs.append('too many from one source (max %d): %s' % (MAXSRC[trad], ', '.join(ds)))
+    if und and len(set(s for s, _ in und)) < 5: msgs.append('fewer than 5 different sources among undecided')
+    if len(appr) >= 7:
+        ok = buildable(appr)
+        if not ok: msgs.append('approved verses cannot fill a week (distinct themes, no source on consecutive days): add varied candidates')
+    print('BOARD HEALTH %s: approved %d, undecided %d, %d themes, %d sources%s' % (trad, len(appr), len(und), len(set(th for _, th in und)), len(set(s for s, _ in und)), ('  <-- ' + '; '.join(msgs)) if msgs else '  ok'))
+    if msgs: bad = 1
 print('checked; problems found' if bad else 'checked; no problems')
 sys.exit(bad)

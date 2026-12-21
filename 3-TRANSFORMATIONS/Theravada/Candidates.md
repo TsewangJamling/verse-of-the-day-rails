@@ -8,129 +8,160 @@ None yet.
 
 # To decide
 
-## Candidate · Majjhima Nikāya 49:27 · Contentment & Letting go
-⚠ speaker unclear: check the Buddha is speaking. Lead-in: Antarahito imaṁ gāthaṁ abhāsiṁ:
-**Source:** Pali Canon › Majjhima Nikāya 49:27 · [mn49](https://suttacentral.net/mn49) · Brahmanimantanikasutta (Majjhima Nikāya 49)
-> Approved
+## Candidate · Sutta Nipāta 1.4:7 · Speech
+⚠ speaker unclear: check the Buddha is speaking. Lead-in: sati me phālapācanaṁ.
+**Source:** Pali Canon › Sutta Nipāta 1.4:7 · [snp1.4](https://suttacentral.net/snp1.4) · Kasibhāradvājasutta (Sutta Nipāta 1.4)
+
 **Pali**
-‘Bhavevāhaṁ bhayaṁ disvā,
-bhavañca vibhavesinaṁ;
-Bhavaṁ nābhivadiṁ kiñci,
-nandiñca na upādiyin’ti.
-Majjhima Nikāya 49:27
+Kāyagutto vacīgutto,
+āhāre udare yato;
+Saccaṁ karomi niddānaṁ,
+soraccaṁ me pamocanaṁ.
+Sutta Nipāta 1.4:7
 
 **English** (Bhikkhu Sujato, CC0)
-‘Seeing the danger in existence—
-That life in any existence will cease to be—
-I didn’t affirm any kind of existence,
-And didn’t grasp at relishing.’
-Majjhima Nikāya 49:27
+Guarded in body and speech,
+I restrict my intake of food.
+I use truth as my scythe,
+And gentleness is my release.
+Sutta Nipāta 1.4:7
 
-## Candidate · Sutta Nipāta 1.7:30 · Karma
-⚠ speaker unclear: check the Buddha is speaking. Lead-in: Duggatyā garahāya vā.
-**Source:** Pali Canon › Sutta Nipāta 1.7:30 · [snp1.7](https://suttacentral.net/snp1.7) · Vasalasutta (Sutta Nipāta 1.7)
-> Approved
+## Candidate · Udāna 3.10:9 · Happiness & Peace
+**Source:** Pali Canon › Udāna 3.10:9 · [ud3.10](https://suttacentral.net/ud3.10) · Lokasutta (Udāna 3.10)
+
 **Pali**
-Na jaccā vasalo hoti,
-Na jaccā hoti brāhmaṇo;
-Kammunā vasalo hoti,
-Kammunā hoti brāhmaṇo”ti.
-Sutta Nipāta 1.7:30
+Tassa nibbutassa bhikkhuno,
+Anupādā punabbhavo na hoti;
+Abhibhūto māro vijitasaṅgāmo,
+Upaccagā sabbabhavāni tādī”ti.
+Udāna 3.10:9
 
 **English** (Bhikkhu Sujato, CC0)
-You’re not a lowlife by birth,
-Nor by birth are you a brahmin.
-You’re a lowlife by your deeds,
-By deeds you’re a brahmin.
-Sutta Nipāta 1.7:30
+There is no further existence
+For that mendicant extinguished without grasping.
+Victorious in battle, such a one has defeated Māra;
+They’ve gone beyond all states of existence.
+Udāna 3.10:9
 
-## Candidate · Itivuttaka 91:3 · Virtue & Conduct
-**Source:** Pali Canon › Itivuttaka 91:3 · [iti91](https://suttacentral.net/iti91) · Jīvikasutta (Itivuttaka 91)
-> Approved
+## Candidate · Itivuttaka 42:3 · Conscience
+**Source:** Pali Canon › Itivuttaka 42:3 · [iti42](https://suttacentral.net/iti42) · Sukkadhammasutta (Itivuttaka 42)
+
 **Pali**
-“Gihibhogā parihīno,
-Sāmaññatthañca dubbhago;
-Paridhaṁsamāno pakireti,
-Chavālātaṁva nassati.
-Itivuttaka 91:3
+“Yesañce hiriottappaṁ,
+sabbadā ca na vijjati;
+Vokkantā sukkamūlā te,
+jātimaraṇagāmino.
+Itivuttaka 42:3
 
 **English** (Bhikkhu Sujato, CC0)
-They’ve left behind the pleasures of the lay life,
-And miss out on the goal of the ascetic life.
-Ruining it, they throw it away,
-And perish like a funeral firebrand.
-Itivuttaka 91:3
+Those in whom conscience and prudence
+Are never found at all,
+Have lost their bright roots,
+And fare on in birth and death.
+Itivuttaka 42:3
 
-## Candidate · Udāna 1.1:4 · Wisdom
-**Source:** Pali Canon › Udāna 1.1:4 · [ud1.1](https://suttacentral.net/ud1.1) · Paṭhamabodhisutta (Udāna 1.1)
-> Approved
+## Candidate · Saṁyutta Nikāya 22.76:10 · Self-mastery
+⚠ speaker unclear: check the Buddha is speaking. Lead-in: tasmiṁ aparapaccayā.
+**Source:** Pali Canon › Saṁyutta Nikāya 22.76:10 · [sn22.76](https://suttacentral.net/sn22.76) · Arahantasutta (Saṁyutta Nikāya 22.76)
+
 **Pali**
-“Yadā have pātubhavanti dhammā,
-Ātāpino jhāyato brāhmaṇassa;
-Athassa kaṅkhā vapayanti sabbā,
-Yato pajānāti sahetudhamman”ti.
-Udāna 1.1:4
+Vidhāsu na vikampanti,
+vippamuttā punabbhavā;
+Dantabhūmimanuppattā,
+te loke vijitāvino.
+Saṁyutta Nikāya 22.76:10
 
 **English** (Bhikkhu Sujato, CC0)
-When things become clear
-To the keen, meditating brahmin,
-His doubts are dispelled,
-Since he understands each thing and its cause.
-Udāna 1.1:4
+They do not waver due to the discriminations,
+They’re freed from future lives.
+They’ve reached the level of the tamed,
+In the world, they’re the winners.
+Saṁyutta Nikāya 22.76:10
 
-## Candidate · Saṁyutta Nikāya 21.4:5 · Path to Freedom
-⚠ speaker likely: check the Buddha is speaking. Lead-in: Idaṁ vatvāna sugato athāparaṁ etadavoca satthā:
-**Source:** Pali Canon › Saṁyutta Nikāya 21.4:5 · [sn21.4](https://suttacentral.net/sn21.4) · Navasutta (Saṁyutta Nikāya 21.4)
-> Approved
+## Candidate · Dhammapada 55 · Virtue & Conduct
+**Source:** Pali Canon › Dhammapada 55 · 4. Pupphavagga
+
 **Pali**
-“Nayidaṁ sithilamārabbha,
-nayidaṁ appena thāmasā;
-Nibbānaṁ adhigantabbaṁ,
-sabbadukkhappamocanaṁ.
-Saṁyutta Nikāya 21.4:5
+Candanaṁ tagaraṁ vāpi,
+uppalaṁ atha vassikī;
+Etesaṁ gandhajātānaṁ,
+sīlagandho anuttaro.
+Dhammapada 55
 
 **English** (Bhikkhu Sujato, CC0)
-Not by being slack,
-Or with little strength
-May this be realized—extinguishment,
-The release from all suffering.
-Saṁyutta Nikāya 21.4:5
+Among all the fragrances—
+Sandalwood or pinwheel
+Or lotus or jasmine—
+The fragrance of virtue is supreme.
+Dhammapada 55
 
-## Candidate · Dhammapada 75 · Dhamma & Teachers
-**Source:** Pali Canon › Dhammapada 75 · 5. Bālavagga
-> Approved
+## Candidate · Sutta Nipāta 4.13:19 · Purity
+⚠ speaker unclear: check the Buddha is speaking. Lead-in: Anuggaho uggahaṇanti maññe.
+**Source:** Pali Canon › Sutta Nipāta 4.13:19 · [snp4.13](https://suttacentral.net/snp4.13) · Mahābyūhasutta (Sutta Nipāta 4.13)
+
 **Pali**
-Aññā hi lābhūpanisā,
-aññā nibbānagāminī;
-Evametaṁ abhiññāya,
-bhikkhu buddhassa sāvako;
-Sakkāraṁ nābhinandeyya,
-vivekamanubrūhaye.
-Dhammapada 75
+Pubbāsave hitvā nave akubbaṁ,
+Na chandagū nopi nivissavādī;
+Sa vippamutto diṭṭhigatehi dhīro,
+Na lippati loke anattagarahī.
+Sutta Nipāta 4.13:19
 
 **English** (Bhikkhu Sujato, CC0)
-For the means to profit and the path to quenching
-Are two quite different things.
-A mendicant disciple of the Buddha,
-Understanding what this really means,
-Would never delight in honors,
-But rather would foster seclusion.
-Dhammapada 75
+Having given up former defilements and not making new ones,
+Not swayed by preference, nor a proponent of dogma,
+That attentive one is released from views,
+Not clinging to the world, nor reproaching themselves.
+Sutta Nipāta 4.13:19
 
-## Candidate · Sutta Nipāta 5.14:7 · Meditation
-⚠ speaker unclear: check the Buddha is speaking. Lead-in: taṁ suṇoma vaco tava”.
-**Source:** Pali Canon › Sutta Nipāta 5.14:7 · [snp5.14](https://suttacentral.net/snp5.14) · Udayamāṇavapucchā (Sutta Nipāta 5.14)
-> Approved
+## Candidate · Saṁyutta Nikāya 6.14:10 · Heedfulness
+⚠ speaker unclear: check the Buddha is speaking. Lead-in: naḷāgāraṁva kuñjaro.
+**Source:** Pali Canon › Saṁyutta Nikāya 6.14:10 · [sn6.14](https://suttacentral.net/sn6.14) · Aruṇavatīsutta (Saṁyutta Nikāya 6.14)
+
 **Pali**
-“Ajjhattañca bahiddhā ca,
-Vedanaṁ nābhinandato;
-Evaṁ satassa carato,
-Viññāṇaṁ uparujjhatī”ti.
-Sutta Nipāta 5.14:7
+Yo imasmiṁ dhammavinaye,
+appamatto vihassati;
+Pahāya jātisaṁsāraṁ,
+dukkhassantaṁ karissatī’ti.
+Saṁyutta Nikāya 6.14:10
 
 **English** (Bhikkhu Sujato, CC0)
-Not taking pleasure in feeling
-Internally and externally—
-For one living mindfully,
-That’s how consciousness ceases.
-Sutta Nipāta 5.14:7
+Whoever shall meditate diligently
+In this teaching and training,
+Giving up transmigration through rebirths,
+Will make an end of suffering.
+Saṁyutta Nikāya 6.14:10
+
+## Candidate · Itivuttaka 88:3 · Craving
+**Source:** Pali Canon › Itivuttaka 88:3 · [iti88](https://suttacentral.net/iti88) · Antarāmalasutta (Itivuttaka 88)
+
+**Pali**
+“Anatthajanano lobho,
+lobho cittappakopano;
+Bhayamantarato jātaṁ,
+taṁ jano nāvabujjhati.
+Itivuttaka 88:3
+
+**English** (Bhikkhu Sujato, CC0)
+Greed creates harm;
+Greed upsets the mind.
+That person doesn’t recognize
+The danger that arises within.
+Itivuttaka 88:3
+
+## Candidate · Aṅguttara Nikāya 3.128:8 · Fools & Ignorance
+⚠ speaker unclear: check the Buddha is speaking. Lead-in: vighātasseva bhāgavā.
+**Source:** Pali Canon › Aṅguttara Nikāya 3.128:8 · [an3.128](https://suttacentral.net/an3.128) · Kaṭuviyasutta (Aṅguttara Nikāya 3.128)
+
+**Pali**
+Gāme vā yadi vāraññe,
+aladdhā samathamattano;
+Pareti bālo dummedho,
+makkhikāhi purakkhato.
+Aṅguttara Nikāya 3.128:8
+
+**English** (Bhikkhu Sujato, CC0)
+Whether in village or wilderness,
+If they don’t find serenity in themselves,
+The fool, the simpleton departs,
+Honored only by flies.
+Aṅguttara Nikāya 3.128:8

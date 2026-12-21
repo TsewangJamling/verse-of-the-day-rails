@@ -286,8 +286,8 @@ elif od:
 proposed = []
 if "--propose" in A:
     k = target; od2 = open_days(k); a, b = week_days(k)
-    have_n = sum(1 for it in items.values() if it["state"] in ("bank", "cand"))
-    want = min(10, len(od2) + 3) - have_n
+    have_n = sum(1 for it in items.values() if it["state"] == "cand")   # undecided only: approved verses waiting do not count (21 Dec 2026)
+    want = (10 - have_n) if have_n < 8 else 0
     used = set(items) | rej_all | hold_all | USED_IDS
     pool = collections.defaultdict(list)
     for u in order:
