@@ -45,7 +45,9 @@ _Check: Line 1 (ང་ནི་སེམས་ཅན་ཆུ་བོ་རྒ�
 ## Toh 122 Wisdom at the Hour of Death · Meditation on Emptiness
 **Source:** Tibetan Kangyur (Degé) › Toh 122 · folio `p307` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་འདའ་ཀ་ཡེ་ཤེས་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-ཆོས་རྣམས་རང་བཞིན་རྣམ་དག་པས།
+
+> Approved
+> ཆོས་རྣམས་རང་བཞིན་རྣམ་དག་པས།
 དངོས་པོ་མེད་པའི་འདུ་ཤེས་བསྒོམ།
 བྱང་ཆུབ་སེམས་དང་རབ་ལྡན་པས།
 སྙིང་རྗེ་ཆེན་པོའི་འདུ་ཤེས་བསྒོམ།།
@@ -62,6 +64,7 @@ _Check: Line 1 omits the subject “all things” (84000 note 3 says it is impli
 ## Toh 125 The Gold Sūtra · Pure Awakening Mind
 **Source:** Tibetan Kangyur (Degé) › Toh 125 · folio `p587` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་གསེར་གྱི་མདོ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
+> Approved
 བྱང་ཆུབ་སེམས་ཉིད་རྣམ་པར་དག།
 བདག་དང་གཞན་གྱི་དོན་ལ་བརྩོན།
 དངོས་མེད་ངོ་བོ་ཉིད་དུ་སྒོམ།
@@ -77,6 +80,7 @@ Suvarṇa sūtra
 ## Toh 106 Unraveling the Intent · One Vehicle
 **Source:** Tibetan Kangyur (Degé) › Toh 106 · folio `p98` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་དགོངས་པ་ངེས་པར་འགྲེལ་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
+> Approved
 ཐེག་པ་ཆེ་དང་ཐེག་པ་དམན་པ་ལ།
 རང་བཞིན་སྣ་ཚོགས་ཆོས་རྣམས་གང་བསྟན་པ།
 དེ་དག་ཉིད་ནི་ཚུལ་གཅིག་ཡང་བསྟན་ཏེ།
@@ -92,6 +96,7 @@ Saṃdhinirmocana sūtra
 ## Toh 136 The Four Boys’ Absorption · Peace for the Weary
 **Source:** Tibetan Kangyur (Degé) › Toh 136 · folio `p352` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་ཁྱེའུ་བཞིའི་ཏིང་ངེ་འཛིན་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
+> Approved
 ང་ནི་འཇིག་རྟེན་བདེ་སྩོལ་ཅིང་།
 ང་ནི་སྡུག་བསྔལ་ཐར་མཛད་པ།
 ང་ནི་ལུས་ངལ་གྱུར་པ་རྣམས།
@@ -107,6 +112,7 @@ Caturdārakasamādhi sūtra
 ## Toh 145 The Dhāraṇī of the Jewel Torch · Listening with Humility
 **Source:** Tibetan Kangyur (Degé) › Toh 145 · folio `p127` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་དཀོན་མཆོག་ཏ་ལ་ལའི་གཟུངས་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
+> Approved
 ཡོན་ཏན་ཕ་རོལ་ཕྱིན་པ་དེ་དག་གི།
 ཡོན་ཏན་ཀུན་བཤད་ཐམས་ཅད་ང་ལས་ཉོན།
 ང་རྒྱལ་རྒྱགས་དང་བག་མེད་སྤང་བྱོས་ལ།
@@ -124,6 +130,7 @@ _Check: The colophon calls it a Mahāyāna sūtra, but its name contains “dhā
 ## Toh 151 The Questions of Pratibhānamati · Mind and Speech
 **Source:** Tibetan Kangyur (Degé) › Toh 151 · folio `p687` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་སྤོབས་པའི་བློ་གྲོས་ཀྱིས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
+> Approved
 འཇིག་རྟེན་ནག་པོ་འབྱུང་བའི་ཕྱིར།
 ཡིད་ནི་དུག་གི་རྩ་བ་ཡིན།
 ཉེས་པར་སྨྲ་རྣམས་འབྱུང་བའི་ཕྱིར།
@@ -139,6 +146,7 @@ Pratibhānamatiparipṛcchā sūtra
 ## Toh 131 The Absorption of the Thus-Gone One’s Wisdom Seal · Guarding Awakening
 **Source:** Tibetan Kangyur (Degé) › Toh 131 · folio `p483` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་དེ་བཞིན་གཤེགས་པའི་ཡེ་ཤེས་ཀྱི་ཕྱག་རྒྱའི་ཏིང་ངེ་འཛིན་ཅེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
+> Approved
 ཕྲག་དོག་ཅན་དང་ཤེས་ཀྱི་ཁེ་འདོད་དང་།
 གནོད་པ་བྱེད་དང་འཆོས་དང་ཟུར་ཟ་དང་།
 སྨྲ་བ་ཙམ་དང་དམན་པའི་ཚུལ་ཅན་གྱིས།
@@ -154,6 +162,7 @@ Tathāgatajñānamudrāsamādhi sūtra
 ## Toh 310 The Sūtra on Impermanence · Impermanence
 **Source:** Tibetan Kangyur (Degé) › Toh 310 · folio `p315` · spoken by the Buddha
 **Tibetan title:** མི་རྟག་པ་ཉིད་ཀྱི་མདོ།
+>Approved
 ཀྱེ་མ་འདུ་བྱེད་རྣམས་མི་རྟག།
 སྐྱེ་ཞིང་འཇིག་པའི་ཆོས་ཅན་ཡིན།
 སྐྱེ་ནས་འཇིག་པར་འགྱུར་བ་སྟེ།
@@ -169,6 +178,7 @@ Anityatā sūtra
 ## Toh 334 The Sūtra of Nandika · Protecting Life
 **Source:** Tibetan Kangyur (Degé) › Toh 334 · folio `p542` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་དགའ་བ་ཅན་གྱི་མདོ།
+>Approved
 སྟོན་པས་གཞན་ཡང་འདི་སྐད་བཀའ་སྩལ་ཏོ།
 སྲོག་གཅོད་རྡེག་དང་འཆིང་བ་རྣམ་སྤངས་ཏེ།
 སེམས་ཅན་དག་ལ་ཕན་ཞིང་སྙིང་བརྩེ་བ།
