@@ -38,10 +38,10 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 
 ## Open days
 
-- Week 50 (Dec 2026): full
 - Week 51 (Dec 2026): full
 - Week 52 (Dec 2026): 23 Dec, 24 Dec, 25 Dec, 26 Dec, 27 Dec, 28 Dec, 29 Dec
 - Week 1 (Jan 2027): 30 Dec, 31 Dec, 1 Jan, 2 Jan, 3 Jan, 4 Jan, 5 Jan
+- Week 2 (Jan 2027): 6 Jan, 7 Jan, 8 Jan, 9 Jan, 10 Jan, 11 Jan, 12 Jan
 
 ## Approved, waiting for a week (0)
 

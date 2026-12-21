@@ -66,7 +66,7 @@ Dharmapada T210
 
 ## Lotus Sūtra T262 · Compassion
 **Source:** Chinese Canon › 《法華經》T262 · 3譬喻品 · `lgT09p0013c1901`
-
+> Approved
 **Chinese (source)**
 我為法王，於法自在，安隱眾生，故現於世。
 《法華經》T262
@@ -80,7 +80,7 @@ Lotus Sūtra T262
 
 ## Lotus Sūtra T262 · The World
 **Source:** Chinese Canon › 《法華經》T262 · 3譬喻品 · `lgT09p0013c1901`
-
+> Approved
 **Chinese (source)**
 三界無安，猶如火宅，眾苦充滿，甚可怖畏。
 《法華經》T262
@@ -94,7 +94,7 @@ Lotus Sūtra T262
 
 ## Dharmapada T210 · Diligence
 **Source:** Chinese Canon › 《法句經》T210 · 2教學品 · `lgT04p0559c1001`
-
+> Approved
 **Chinese (source)**
 若人壽百歲，邪學志不善，不如生一日，精進受正法。
 《法句經》T210
@@ -108,7 +108,7 @@ Dharmapada T210
 
 ## Dharmapada T210 · Equanimity
 **Source:** Chinese Canon › 《法句經》T210 · 15羅漢品 · `lgT04p0564b0101`
-
+> Approved
 **Chinese (source)**
 不怒如地、不動如山，真人無垢，生死世絕。
 《法句經》T210
@@ -121,7 +121,7 @@ Dharmapada T210
 
 ## Dharmapada T210 · Self-mastery
 **Source:** Chinese Canon › 《法句經》T210 · 25忿怒品 · `lgT04p0568a0801`
-
+> Approved
 **Chinese (source)**
 恚能自制，如止奔車，是為善御，棄冥入明。
 《法句經》T210
@@ -134,7 +134,7 @@ Dharmapada T210
 
 ## Dharmapada T210 · Good Teachers
 **Source:** Chinese Canon › 《法句經》T210 · 34沙門品 · `lgT04p0572a0601`
-
+> Approved
 **Chinese (source)**
 生當行淨，求善師友，智者成人，度苦致喜。
 《法句經》T210

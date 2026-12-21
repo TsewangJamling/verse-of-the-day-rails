@@ -11,7 +11,7 @@ None yet.
 ## Candidate · Majjhima Nikāya 49:27 · Contentment & Letting go
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: Antarahito imaṁ gāthaṁ abhāsiṁ:
 **Source:** Pali Canon › Majjhima Nikāya 49:27 · [mn49](https://suttacentral.net/mn49) · Brahmanimantanikasutta (Majjhima Nikāya 49)
-
+> Approved
 **Pali**
 ‘Bhavevāhaṁ bhayaṁ disvā,
 bhavañca vibhavesinaṁ;
@@ -29,7 +29,7 @@ Majjhima Nikāya 49:27
 ## Candidate · Sutta Nipāta 1.7:30 · Karma
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: Duggatyā garahāya vā.
 **Source:** Pali Canon › Sutta Nipāta 1.7:30 · [snp1.7](https://suttacentral.net/snp1.7) · Vasalasutta (Sutta Nipāta 1.7)
-
+> Approved
 **Pali**
 Na jaccā vasalo hoti,
 Na jaccā hoti brāhmaṇo;
@@ -46,7 +46,7 @@ Sutta Nipāta 1.7:30
 
 ## Candidate · Itivuttaka 91:3 · Virtue & Conduct
 **Source:** Pali Canon › Itivuttaka 91:3 · [iti91](https://suttacentral.net/iti91) · Jīvikasutta (Itivuttaka 91)
-
+> Approved
 **Pali**
 “Gihibhogā parihīno,
 Sāmaññatthañca dubbhago;
@@ -63,7 +63,7 @@ Itivuttaka 91:3
 
 ## Candidate · Udāna 1.1:4 · Wisdom
 **Source:** Pali Canon › Udāna 1.1:4 · [ud1.1](https://suttacentral.net/ud1.1) · Paṭhamabodhisutta (Udāna 1.1)
-
+> Approved
 **Pali**
 “Yadā have pātubhavanti dhammā,
 Ātāpino jhāyato brāhmaṇassa;
@@ -81,7 +81,7 @@ Udāna 1.1:4
 ## Candidate · Saṁyutta Nikāya 21.4:5 · Path to Freedom
 ⚠ speaker likely: check the Buddha is speaking. Lead-in: Idaṁ vatvāna sugato athāparaṁ etadavoca satthā:
 **Source:** Pali Canon › Saṁyutta Nikāya 21.4:5 · [sn21.4](https://suttacentral.net/sn21.4) · Navasutta (Saṁyutta Nikāya 21.4)
-
+> Approved
 **Pali**
 “Nayidaṁ sithilamārabbha,
 nayidaṁ appena thāmasā;
@@ -98,7 +98,7 @@ Saṁyutta Nikāya 21.4:5
 
 ## Candidate · Dhammapada 75 · Dhamma & Teachers
 **Source:** Pali Canon › Dhammapada 75 · 5. Bālavagga
-
+> Approved
 **Pali**
 Aññā hi lābhūpanisā,
 aññā nibbānagāminī;
@@ -120,7 +120,7 @@ Dhammapada 75
 ## Candidate · Sutta Nipāta 5.14:7 · Meditation
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: taṁ suṇoma vaco tava”.
 **Source:** Pali Canon › Sutta Nipāta 5.14:7 · [snp5.14](https://suttacentral.net/snp5.14) · Udayamāṇavapucchā (Sutta Nipāta 5.14)
-
+> Approved
 **Pali**
 “Ajjhattañca bahiddhā ca,
 Vedanaṁ nābhinandato;
