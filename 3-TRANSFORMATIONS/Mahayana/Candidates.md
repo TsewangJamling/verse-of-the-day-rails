@@ -56,7 +56,7 @@ Dharmapada T210
 **Chinese (source)**
 不應住色生心，不應住聲、香、味、觸、法生心，應無所住而生其心。
 《金剛經》T235
-
+> Approved
 **English** (own draft from the Chinese)
 Let the mind not settle on form,
 Nor settle on sound, smell, taste, touch or thought;
@@ -69,7 +69,7 @@ Diamond Sūtra T235
 **Chinese (source)**
 爾所國土中，所有眾生若干種心，如來悉知。
 《金剛經》T235
-
+> Approved
 **English** (own draft from the Chinese)
 In all those lands, however many kinds of mind
 Beings may have,
@@ -81,7 +81,7 @@ Diamond Sūtra T235
 **Chinese (source)**
 是故舍利弗！諸善男子、善女人若有信者，應當發願生彼國土。
 《阿彌陀經》T366
-
+> Approved
 **English** (own draft from the Chinese)
 Therefore, Śāriputra,
 Good sons and good daughters who have faith
@@ -94,7 +94,7 @@ Amitābha Sūtra T366
 **Chinese (source)**
 心無厭足，唯得多求，增長罪惡；菩薩不爾，常念知足，安貧守道，唯慧是業。
 《八大人覺經》T779
-
+> Approved
 **English** (own draft from the Chinese)
 A mind never satisfied only seeks more, and sin grows.
 Bodhisattvas are not so:
@@ -107,7 +107,7 @@ Sūtra on the Eight Realizations T779
 **Chinese (source)**
 若人能持淨戒，是則能有善法；若無淨戒，諸善功德皆不得生。
 《佛遺教經》T389
-
+> Approved
 **English** (own draft from the Chinese)
 One who can keep pure conduct
 Can have all good qualities;
@@ -120,7 +120,7 @@ Sūtra of Bequeathed Teachings T389
 **Chinese (source)**
 譬如良醫，智慧聰達，明練方藥，善治眾病。
 《法華經》T262
-
+> Approved
 **English** (own draft from the Chinese)
 Suppose there is a good physician,
 Wise, clear-minded,
@@ -133,7 +133,7 @@ Lotus Sūtra T262
 **Chinese (source)**
 欲捨諸懈怠，應當聽此經，是經難得聞，信受者亦難。
 《法華經》T262
-
+> Approved
 **English** (own draft from the Chinese)
 If you wish to cast off all laziness,
 Listen to this sūtra.
@@ -146,7 +146,7 @@ Lotus Sūtra T262
 **Chinese (source)**
 怨怨不休息，自古有此法，無怨能勝怨，此法終不朽。
 《增壹阿含經》T125
-
+> Approved
 **English** (own draft from the Chinese)
 Hatred by hatred never rests;
 This has always been the way.
@@ -159,7 +159,7 @@ Ekottara Āgama T125
 **Chinese (source)**
 云何為三？施為福業，平等為福業，思惟為福業。
 《增壹阿含經》T125
-
+> Approved
 **English** (own draft from the Chinese)
 What are the three?
 Giving is a work of merit,
@@ -172,7 +172,7 @@ Ekottara Āgama T125
 **Chinese (source)**
 眾施經施勝、眾味道味勝、眾樂法樂勝，愛盡勝眾苦。
 《法句經》T210
-
+> Approved
 **English** (own draft from the Chinese)
 Of all gifts, the gift of the sūtras is best;
 Of all flavors, the flavor of the path;

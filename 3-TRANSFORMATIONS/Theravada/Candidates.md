@@ -11,7 +11,7 @@ None yet.
 ## Candidate · Sutta Nipāta 1.4:7 · Speech
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: sati me phālapācanaṁ.
 **Source:** Pali Canon › Sutta Nipāta 1.4:7 · [snp1.4](https://suttacentral.net/snp1.4) · Kasibhāradvājasutta (Sutta Nipāta 1.4)
-
+> Approved
 **Pali**
 Kāyagutto vacīgutto,
 āhāre udare yato;
@@ -28,7 +28,7 @@ Sutta Nipāta 1.4:7
 
 ## Candidate · Udāna 3.10:9 · Happiness & Peace
 **Source:** Pali Canon › Udāna 3.10:9 · [ud3.10](https://suttacentral.net/ud3.10) · Lokasutta (Udāna 3.10)
-
+> Approved
 **Pali**
 Tassa nibbutassa bhikkhuno,
 Anupādā punabbhavo na hoti;
@@ -45,7 +45,7 @@ Udāna 3.10:9
 
 ## Candidate · Itivuttaka 42:3 · Conscience
 **Source:** Pali Canon › Itivuttaka 42:3 · [iti42](https://suttacentral.net/iti42) · Sukkadhammasutta (Itivuttaka 42)
-
+> Approved
 **Pali**
 “Yesañce hiriottappaṁ,
 sabbadā ca na vijjati;
@@ -63,7 +63,7 @@ Itivuttaka 42:3
 ## Candidate · Saṁyutta Nikāya 22.76:10 · Self-mastery
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: tasmiṁ aparapaccayā.
 **Source:** Pali Canon › Saṁyutta Nikāya 22.76:10 · [sn22.76](https://suttacentral.net/sn22.76) · Arahantasutta (Saṁyutta Nikāya 22.76)
-
+> Approved
 **Pali**
 Vidhāsu na vikampanti,
 vippamuttā punabbhavā;
@@ -80,7 +80,7 @@ Saṁyutta Nikāya 22.76:10
 
 ## Candidate · Dhammapada 55 · Virtue & Conduct
 **Source:** Pali Canon › Dhammapada 55 · 4. Pupphavagga
-
+> Approved
 **Pali**
 Candanaṁ tagaraṁ vāpi,
 uppalaṁ atha vassikī;
@@ -98,7 +98,7 @@ Dhammapada 55
 ## Candidate · Sutta Nipāta 4.13:19 · Purity
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: Anuggaho uggahaṇanti maññe.
 **Source:** Pali Canon › Sutta Nipāta 4.13:19 · [snp4.13](https://suttacentral.net/snp4.13) · Mahābyūhasutta (Sutta Nipāta 4.13)
-
+> Approved
 **Pali**
 Pubbāsave hitvā nave akubbaṁ,
 Na chandagū nopi nivissavādī;
@@ -116,7 +116,7 @@ Sutta Nipāta 4.13:19
 ## Candidate · Saṁyutta Nikāya 6.14:10 · Heedfulness
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: naḷāgāraṁva kuñjaro.
 **Source:** Pali Canon › Saṁyutta Nikāya 6.14:10 · [sn6.14](https://suttacentral.net/sn6.14) · Aruṇavatīsutta (Saṁyutta Nikāya 6.14)
-
+> Approved
 **Pali**
 Yo imasmiṁ dhammavinaye,
 appamatto vihassati;
@@ -133,7 +133,7 @@ Saṁyutta Nikāya 6.14:10
 
 ## Candidate · Itivuttaka 88:3 · Craving
 **Source:** Pali Canon › Itivuttaka 88:3 · [iti88](https://suttacentral.net/iti88) · Antarāmalasutta (Itivuttaka 88)
-
+> Approved
 **Pali**
 “Anatthajanano lobho,
 lobho cittappakopano;
@@ -151,7 +151,7 @@ Itivuttaka 88:3
 ## Candidate · Aṅguttara Nikāya 3.128:8 · Fools & Ignorance
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: vighātasseva bhāgavā.
 **Source:** Pali Canon › Aṅguttara Nikāya 3.128:8 · [an3.128](https://suttacentral.net/an3.128) · Kaṭuviyasutta (Aṅguttara Nikāya 3.128)
-
+> Approved
 **Pali**
 Gāme vā yadi vāraññe,
 aladdhā samathamattano;

@@ -74,6 +74,7 @@ Nandika sūtra
 
 ## Toh 276 Not Forsaking the Buddha · Honoring Bodhisattvas
 **Source:** Tibetan Kangyur (Degé) › Toh 276 · folio `p96` · spoken by the Buddha
+> Approved
 **Tibetan title:** འཕགས་པ་སངས་རྒྱས་མི་སྤང་བ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
 བདེ་བར་གཤེགས་པ་གང་ཞིག་མཆོད་བྱ་དང་།
 དེ་ལ་གང་ཞིག་ཕྱག་ཀྱང་འཚལ་འདོད་པ།
@@ -91,6 +92,7 @@ _Check: Sanskrit read from the colophon (ཨཱརྱ་བུད་དྷཱ་
 
 ## Toh 159 The Questions of Brahmadatta · Signs of Jealousy
 **Source:** Tibetan Kangyur (Degé) › Toh 159 · folio `p37` · spoken by the Buddha
+> Approved
 **Tibetan title:** འཕགས་པ་ཚངས་པས་བྱིན་གྱིས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
 ཁྭ་ལྟར་སྐྲུ་ཞིང་མ་བསྡམས་མུ་ཅོར་སྨྲ།
 འཇིག་རྟེན་མཁྱེན་རྣམས་བསྟན་ལ་གུས་པ་མེད།
@@ -106,6 +108,7 @@ Brahmadattaparipṛcchā sūtra
 
 ## Toh 214 Advice to a King (1) · Nirvāṇa
 **Source:** Tibetan Kangyur (Degé) › Toh 214 · folio `p420` · spoken by the Buddha
+> Approved
 **Tibetan title:** རྒྱལ་པོ་ལ་གདམས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
 མྱ་ངན་འདས་པ་ཞི་བ་བདེ་བའི་མཆོག།
 རྣམ་རྟོག་བདག་ཏུ་འཛིན་དང་ཉོན་མོངས་མེད།
@@ -121,6 +124,7 @@ Rājadeśa sūtra
 
 ## Toh 245 The Sections of Dharma · The Impure Body
 **Source:** Tibetan Kangyur (Degé) › Toh 245 · folio `p66` · spoken by the Buddha
+> Approved
 **Tibetan title:** འཕགས་པ་ཆོས་ཀྱི་ཕུང་པོ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
 ལུས་ནི་མི་གཙང་ལས་བྱུང་སྟེ།
 རྟག་ཏུ་སྲོག་ཆགས་རྣམས་ཀྱང་གནས།
@@ -136,6 +140,7 @@ Dharmaskandha sūtra
 
 ## Toh 196 The Dwelling Place of Mañjuśrī · Mere Convention
 **Source:** Tibetan Kangyur (Degé) › Toh 196 · folio `p542` · spoken by the Buddha
+> Approved
 **Tibetan title:** འཕགས་པ་འཇམ་དཔལ་གནས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
 འདས་པ་དག་དང་མ་འོངས་དང་།
 ད་ལྟར་བྱུང་ཆོས་བརྗོད་པ་ནི།
@@ -151,6 +156,7 @@ Mañjuśrīvihāra sūtra
 
 ## Toh 180 Teaching How All Phenomena Are without Origin · Nature of Desire
 **Source:** Tibetan Kangyur (Degé) › Toh 180 · folio `p541` · spoken by the Buddha
+> Approved
 **Tibetan title:** འཕགས་པ་ཆོས་ཐམས་ཅད་འབྱུང་བ་མེད་པར་བསྟན་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
 འདོད་ཆགས་ཞེ་སྡང་འཁྲུག་པ་མེད་ཚུལ་དུ།
 གང་ཞིག་བྱང་ཆུབ་མཆོག་ཏུ་འཚང་རྒྱ་བར།
@@ -168,6 +174,7 @@ _Check: Lines 3–4 are doctrinally dense; this is the first stanza of a run of 
 
 ## Toh 100 The Ornament of the Light of Awareness That Enters the Domain of All Buddhas · The Unborn Tathāgata
 **Source:** Tibetan Kangyur (Degé) › Toh 100 · folio `p570` · spoken by the Buddha
+> Approved
 **Tibetan title:** འཕགས་པ་སངས་རྒྱས་ཐམས་ཅད་ཀྱི་ཡུལ་ལ་འཇུག་པའི་ཡེ་ཤེས་སྣང་བའི་རྒྱན་ཅེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
 དེ་བཞིན་གཤེགས་པ་རྟག་ཏུ་སྐྱེ་མེད་ཆོས།
 ཆོས་རྣམས་ཀུན་ཀྱང་བདེ་བར་གཤེགས་དང་འདྲ།
@@ -185,6 +192,7 @@ _Check: The sūtra name is very long; you may want a short name that is easier o
 
 ## Toh 263 The Acceptance That Tames Beings with the Sky-Colored Method of Perfect Conduct · Seeking the Dharma
 **Source:** Tibetan Kangyur (Degé) › Toh 263 · folio `p275` · spoken by the Buddha
+> Approved
 **Tibetan title:** འཕགས་པ་ཡང་དག་པར་སྤྱོད་པའི་ཚུལ་ནམ་མཁའི་མདོག་གིས་འདུལ་བའི་བཟོད་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
 སེམས་ཅན་ཇི་སྙེད་འདིར་ནི་ཀུན་ལྷགས་པ།
 བྱང་ཆུབ་འདོད་རྣམས་ཡོངས་སུ་ཆོས་ཚོལ་ན།
