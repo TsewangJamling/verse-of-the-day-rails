@@ -53,20 +53,20 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 - Week 2 (Jan 2027): 6 Jan, 7 Jan, 8 Jan, 9 Jan, 10 Jan, 11 Jan, 12 Jan
 - Week 3 (Jan 2027): 13 Jan, 14 Jan, 15 Jan, 16 Jan, 17 Jan, 18 Jan, 19 Jan
 
-## Approved, waiting for a week (0)
+## Approved, waiting for a week (9)
 
+- Sutta Nipāta 1.4:7 · Speech · ⏳ to translate
+- Udāna 3.10:9 · Happiness & Peace · ⏳ to translate
+- Itivuttaka 42:3 · Impermanence & Death · ⏳ to translate
+- Saṁyutta Nikāya 22.76:10 · Self-mastery · ⏳ to translate
+- Dhammapada 55 · Virtue & Conduct · ⏳ to translate
+- Sutta Nipāta 4.13:19 · Purity · ⏳ to translate
+- Saṁyutta Nikāya 6.14:10 · Heedfulness · ⏳ to translate
+- Itivuttaka 88:3 · Craving · ⏳ to translate
+- Aṅguttara Nikāya 3.128:8 · Fools & Ignorance · ⏳ to translate
 
-## To decide (9)
+## To decide (0)
 
-- Sutta Nipāta 1.4:7 · Speech
-- Udāna 3.10:9 · Happiness & Peace
-- Itivuttaka 42:3 · Impermanence & Death
-- Saṁyutta Nikāya 22.76:10 · Self-mastery
-- Dhammapada 55 · Virtue & Conduct
-- Sutta Nipāta 4.13:19 · Purity
-- Saṁyutta Nikāya 6.14:10 · Heedfulness
-- Itivuttaka 88:3 · Craving
-- Aṅguttara Nikāya 3.128:8 · Fools & Ignorance
 
 ## On hold (1)
 

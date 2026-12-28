@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
+                "file": "3-TRANSFORMATIONS/Mahayana/Week 52 (Dec 2026).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,17 +35,24 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Candidates"
+              "title": "Week 52 (Dec 2026)"
             }
           },
           {
             "id": "5dafc6569368393b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Translations/en-toh100-84000.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "en-toh100-84000"
             }
           }
         ],
@@ -238,13 +245,14 @@
   },
   "active": "4a0d9112aebdecc9",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
+    "1-SOURCES/Translations/en-toh100-84000.md",
     "3-TRANSFORMATIONS/Theravada/Candidates.md",
     "3-TRANSFORMATIONS/Mahayana/Candidates.md",
     "3-TRANSFORMATIONS/Mahayana/Week 52 (Dec 2026).md",
     "3-TRANSFORMATIONS/Vajrayana/Week 52 (Dec 2026).md",
     "3-TRANSFORMATIONS/Theravada/Week 52 (Dec 2026).md",
     "3-TRANSFORMATIONS/Theravada/Week 51 (Dec 2026).md",
-    "3-TRANSFORMATIONS/Vajrayana/Candidates.md",
     "1-SOURCES/Text/Tibetan Source Text/bo-toh26.md",
     "3-TRANSFORMATIONS/Mahayana/Week 51 (Dec 2026).md",
     "3-TRANSFORMATIONS/Used Index.md",
@@ -264,7 +272,6 @@
     "3-TRANSFORMATIONS/Vajrayana/On Hold/Held.md",
     "3-TRANSFORMATIONS/Vajrayana/Rejected/Rejected.md",
     "3-TRANSFORMATIONS/Theravada/Rejected/Rejected.md",
-    "3-TRANSFORMATIONS/Theravada/On Hold/Held.md",
     "Untitled.canvas",
     "Untitled 1.canvas",
     "4-SYSTEM/hooks/post-commit",

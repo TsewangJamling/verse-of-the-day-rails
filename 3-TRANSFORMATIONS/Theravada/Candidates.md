@@ -4,11 +4,7 @@ Verses for the coming weeks. Under **To decide**, type `> Approved`, `> On hold`
 
 # Approved (ready for a week)
 
-None yet.
-
-# To decide
-
-## Candidate · Sutta Nipāta 1.4:7 · Speech
+## Approved · Sutta Nipāta 1.4:7 · Speech
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: sati me phālapācanaṁ.
 **Source:** Pali Canon › Sutta Nipāta 1.4:7 · [snp1.4](https://suttacentral.net/snp1.4) · Kasibhāradvājasutta (Sutta Nipāta 1.4)
 > Approved
@@ -26,7 +22,7 @@ I use truth as my scythe,
 And gentleness is my release.
 Sutta Nipāta 1.4:7
 
-## Candidate · Udāna 3.10:9 · Happiness & Peace
+## Approved · Udāna 3.10:9 · Happiness & Peace
 **Source:** Pali Canon › Udāna 3.10:9 · [ud3.10](https://suttacentral.net/ud3.10) · Lokasutta (Udāna 3.10)
 > Approved
 **Pali**
@@ -43,7 +39,7 @@ Victorious in battle, such a one has defeated Māra;
 They’ve gone beyond all states of existence.
 Udāna 3.10:9
 
-## Candidate · Itivuttaka 42:3 · Conscience
+## Approved · Itivuttaka 42:3 · Conscience
 **Source:** Pali Canon › Itivuttaka 42:3 · [iti42](https://suttacentral.net/iti42) · Sukkadhammasutta (Itivuttaka 42)
 > Approved
 **Pali**
@@ -60,7 +56,7 @@ Have lost their bright roots,
 And fare on in birth and death.
 Itivuttaka 42:3
 
-## Candidate · Saṁyutta Nikāya 22.76:10 · Self-mastery
+## Approved · Saṁyutta Nikāya 22.76:10 · Self-mastery
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: tasmiṁ aparapaccayā.
 **Source:** Pali Canon › Saṁyutta Nikāya 22.76:10 · [sn22.76](https://suttacentral.net/sn22.76) · Arahantasutta (Saṁyutta Nikāya 22.76)
 > Approved
@@ -78,7 +74,7 @@ They’ve reached the level of the tamed,
 In the world, they’re the winners.
 Saṁyutta Nikāya 22.76:10
 
-## Candidate · Dhammapada 55 · Virtue & Conduct
+## Approved · Dhammapada 55 · Virtue & Conduct
 **Source:** Pali Canon › Dhammapada 55 · 4. Pupphavagga
 > Approved
 **Pali**
@@ -95,7 +91,7 @@ Or lotus or jasmine—
 The fragrance of virtue is supreme.
 Dhammapada 55
 
-## Candidate · Sutta Nipāta 4.13:19 · Purity
+## Approved · Sutta Nipāta 4.13:19 · Purity
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: Anuggaho uggahaṇanti maññe.
 **Source:** Pali Canon › Sutta Nipāta 4.13:19 · [snp4.13](https://suttacentral.net/snp4.13) · Mahābyūhasutta (Sutta Nipāta 4.13)
 > Approved
@@ -113,7 +109,7 @@ That attentive one is released from views,
 Not clinging to the world, nor reproaching themselves.
 Sutta Nipāta 4.13:19
 
-## Candidate · Saṁyutta Nikāya 6.14:10 · Heedfulness
+## Approved · Saṁyutta Nikāya 6.14:10 · Heedfulness
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: naḷāgāraṁva kuñjaro.
 **Source:** Pali Canon › Saṁyutta Nikāya 6.14:10 · [sn6.14](https://suttacentral.net/sn6.14) · Aruṇavatīsutta (Saṁyutta Nikāya 6.14)
 > Approved
@@ -131,7 +127,7 @@ Giving up transmigration through rebirths,
 Will make an end of suffering.
 Saṁyutta Nikāya 6.14:10
 
-## Candidate · Itivuttaka 88:3 · Craving
+## Approved · Itivuttaka 88:3 · Craving
 **Source:** Pali Canon › Itivuttaka 88:3 · [iti88](https://suttacentral.net/iti88) · Antarāmalasutta (Itivuttaka 88)
 > Approved
 **Pali**
@@ -148,7 +144,7 @@ That person doesn’t recognize
 The danger that arises within.
 Itivuttaka 88:3
 
-## Candidate · Aṅguttara Nikāya 3.128:8 · Fools & Ignorance
+## Approved · Aṅguttara Nikāya 3.128:8 · Fools & Ignorance
 ⚠ speaker unclear: check the Buddha is speaking. Lead-in: vighātasseva bhāgavā.
 **Source:** Pali Canon › Aṅguttara Nikāya 3.128:8 · [an3.128](https://suttacentral.net/an3.128) · Kaṭuviyasutta (Aṅguttara Nikāya 3.128)
 > Approved
@@ -165,3 +161,7 @@ If they don’t find serenity in themselves,
 The fool, the simpleton departs,
 Honored only by flies.
 Aṅguttara Nikāya 3.128:8
+
+# To decide
+
+None. Ask Claude for more candidates.
