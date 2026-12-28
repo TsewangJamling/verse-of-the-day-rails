@@ -9,6 +9,13 @@ Kept by `4-SYSTEM/Skills/check_used.py --update` after every Week note is built.
 
 | Week | Day | Date | Reference | Theme | Opening |
 | --- | --- | --- | --- | --- | --- |
+| Week 1 (Jan 2027) | 27 | 30/12/2026 | Sutta Nipāta 1.4:7 | Speech | Kāyagutto vacīgutto |
+| Week 1 (Jan 2027) | 28 | 31/12/2026 | Udāna 3.10:9 | Happiness & Peace | Tassa nibbutassa bhikkhuno |
+| Week 1 (Jan 2027) | 29 | 01/01/2027 | Itivuttaka 42:3 | Conscience | “Yesañce hiriottappaṁ |
+| Week 1 (Jan 2027) | 30 | 02/01/2027 | Saṁyutta Nikāya 22.76:10 | Self-mastery | Vidhāsu na vikampanti |
+| Week 1 (Jan 2027) | 31 | 03/01/2027 | Dhammapada 55 | Virtue & Conduct | Candanaṁ tagaraṁ vāpi |
+| Week 1 (Jan 2027) | 32 | 04/01/2027 | Sutta Nipāta 4.13:19 | Purity | Pubbāsave hitvā nave akubbaṁ |
+| Week 1 (Jan 2027) | 33 | 05/01/2027 | Saṁyutta Nikāya 6.14:10 | Heedfulness | Yo imasmiṁ dhammavinaye |
 | Week 49 (Dec 2026) | 1 | 04/12/2026 | Dīgha Nikāya 31:4 | Speech | “Pāṇātipāto adinnādānaṁ |
 | Week 49 (Dec 2026) | 2 | 05/12/2026 | Itivuttaka 26:4 | Generosity | Vineyya maccheramalaṁ |
 | Week 49 (Dec 2026) | 3 | 06/12/2026 | Dhammapada 168 | Virtue & Conduct | Uttiṭṭhe nappamajjeyya |

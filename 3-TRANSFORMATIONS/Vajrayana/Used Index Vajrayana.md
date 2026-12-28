@@ -9,6 +9,13 @@ Kept by `4-SYSTEM/Skills/check_used.py --update` after every Week note is built.
 
 | Week | Day | Date | Reference | Theme | Opening |
 | --- | --- | --- | --- | --- | --- |
+| Week 1 (Jan 2027) | 1 | 30/12/2026 | Toh 125 The Gold Sūtra | Pure Awakening Mind | བྱང་ཆུབ་སེམས་ཉིད་རྣམ་པར་དག |
+| Week 1 (Jan 2027) | 2 | 31/12/2026 | Toh 310 The Sūtra on Impermanence | Impermanence | ཀྱེ་མ་འདུ་བྱེད་རྣམས་མི་རྟག |
+| Week 1 (Jan 2027) | 3 | 01/01/2027 | Toh 145 The Dhāraṇī of the Jewel Torch | Listening with Humility | ཡོན་ཏན་ཕ་རོལ་ཕྱིན་པ་དེ་དག་གི |
+| Week 1 (Jan 2027) | 4 | 02/01/2027 | Toh 159 The Questions of Brahmadatta | Signs of Jealousy | ཁྭ་ལྟར་སྐྲུ་ཞིང་མ་བསྡམས་མུ་ཅོར་སྨྲ |
+| Week 1 (Jan 2027) | 5 | 03/01/2027 | Toh 276 Not Forsaking the Buddha | Honoring Bodhisattvas | བདེ་བར་གཤེགས་པ་གང་ཞིག་མཆོད་བྱ་དང་ |
+| Week 1 (Jan 2027) | 6 | 04/01/2027 | Toh 245 The Sections of Dharma | The Impure Body | ལུས་ནི་མི་གཙང་ལས་བྱུང་སྟེ |
+| Week 1 (Jan 2027) | 7 | 05/01/2027 | Toh 214 Advice to a King (1) | Nirvāṇa | མྱ་ངན་འདས་པ་ཞི་བ་བདེ་བའི་མཆོག |
 | Week 49 (Dec 2026) | 1 | 04/12/2026 | Toh 269 Dispelling the Darkness of the Ten Directions | Equanimity & Compassion | རྟག་ཏུ་སེམས་ཅན་ཐམས་ཅད་ལ |
 | Week 49 (Dec 2026) | 2 | 05/12/2026 | Toh 207 The Strength of the Elephant | Wisdom | ཐམས་ཅད་མཁྱེན་པ་བླ་མེད་པའི |
 | Week 49 (Dec 2026) | 3 | 06/12/2026 | Toh 152 The Questions of Sāgaramati | Virtue & Conduct | ལུས་དང་ངག་རྣམས་དང་ནི་ཡིད་བསྡམས་ཤིང་ |

@@ -9,6 +9,13 @@ Kept by `4-SYSTEM/Skills/check_used.py --update` after every Week note is built.
 
 | Week | Day | Date | Reference | Theme | Opening |
 | --- | --- | --- | --- | --- | --- |
+| Week 1 (Jan 2027) | 1 | 30/12/2026 | 法句經 Dharmapada T210 | Gift of Dharma | 眾施經施勝眾味道味勝… |
+| Week 1 (Jan 2027) | 2 | 31/12/2026 | 八大人覺經 Sūtra on the Eight Realizations T779 | Contentment | 心無厭足唯得多求增長… |
+| Week 1 (Jan 2027) | 3 | 01/01/2027 | 增壹阿含經 Ekottara Āgama T125 | Non-hatred | 怨怨不休息自古有此法… |
+| Week 1 (Jan 2027) | 4 | 02/01/2027 | 金剛經 Diamond Sūtra T235 | Non-attachment | 不應住色生心不應住聲… |
+| Week 1 (Jan 2027) | 5 | 03/01/2027 | 佛遺教經 Sūtra of Bequeathed Teachings T389 | Virtue | 若人能持淨戒是則能有… |
+| Week 1 (Jan 2027) | 6 | 04/01/2027 | 法句經 Dharmapada T210 | Diligence | 若人壽百歲邪學志不善… |
+| Week 1 (Jan 2027) | 7 | 05/01/2027 | 阿彌陀經 Amitābha Sūtra T366 | Faith | 是故舍利弗諸善男子善… |
 | Week 49 (Dec 2026) | 1 | 04/12/2026 | 法句經 Dharmapada T210 | Virtue & Conduct | 諸惡莫作諸善奉行自淨… |
 | Week 49 (Dec 2026) | 2 | 05/12/2026 | 金剛般若波羅蜜經 Diamond Sūtra T235 | Impermanence & Emptiness | 一切有為法如夢幻泡影… |
 | Week 49 (Dec 2026) | 3 | 06/12/2026 | 佛遺教經 Sūtra of Bequeathed Teachings T389 | Contentment & Letting go | 知足之人雖臥地上猶為… |

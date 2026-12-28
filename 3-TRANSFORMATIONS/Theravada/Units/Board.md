@@ -46,27 +46,40 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 - Mon 28 Dec 2026 · Day 25 · Dhammapada 75 · Dhamma & Teachers
 - Tue 29 Dec 2026 · Day 26 · Sutta Nipāta 5.14:7 · Meditation
 
+### Week 1 (Jan 2027) · 30 Dec 2026 to 5 Jan 2027
+
+- Wed 30 Dec 2026 · Day 27 · Sutta Nipāta 1.4:7 · Speech
+- Thu 31 Dec 2026 · Day 28 · Udāna 3.10:9 · Happiness & Peace
+- Fri 1 Jan 2027 · Day 29 · Itivuttaka 42:3 · Impermanence & Death
+- Sat 2 Jan 2027 · Day 30 · Saṁyutta Nikāya 22.76:10 · Self-mastery
+- Sun 3 Jan 2027 · Day 31 · Dhammapada 55 · Virtue & Conduct
+- Mon 4 Jan 2027 · Day 32 · Sutta Nipāta 4.13:19 · Purity
+- Tue 5 Jan 2027 · Day 33 · Saṁyutta Nikāya 6.14:10 · Heedfulness
+
 ## Open days
 
 - Week 52 (Dec 2026): full
-- Week 1 (Jan 2027): 30 Dec, 31 Dec, 1 Jan, 2 Jan, 3 Jan, 4 Jan, 5 Jan
+- Week 1 (Jan 2027): full
 - Week 2 (Jan 2027): 6 Jan, 7 Jan, 8 Jan, 9 Jan, 10 Jan, 11 Jan, 12 Jan
 - Week 3 (Jan 2027): 13 Jan, 14 Jan, 15 Jan, 16 Jan, 17 Jan, 18 Jan, 19 Jan
 
-## Approved, waiting for a week (9)
+## Approved, waiting for a week (2)
 
-- Sutta Nipāta 1.4:7 · Speech · ⏳ to translate
-- Udāna 3.10:9 · Happiness & Peace · ⏳ to translate
-- Itivuttaka 42:3 · Impermanence & Death · ⏳ to translate
-- Saṁyutta Nikāya 22.76:10 · Self-mastery · ⏳ to translate
-- Dhammapada 55 · Virtue & Conduct · ⏳ to translate
-- Sutta Nipāta 4.13:19 · Purity · ⏳ to translate
-- Saṁyutta Nikāya 6.14:10 · Heedfulness · ⏳ to translate
-- Itivuttaka 88:3 · Craving · ⏳ to translate
-- Aṅguttara Nikāya 3.128:8 · Fools & Ignorance · ⏳ to translate
+- Itivuttaka 88:3 · Craving
+- Aṅguttara Nikāya 3.128:8 · Fools & Ignorance
 
-## To decide (0)
+## To decide (10)
 
+- Dhammapada 106 · Generosity
+- Dhammapada 204 · Happiness & Peace
+- Saṁyutta Nikāya 7.11:6 · Effort
+- Saṁyutta Nikāya 2.3:3 · Anger & Forbearance
+- Sutta Nipāta 2.4:9 · Dhamma & Teachers
+- Sutta Nipāta 2.3:3 · Friends & Company
+- Aṅguttara Nikāya 5.35:2 · Self-mastery
+- Udāna 4.4:10 · Craving
+- Udāna 5.1:6 · Wisdom
+- Itivuttaka 41:4 · Wisdom
 
 ## On hold (1)
 

@@ -4,25 +4,6 @@ Best candidates for the coming weeks. Claude proposes; only you approve. Under *
 
 # Approved (ready for a week)
 
-None yet.
-
-# To decide
-
-## Dharmapada T210 · Diligence
-**Source:** Chinese Canon › 《法句經》T210 · 2教學品 · `lgT04p0559c1001`
-> Approved
-**Chinese (source)**
-若人壽百歲，邪學志不善，不如生一日，精進受正法。
-《法句經》T210
-
-**English** (own draft from the Chinese)
-Though one live a hundred years
-With wrong learning and an unwholesome aim,
-Better to live a single day
-Striving to receive the true Dharma.
-Dharmapada T210
-
-
 ## Dharmapada T210 · Self-mastery
 **Source:** Chinese Canon › 《法句經》T210 · 25忿怒品 · `lgT04p0568a0801`
 > Approved
@@ -35,7 +16,6 @@ One who can restrain anger, like stopping a runaway cart,
 Is a good charioteer:
 They leave the dark and enter the light.
 Dharmapada T210
-
 
 ## Dharmapada T210 · Good Teachers
 **Source:** Chinese Canon › 《法句經》T210 · 34沙門品 · `lgT04p0572a0601`
@@ -51,19 +31,6 @@ The wise grow into maturity,
 Cross over suffering and gain joy.
 Dharmapada T210
 
-## Diamond Sūtra T235 · Non-attachment
-**Source:** Chinese Canon › 《金剛經》T235 · 金剛般若波羅蜜經 · `pT08p0749c2011`
-**Chinese (source)**
-不應住色生心，不應住聲、香、味、觸、法生心，應無所住而生其心。
-《金剛經》T235
-> Approved
-**English** (own draft from the Chinese)
-Let the mind not settle on form,
-Nor settle on sound, smell, taste, touch or thought;
-Let it arise
-Without settling anywhere.
-Diamond Sūtra T235
-
 ## Diamond Sūtra T235 · Knowing Minds
 **Source:** Chinese Canon › 《金剛經》T235 · 金剛般若波羅蜜經 · `pT08p0751b2410`
 **Chinese (source)**
@@ -75,45 +42,6 @@ In all those lands, however many kinds of mind
 Beings may have,
 The Tathāgata knows them all.
 Diamond Sūtra T235
-
-## Amitābha Sūtra T366 · Faith
-**Source:** Chinese Canon › 《阿彌陀經》T366 · 佛說阿彌陀經 · `pT12p0348a1301`
-**Chinese (source)**
-是故舍利弗！諸善男子、善女人若有信者，應當發願生彼國土。
-《阿彌陀經》T366
-> Approved
-**English** (own draft from the Chinese)
-Therefore, Śāriputra,
-Good sons and good daughters who have faith
-Should make the vow
-To be born in that land.
-Amitābha Sūtra T366
-
-## Sūtra on the Eight Realizations T779 · Contentment
-**Source:** Chinese Canon › 《八大人覺經》T779 · 佛說八大人覺經 · `pT17p0715b1201`
-**Chinese (source)**
-心無厭足，唯得多求，增長罪惡；菩薩不爾，常念知足，安貧守道，唯慧是業。
-《八大人覺經》T779
-> Approved
-**English** (own draft from the Chinese)
-A mind never satisfied only seeks more, and sin grows.
-Bodhisattvas are not so:
-They keep contentment in mind,
-Live simply, hold to the path, and make wisdom their work.
-Sūtra on the Eight Realizations T779
-
-## Sūtra of Bequeathed Teachings T389 · Virtue
-**Source:** Chinese Canon › 《佛遺教經》T389 · 佛垂般涅槃略說教誡經 · `pT12p1110c1701`
-**Chinese (source)**
-若人能持淨戒，是則能有善法；若無淨戒，諸善功德皆不得生。
-《佛遺教經》T389
-> Approved
-**English** (own draft from the Chinese)
-One who can keep pure conduct
-Can have all good qualities;
-Without pure conduct,
-No good merit can arise.
-Sūtra of Bequeathed Teachings T389
 
 ## Lotus Sūtra T262 · Healing
 **Source:** Chinese Canon › 《法華經》T262 · 妙法蓮華經 · `pT09p0043a0701`
@@ -141,19 +69,6 @@ It is hard to hear,
 And hard to receive with faith.
 Lotus Sūtra T262
 
-## Ekottara Āgama T125 · Non-hatred
-**Source:** Chinese Canon › 《增壹阿含經》T125 · 增壹阿含經 · `pT02p0627b2501`
-**Chinese (source)**
-怨怨不休息，自古有此法，無怨能勝怨，此法終不朽。
-《增壹阿含經》T125
-> Approved
-**English** (own draft from the Chinese)
-Hatred by hatred never rests;
-This has always been the way.
-By freedom from hatred, hatred is overcome;
-This law never fades.
-Ekottara Āgama T125
-
 ## Ekottara Āgama T125 · Merit
 **Source:** Chinese Canon › 《增壹阿含經》T125 · 增壹阿含經 · `pT02p0602b1302`
 **Chinese (source)**
@@ -167,15 +82,105 @@ Equanimity is a work of merit,
 Reflection is a work of merit.
 Ekottara Āgama T125
 
-## Dharmapada T210 · Gift of Dharma
-**Source:** Chinese Canon › 《法句經》T210 · 法句經 · `lgT04p0571a0301`
+# To decide
+
+## Dharmapada T210 · Loving-kindness
+**Source:** Chinese Canon › 《法句經》T210 · `lgT04p0561b1701`
 **Chinese (source)**
-眾施經施勝、眾味道味勝、眾樂法樂勝，愛盡勝眾苦。
+若念慈心，無量不廢，生死漸薄，得利度世。
 《法句經》T210
-> Approved
+
 **English** (own draft from the Chinese)
-Of all gifts, the gift of the sūtras is best;
-Of all flavors, the flavor of the path;
-Of all joys, the joy of Dharma;
-And the end of craving surpasses every sorrow.
+If one keeps a mind of loving-kindness,
+Boundless and never given up,
+Birth and death wear thin,
+And one gains the benefit of crossing over.
 Dharmapada T210
+
+## Dharmapada T210 · Mindfulness
+**Source:** Chinese Canon › 《法句經》T210 · `lgT04p0568a0801`
+**Chinese (source)**
+除心惡念，思惟念道，節身慎言，守攝其心。
+《法句經》T210
+
+**English** (own draft from the Chinese)
+Clear evil thoughts from the mind,
+Keep your thinking on the path,
+Be restrained in body, careful in speech,
+And guard your heart.
+Dharmapada T210
+
+## Sūtra of Bequeathed Teachings T389 · Patience
+**Source:** Chinese Canon › 《佛遺教經》T389 · `pT12p1111b1001`
+**Chinese (source)**
+忍之為德，持戒苦行所不能及。
+《佛遺教經》T389
+
+**English** (own draft from the Chinese)
+The virtue of patience
+Is beyond the reach
+Even of keeping precepts and austerities.
+Sūtra of Bequeathed Teachings T389
+
+## Sūtra of Bequeathed Teachings T389 · Few Wants
+**Source:** Chinese Canon › 《佛遺教經》T389 · `pT12p1111b2801`
+**Chinese (source)**
+行少欲者，心則坦然無所憂畏，觸事有餘常無不足，有少欲者則有涅槃。
+《佛遺教經》T389
+
+**English** (own draft from the Chinese)
+One who has few wants is at ease, free of worry and fear,
+Always has enough and never lacks;
+With few wants there is nirvāṇa.
+Sūtra of Bequeathed Teachings T389
+
+## Lotus Sūtra T262 · Gentleness
+**Source:** Chinese Canon › 《法華經》T262 · `lgT09p0043b1201`
+**Chinese (source)**
+諸有修功德，柔和質直者，則皆見我身，在此而說法。
+《法華經》T262
+
+**English** (own draft from the Chinese)
+Those who cultivate merit,
+Who are gentle and upright,
+All see that I am here,
+Teaching the Dharma.
+Lotus Sūtra T262
+
+## Lotus Sūtra T262 · Respect
+**Source:** Chinese Canon › 《法華經》T262 · `lgT09p0038b2101`
+**Chinese (source)**
+十方大菩薩，愍眾故行道，應生恭敬心，是則我大師。
+《法華經》T262
+
+**English** (own draft from the Chinese)
+The great bodhisattvas of the ten directions
+Practice out of compassion for beings;
+One should respect them, thinking:
+These are my great teachers.
+Lotus Sūtra T262
+
+## Sūtra on the Eight Realizations T779 · Compassion
+**Source:** Chinese Canon › 《八大人覺經》T779 · `pT17p0715b2301`
+**Chinese (source)**
+發大乘心，普濟一切；願代眾生，受無量苦；令諸眾生，畢竟大樂。
+《八大人覺經》T779
+
+**English** (own draft from the Chinese)
+Set your heart on the Great Vehicle and help all beings;
+Wish to bear their countless sufferings for them,
+And bring all beings to complete joy.
+Sūtra on the Eight Realizations T779
+
+## Saṃyukta Āgama T99 · Effort
+**Source:** Chinese Canon › 《雜阿含經》T99 · `pT02p0294c1303`
+**Chinese (source)**
+汝等比丘正信非家，出家學道，當勤精進，讚歎精勤。
+《雜阿含經》T99
+
+**English** (own draft from the Chinese)
+Monks, you who have gone forth in true faith
+To train in the path
+Should strive with diligence
+And praise diligent effort.
+Saṃyukta Āgama T99

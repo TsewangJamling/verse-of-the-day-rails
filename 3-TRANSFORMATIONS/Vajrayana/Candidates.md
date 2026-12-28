@@ -4,56 +4,6 @@ Best candidates for the coming weeks. Claude proposes; only you approve. Under *
 
 # Approved (ready for a week)
 
-## Toh 125 The Gold Sūtra · Pure Awakening Mind
-**Source:** Tibetan Kangyur (Degé) › Toh 125 · folio `p587` · spoken by the Buddha
-**Tibetan title:** འཕགས་པ་གསེར་གྱི་མདོ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-> Approved
-བྱང་ཆུབ་སེམས་ཉིད་རྣམ་པར་དག།
-བདག་དང་གཞན་གྱི་དོན་ལ་བརྩོན།
-དངོས་མེད་ངོ་བོ་ཉིད་དུ་སྒོམ།
-ཤེས་རབ་སྐྱེ་བའི་རྒྱུ་ལ་མོས།།
-
-**English** (own draft from the Tibetan)
-The mind of awakening is utterly pure;
-Strive for the welfare of self and others.
-Meditate on it as having no substance of its own,
-And devote yourself to the cause that gives birth to wisdom.
-Suvarṇa sūtra
-
-## Toh 145 The Dhāraṇī of the Jewel Torch · Listening with Humility
-**Source:** Tibetan Kangyur (Degé) › Toh 145 · folio `p127` · spoken by the Buddha
-**Tibetan title:** འཕགས་པ་དཀོན་མཆོག་ཏ་ལ་ལའི་གཟུངས་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-> Approved
-ཡོན་ཏན་ཕ་རོལ་ཕྱིན་པ་དེ་དག་གི།
-ཡོན་ཏན་ཀུན་བཤད་ཐམས་ཅད་ང་ལས་ཉོན།
-ང་རྒྱལ་རྒྱགས་དང་བག་མེད་སྤང་བྱོས་ལ།
-དགའ་ཞིང་མགུ་བའི་ཡིད་ཀྱིས་མཉན་པར་གྱིས།།
-
-**English** (own draft from the Tibetan)
-Hear from me the virtues of all the perfections,
-Every one of them explained.
-Set aside pride, arrogance and heedlessness,
-And listen with a glad and joyful mind.
-Ratnolkā sūtra
-
-_Check: The colophon calls it a Mahāyāna sūtra, but its name contains “dhāraṇī”. If you would rather keep dhāraṇī texts out, please reject it._
-
-## Toh 310 The Sūtra on Impermanence · Impermanence
-**Source:** Tibetan Kangyur (Degé) › Toh 310 · folio `p315` · spoken by the Buddha
-**Tibetan title:** མི་རྟག་པ་ཉིད་ཀྱི་མདོ།
->Approved
-ཀྱེ་མ་འདུ་བྱེད་རྣམས་མི་རྟག།
-སྐྱེ་ཞིང་འཇིག་པའི་ཆོས་ཅན་ཡིན།
-སྐྱེ་ནས་འཇིག་པར་འགྱུར་བ་སྟེ།
-དེ་བས་ཉེ་བར་ཞི་བ་བདེ།།
-
-**English** (own draft from the Tibetan)
-Alas, all conditioned things are impermanent,
-Bound to arise and to decay;
-Having arisen, they come to an end;
-Their utter stilling is bliss.
-Anityatā sūtra
-
 ## Toh 334 The Sūtra of Nandika · Protecting Life
 **Source:** Tibetan Kangyur (Degé) › Toh 334 · folio `p542` · spoken by the Buddha
 **Tibetan title:** འཕགས་པ་དགའ་བ་ཅན་གྱི་མདོ།
@@ -70,73 +20,7 @@ As you guard your own beloved life,
 Guard the lives of others too.
 Nandika sūtra
 
-# To decide
-
-## Toh 276 Not Forsaking the Buddha · Honoring Bodhisattvas
-**Source:** Tibetan Kangyur (Degé) › Toh 276 · folio `p96` · spoken by the Buddha
-> Approved
-**Tibetan title:** འཕགས་པ་སངས་རྒྱས་མི་སྤང་བ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-བདེ་བར་གཤེགས་པ་གང་ཞིག་མཆོད་བྱ་དང་།
-དེ་ལ་གང་ཞིག་ཕྱག་ཀྱང་འཚལ་འདོད་པ།
-དེས་འདིར་བདེ་གཤེགས་སྲས་རྣམས་མཆོད་པར་བྱ།
-འདི་ནི་རྒྱལ་བ་རྣམས་ལ་མཆོད་པ་མཆོག།།
-
-**English** (own draft from the Tibetan)
-Whoever wishes to make offerings to the Sugata
-And to pay homage to him,
-Let them here make offerings to the Sugata’s children:
-This is the supreme offering to the victors.
-Buddhākṣepana sūtra
-
-_Check: Sanskrit read from the colophon (ཨཱརྱ་བུད་དྷཱ་ཀྵེ་པ་ན); the Tibetan title means “Not Forsaking the Buddha”, so please confirm._
-
-## Toh 159 The Questions of Brahmadatta · Signs of Jealousy
-**Source:** Tibetan Kangyur (Degé) › Toh 159 · folio `p37` · spoken by the Buddha
-> Approved
-**Tibetan title:** འཕགས་པ་ཚངས་པས་བྱིན་གྱིས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-ཁྭ་ལྟར་སྐྲུ་ཞིང་མ་བསྡམས་མུ་ཅོར་སྨྲ།
-འཇིག་རྟེན་མཁྱེན་རྣམས་བསྟན་ལ་གུས་པ་མེད།
-ཁེངས་པ་ཁྲེལ་མེད་རྟག་ཏུ་མི་འཐུན་པ།
-ཕྲག་དོག་ཟིལ་གནོན་རྟགས་ནི་འདི་རྣམས་ཡིན།།
-
-**English** (own draft from the Tibetan)
-Crafty like crows, they speak wildly and without restraint;
-They have no respect for the teaching of the world-knowers;
-Haughty, shameless, always discordant:
-These are the marks of those overcome by jealousy.
-Brahmadattaparipṛcchā sūtra
-
-## Toh 214 Advice to a King (1) · Nirvāṇa
-**Source:** Tibetan Kangyur (Degé) › Toh 214 · folio `p420` · spoken by the Buddha
-> Approved
-**Tibetan title:** རྒྱལ་པོ་ལ་གདམས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-མྱ་ངན་འདས་པ་ཞི་བ་བདེ་བའི་མཆོག།
-རྣམ་རྟོག་བདག་ཏུ་འཛིན་དང་ཉོན་མོངས་མེད།
-ངན་སོང་གསུམ་སོགས་བཀྲེས་སྐོམ་གྲང་དྲོ་དང་།
-སྐྱེ་རྒ་ན་འཆི་ལ་སོགས་སྡུག་བསྔལ་མེད།།
-
-**English** (own draft from the Tibetan)
-Nirvāṇa is peace, the highest bliss,
-Without conceptual thought, self-grasping or affliction;
-No three lower realms, no hunger, thirst, cold or heat,
-No birth, aging, sickness, death or any suffering.
-Rājadeśa sūtra
-
-## Toh 245 The Sections of Dharma · The Impure Body
-**Source:** Tibetan Kangyur (Degé) › Toh 245 · folio `p66` · spoken by the Buddha
-> Approved
-**Tibetan title:** འཕགས་པ་ཆོས་ཀྱི་ཕུང་པོ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
-ལུས་ནི་མི་གཙང་ལས་བྱུང་སྟེ།
-རྟག་ཏུ་སྲོག་ཆགས་རྣམས་ཀྱང་གནས།
-གཅིན་དང་རྟུག་པས་རབ་གང་ན།
-དེ་ལ་བྱིས་པ་རབ་ཏུ་ཆགས།།
-
-**English** (own draft from the Tibetan)
-The body arises from what is unclean
-And is always home to living creatures;
-Brimming with urine and excrement,
-It is there that the childish cling.
-Dharmaskandha sūtra
+_Check (28 Dec 2026): not used in a week yet. The Tibetan above begins with a narrative line and is missing the fourth line of the stanza. The Degé stanza is: སྲོག་གཅོད་རྡེག་དང་འཆིང་བ་རྣམ་སྤངས་ཏེ། སེམས་ཅན་དག་ལ་ཕན་ཞིང་སྙིང་བརྩེ་བ། བདག་གི་ཚེ་སྐྱབས་དགའ་བ་ཇི་ལྟ་བར། དེ་བཞིན་གཞན་རྣམས་ཀྱི་ནི་སྲོག་ཀྱང་བསྲུང་། Please confirm this correction._
 
 ## Toh 196 The Dwelling Place of Mañjuśrī · Mere Convention
 **Source:** Tibetan Kangyur (Degé) › Toh 196 · folio `p542` · spoken by the Buddha
@@ -207,3 +91,143 @@ Let all of you listen with one-pointed mind.
 Samyakcaryāvṛttagaganavarṇavinayakṣānti sūtra
 
 _Check: Sanskrit read from the colophon; the name is very long, so please choose a short name when you approve it._
+
+# To decide
+
+## Candidate · Toh 54 The Exposition on the Universal Gateway · Illusory Form
+**Source:** Tibetan Kangyur (Degé) › Toh 54 · folio `p374` · spoken by the Buddha
+**Tibetan title:** འཕགས་པ་ཀུན་ནས་སྒོའི་ལེའུ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
+གཟུགས་ནི་དབུ་བ་ལྟ་བུར་གསུངས།
+དེ་ལ་སྙིང་པོ་མི་རྙེད་དོ།
+སྙིང་པོ་མེད་ཕྱིར་གཟུང་མེད་ཕྱིར།
+དེས་ན་ཏིང་ངེ་འཛིན་ཅེས་བསྟན།
+
+**English** (own draft from the Tibetan)
+Form is said to be like foam:
+No essence can be found in it.
+Having no essence, it cannot be grasped;
+Therefore it is taught as absorption.
+Samantamukhaparivarta
+
+## Candidate · Toh 69 Inspiring Determination · Idle Talk
+**Source:** Tibetan Kangyur (Degé) › Toh 69 · folio `p291` · spoken by the Buddha
+**Tibetan title:** འཕགས་པ་ལྷག་པའི་བསམ་པ་བསྐུལ་བ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
+ཐོས་པས་རྒྱགས་ནས་གུས་པར་མི་འགྱུར་ཏེ།
+རྣམ་པར་འགྱེད་པའི་སྨྲ་བ་རྣམས་ལ་ཆགས།
+བརྗེད་པར་འགྱུར་ཞིང་ཤེས་བཞིན་མེད་པར་འགྱུར།
+སྨྲ་ལ་དགའ་བའི་ཉེས་པ་འདི་དག་གོ།།
+
+**English** (own draft from the Tibetan)
+Puffed up with learning, they grow disrespectful,
+And cling to words that stir up quarrels;
+They become forgetful and lose their alertness:
+Such are the faults of delighting in talk.
+Adhyāśayasaṃcodana sūtra
+
+## Candidate · Toh 73 King Udayana of Vatsa’s Questions · Caring for Parents
+**Source:** Tibetan Kangyur (Degé) › Toh 73 · folio `p422` · spoken by the Buddha
+**Tibetan title:** འཕགས་པ་བད་སའི་རྒྱལ་པོ་འཆར་བྱེད་ཀྱིས་ཞུས་པ་ཞེས་བྱ་བའི་ལེའུ།
+གང་དག་ཕ་མ་རྒས་པ་གསོ་བར་བྱེད་པ་ནི།
+དེ་དག་རྟག་ཏུ་བདེ་ཞིང་ཡིད་ཀྱང་བདེ་འགྱུར་ལ།
+འདི་ལ་ལྷ་དང་བཅས་པ་དང་ནི་དབང་པོ་དང་།
+དེ་བཞིན་འདི་ལ་ཚངས་པར་བཅས་པའི་རིགས་སུ་འགྱུར།།
+
+**English** (own draft from the Tibetan)
+Those who care for their aged parents
+Will always be happy and at ease in mind;
+Here they will belong to the company of gods and Indra,
+And even to the family of Brahmā.
+Udayanavatsarājaparipṛcchā
+
+## Candidate · Toh 142 Entering into Nonconceptuality · Non-conceptual Wisdom
+**Source:** Tibetan Kangyur (Degé) › Toh 142 · folio `p13` · spoken by the Buddha
+**Tibetan title:** འཕགས་པ་རྣམ་པར་མི་རྟོག་པར་འཇུག་པ་ཞེས་བྱ་བའི་གཟུངས།
+དམ་ཆོས་འདི་ལ་རྒྱལ་བའི་སྲས།
+རྣམ་པར་མི་རྟོག་བསམས་གྱུར་ན།
+རྣམ་རྟོག་བགྲོད་དཀའ་རྣམས་འདས་ཏེ།
+རིམ་གྱིས་མི་རྟོག་ཐོབ་པར་འགྱུར།།
+
+**English** (own draft from the Tibetan)
+When a child of the victors reflects, free of concepts,
+Upon this sacred Dharma,
+They pass beyond concepts so hard to cross
+And by degrees attain the non-conceptual.
+Avikalpapraveśa dhāraṇī
+
+_Check: The title calls this a dhāraṇī. Please reject it if you want dhāraṇī texts left out._
+
+## Candidate · Toh 166 The Questions of Rāṣṭrapāla · A True Monk
+**Source:** Tibetan Kangyur (Degé) › Toh 166 · folio `p350` · spoken by the Buddha
+**Tibetan title:** འཕགས་པ་ཡུལ་འཁོར་སྐྱོང་གིས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
+རྟག་ཏུ་བརྩོན་འགྲུས་ཕུན་སུམ་ཚོགས།
+གཅིག་པུ་དགོན་པར་གནས་བྱེད་དང་།
+འཇིག་རྟེན་ན་ནི་རྟེན་མེད་སེམས།
+དེ་ནི་དགེ་སློང་ཆོས་ཉིད་དོ།
+
+**English** (own draft from the Tibetan)
+Those who are always rich in diligence,
+Who dwell alone in the wilderness
+With minds that lean on nothing in the world:
+Such is the nature of a monk.
+Rāṣṭrapālaparipṛcchā
+
+## Candidate · Toh 182 The Perfection of Generosity · Truthfulness
+**Source:** Tibetan Kangyur (Degé) › Toh 182 · folio `p165` · spoken by the Buddha
+**Tibetan title:** འཕགས་པ་སྦྱིན་པའི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
+གནོད་སྦྱིན་འབྱུང་པོ་ཡན་ཆད་ཀྱང་།
+གང་ལ་བདེན་པར་སྨྲ་བ་སྡུག །
+ཤེས་རབ་ཅན་དེ་བརྫུན་ཚིག་གིས།
+ལུས་ཅན་རྣམས་ལ་སུན་མི་འབྱིན།
+
+**English** (own draft from the Tibetan)
+Even yakṣas and spirits
+Are fond of hearing the truth;
+So the wise one should not,
+With words of falsehood,
+Deceive any living being.
+Dānapāramitā sūtra
+
+## Candidate · Toh 192 The Prophecy of Kṣemavatī · Equanimity
+**Source:** Tibetan Kangyur (Degé) › Toh 192 · folio `p491` · spoken by the Buddha
+**Tibetan title:** འཕགས་པ་བདེ་ལྡན་མ་ལུང་བསྟན་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
+སེམས་ཅན་རྣམས་ལ་མི་མཉམ་སེམས།
+ངས་ནི་བསྒོམས་པར་མི་དྲན་ཏེ།
+རྟག་ཏུ་སེམས་ནི་མཉམ་གྱུར་པས།
+སངས་རྒྱས་ཉིད་ནི་ངས་བརྙེས་སོ།།
+
+**English** (own draft from the Tibetan)
+I do not recall ever having cultivated
+A partial mind toward living beings;
+With a mind forever even,
+I attained buddhahood itself.
+Kṣemavatīvyākaraṇa sūtra
+
+## Candidate · Toh 293 The Crest Insignia (2) · Fearlessness
+**Source:** Tibetan Kangyur (Degé) › Toh 293 · folio `p535` · spoken by the Buddha
+**Tibetan title:** མདོ་ཆེན་པོ་རྒྱལ་མཚན་དམ་པ་ཞེས་བྱ་བ།
+སངས་རྒྱས་ཆོས་དང་དགེ་འདུན་རྣམས།
+དེ་ལྟར་རྗེས་སུ་དྲན་བྱས་ན།
+འཇིགས་དང་བག་ཚ་སྤུ་ལྡང་བ།
+མེད་པར་འགྱུར་རོ་དགེ་སློང་དག །
+
+**English** (own draft from the Tibetan)
+If you keep in mind
+The Buddha, the Dharma and the Saṅgha,
+Fear, dread and hair standing on end
+Will be no more, O monks.
+Dhvajāgra mahāsūtra
+
+## Candidate · Toh 350 The Past Endeavor of Kanakavarṇa · Nothing Is Lost
+**Source:** Tibetan Kangyur (Degé) › Toh 350 · folio `p112` · spoken by the Buddha
+**Tibetan title:** གསེར་མདོག་གི་སྔོན་གྱི་སྦྱོར་བ་ཞེས་བྱ་བ།
+སྔོན་གྱི་དགེ་དང་མི་དགེ་བྱས་པ་ཆུད་མི་ཟ།
+མཁས་པ་དག་ལ་བརྟེན་པ་ཆུད་ནི་མི་ཟ་སྟེ།
+འཕགས་པའི་སྐྱེ་བོས་ལེགས་པར་བཤད་པ་ཆུད་མི་ཟ།
+བྱས་པ་གཟོ་ལ་བྱས་པ་རྣམས་ཀྱང་ཆུད་མི་ཟ།
+
+**English** (own draft from the Tibetan)
+Good and bad deeds done in the past are not lost;
+Reliance on the wise is never wasted;
+The fine words of the noble are not lost;
+And what is done for the grateful is never wasted.
+Kanakavarṇapūrvayoga
