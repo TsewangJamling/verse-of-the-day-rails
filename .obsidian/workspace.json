@@ -15,7 +15,10 @@
               "state": {
                 "file": "3-TRANSFORMATIONS/Vajrayana/Sutra Short Names.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Sutra Short Names"
@@ -38,8 +41,7 @@
               "title": "Week 2027-01 (Jan 2027)"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -226,8 +228,9 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "5dafc6569368393b",
+  "active": "77b374d9b61bfc28",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Mahayana/Week 2027-01 (Jan 2027).md",
     "1-SOURCES/Translations/en-toh100-84000.md",
     "3-TRANSFORMATIONS/Mahayana/Week 51 (Dec 2026).md",
     "3-TRANSFORMATIONS/Mahayana/Week 52 (Dec 2026).md",
@@ -241,7 +244,6 @@
     "3-TRANSFORMATIONS/Vajrayana/Week 2026-51 (Dec 2026).md",
     "3-TRANSFORMATIONS/Vajrayana/Week 2026-50 (Dec 2026).md",
     "3-TRANSFORMATIONS/Vajrayana/Week 2026-49 (Dec 2026).md",
-    "3-TRANSFORMATIONS/Mahayana/Week 2027-01 (Jan 2027).md",
     "3-TRANSFORMATIONS/Mahayana/Week 2026-52 (Dec 2026).md",
     "3-TRANSFORMATIONS/Mahayana/Week 2026-51 (Dec 2026).md",
     "3-TRANSFORMATIONS/Mahayana/Week 2026-50 (Dec 2026).md",
