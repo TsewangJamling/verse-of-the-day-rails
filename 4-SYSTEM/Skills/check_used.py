@@ -39,7 +39,7 @@ def readable(trad, body):
 entries = {}
 for trad in ('Theravada', 'Mahayana', 'Vajrayana'):
     rows = []
-    for f in sorted(glob.glob(T + trad + '/Week *.md')):
+    for f in sorted(glob.glob(T + trad + '/Week ????-?? *.md')):
         wk = os.path.basename(f)[:-3]; t = open(f, encoding='utf-8').read()
         for m in re.finditer(r'^## Day (\d+) · ([^\n]+)\n(.*?)(?=^## Day |\Z)', t, re.M | re.S):
             head = m.group(2); body = m.group(3); parts = head.split(' · ')

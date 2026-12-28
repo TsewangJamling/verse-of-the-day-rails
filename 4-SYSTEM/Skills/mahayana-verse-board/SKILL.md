@@ -23,7 +23,7 @@ Chinese Mahayana sutras come first and must appear regularly: Diamond Sutra, Lot
 ## Routine
 1. Propose: run `python3 -I scan_zh.py <vault> <outdir>` from this skill's folder (writes `zh_pool.json`: 4-clause verses and sentences; the pool is regenerated each time, never stored; check the speaker from each `lead` line), screen by the criteria, show the best 8 to 10 in `Candidates.md` under **To decide**, each with Chinese source and an own English draft. Put rejected finds in `Units/skip.txt`.
 2. The person marks each: `> Approved`, `> On hold`, `> Rejected`.
-3. On update: move approved ones up, write the modern Traditional rewrite, English, Simplified and Vietnamese (each at most 350 characters), and build the Week note (Wednesday to Tuesday; first set 4 to 8 Dec 2026 = `Week 49 (Dec 2026).md`) with dates. After a week is built, prepare the next week's candidates automatically. Then remove every verse that now has a date in a Week note from `Candidates.md`, so a used verse never stays in the list.
+3. On update: move approved ones up, write the modern Traditional rewrite, English, Simplified and Vietnamese (each at most 350 characters), and build the Week note (Wednesday to Tuesday; first set 4 to 8 Dec 2026 = `Week 2026-49 (Dec 2026).md`) with dates. After a week is built, prepare the next week's candidates automatically. Then remove every verse that now has a date in a Week note from `Candidates.md`, so a used verse never stays in the list.
 4. Same date rules as Theravada: same theme not within 4 days, different themes in a week.
 5. Only the used list `3-TRANSFORMATIONS/used.md` decides what is used (Mahayana: none before 4 Dec).
 
@@ -38,7 +38,7 @@ The Sanskrit-name and short-name scheme is for Vajrayana only. Mahayana follows 
 - Scope note: the Āgama files hold prose only (their verses are not in the CBETA import), so Āgama candidates are single self-contained Buddha sentences. Lotus gāthās spoken by the Buddha (`爾時世尊欲重宣此義，而說偈言`) are good sources; check the lead-in so the speaker is the Buddha, not Mañjuśrī, Śāriputra or others.
 
 ## Week names
-Weeks are named `Week <number> (<Mon> <YYYY>)`: Week 49 (Dec 2026) = 4 to 8 Dec 2026, then Week 50 (Dec 2026), and so on. A week spanning two months takes the month with more of its days; across two years, the year with more of its days, and the number restarts at 1.
+Weeks are named `Week <YYYY>-<NN> (<Mon> <YYYY>)`: Week 2026-49 (Dec 2026) = 4 to 8 Dec 2026, then Week 2026-50 (Dec 2026), and so on. A week spanning two months takes the month with more of its days; across two years, the year with more of its days, and the number restarts at 1. File names put the year before a two-digit week number so they sort by date: `Week 2026-52 (Dec 2026)`, then `Week 2027-01 (Jan 2027)` (Tenzin, 28 Dec 2026).
 - English names never start with "Chinese" (write `Dharmapada T210`, not `Chinese Dharmapada`). The Taishō number and the spelling (Dharmapada, not Dhammapada) already tell it apart from the Pali Dhammapada.
 
 - Capitals: every line of the English and Vietnamese verse starts with a capital letter, also in the middle of a sentence (for example `Those who are never content` / `Are dissatisfied even in a heavenly palace.`), in candidates and Week notes alike. No double quotation marks in English text.

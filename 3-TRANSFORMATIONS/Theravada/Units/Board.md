@@ -8,7 +8,7 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 
 ## Calendar
 
-### Week 49 (Dec 2026) · 4 Dec 2026 to 8 Dec 2026
+### Week 2026-49 (Dec 2026) · 4 Dec 2026 to 8 Dec 2026
 
 - Fri 4 Dec 2026 · Day 1 · Dīgha Nikāya 31:4 · Speech
 - Sat 5 Dec 2026 · Day 2 · Itivuttaka 26:4 · Generosity
@@ -16,7 +16,7 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 - Mon 7 Dec 2026 · Day 4 · Udāna 6.2:10 · Effort
 - Tue 8 Dec 2026 · Day 5 · Udāna 2.7:6 · Heedfulness
 
-### Week 50 (Dec 2026) · 9 Dec 2026 to 15 Dec 2026
+### Week 2026-50 (Dec 2026) · 9 Dec 2026 to 15 Dec 2026
 
 - Wed 9 Dec 2026 · Day 6 · Aṅguttara Nikāya 5.31:9 · The World
 - Thu 10 Dec 2026 · Day 7 · Itivuttaka 2:3 · Anger & Forbearance
@@ -26,7 +26,7 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 - Mon 14 Dec 2026 · Day 11 · Aṅguttara Nikāya 4.19:4 · Fools & Ignorance
 - Tue 15 Dec 2026 · Day 12 · Udāna 2.3:4 · Happiness & Peace
 
-### Week 51 (Dec 2026) · 16 Dec 2026 to 22 Dec 2026
+### Week 2026-51 (Dec 2026) · 16 Dec 2026 to 22 Dec 2026
 
 - Wed 16 Dec 2026 · Day 13 · Saṁyutta Nikāya 7.8:5 · Wisdom
 - Thu 17 Dec 2026 · Day 14 · Majjhima Nikāya 92:17 · Dhamma & Teachers
@@ -36,7 +36,7 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 - Mon 21 Dec 2026 · Day 18 · Saṁyutta Nikāya 3.11:9 · Self-mastery
 - Tue 22 Dec 2026 · Day 19 · Dhammapada 396 · True Worth
 
-### Week 52 (Dec 2026) · 23 Dec 2026 to 29 Dec 2026
+### Week 2026-52 (Dec 2026) · 23 Dec 2026 to 29 Dec 2026
 
 - Wed 23 Dec 2026 · Day 20 · Majjhima Nikāya 49:27 · Anger & Forbearance
 - Thu 24 Dec 2026 · Day 21 · Sutta Nipāta 1.7:30 · Karma
@@ -46,7 +46,7 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 - Mon 28 Dec 2026 · Day 25 · Dhammapada 75 · Dhamma & Teachers
 - Tue 29 Dec 2026 · Day 26 · Sutta Nipāta 5.14:7 · Meditation
 
-### Week 1 (Jan 2027) · 30 Dec 2026 to 5 Jan 2027
+### Week 2027-01 (Jan 2027) · 30 Dec 2026 to 5 Jan 2027
 
 - Wed 30 Dec 2026 · Day 27 · Sutta Nipāta 1.4:7 · Speech
 - Thu 31 Dec 2026 · Day 28 · Udāna 3.10:9 · Happiness & Peace
@@ -58,10 +58,10 @@ Kept by the script, do not edit. Work in Candidates.md and the Week notes.
 
 ## Open days
 
-- Week 52 (Dec 2026): full
-- Week 1 (Jan 2027): full
-- Week 2 (Jan 2027): 6 Jan, 7 Jan, 8 Jan, 9 Jan, 10 Jan, 11 Jan, 12 Jan
-- Week 3 (Jan 2027): 13 Jan, 14 Jan, 15 Jan, 16 Jan, 17 Jan, 18 Jan, 19 Jan
+- Week 2026-52 (Dec 2026): full
+- Week 2027-01 (Jan 2027): full
+- Week 2027-02 (Jan 2027): 6 Jan, 7 Jan, 8 Jan, 9 Jan, 10 Jan, 11 Jan, 12 Jan
+- Week 2027-03 (Jan 2027): 13 Jan, 14 Jan, 15 Jan, 16 Jan, 17 Jan, 18 Jan, 19 Jan
 
 ## Approved, waiting for a week (2)
 

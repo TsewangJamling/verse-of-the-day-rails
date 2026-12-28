@@ -81,8 +81,8 @@ def wlabel(k):
     n, py = FIRST_WEEK_NO, _maj(1)[0]
     for i in range(2, k + 1):
         y = _maj(i)[0]; n = 1 if y != py else n + 1; py = y
-    y, m = _maj(k); return f"Week {n} ({calendar.month_abbr[m]} {y})"
-_WK = re.compile(r"Week \d+ \([A-Z][a-z]{2} \d{4}\)\.md$")
+    y, m = _maj(k); return f"Week {y}-{n:02d} ({calendar.month_abbr[m]} {y})"
+_WK = re.compile(r"Week \d{4}-\d{2} \([A-Z][a-z]{2} \d{4}\)\.md$")
 def dlong(d): x = day_date(d); return f"{x.strftime('%a')} {x.day} {x.strftime('%b %Y')}"
 def display(uid):
     m = re.match(r"([a-z]+)(.*)", uid); return f"{NAMES.get(m.group(1), m.group(1))} {m.group(2)}"

@@ -30,7 +30,7 @@ The scanner marks a stanza as Buddha-spoken when the lead-in names བཅོམ�
 1. Propose (with the 84000 check in Translation rules, item 0, for every candidate): run `python3 -I scan_bo.py <vault> <outdir>` from this skill's folder (it finds 4-line stanzas, keeps the Buddha-spoken ones, drops verses listed in `3-TRANSFORMATIONS/used.md` and the Vajrayana Week files, and writes `bo_buddha.json`; the pool is regenerated each time, never stored), then screen by the criteria: it must stand alone, with no reference back to earlier text, show the best 7 to 10 in `Candidates.md`.
 2. The person marks each: `> Approved`, `> On hold`, `> Rejected`.
 3. **Short-name step (every time):** when Tenzin has approved enough verses for a week, first send him the list of sūtras that have no short Tibetan name yet (full Tibetan title from the colophon, Toh number, Sanskrit title). Wait for his short names, add them to the table below, and only then write the translations and build the week card. Accept `> Approve` as well as `> Approved`.
-4. On update: move approved ones up, write the translations (each at most 350 characters), build the Week note (Wednesday to Tuesday; first set 4 to 8 Dec 2026 = `Week 49 (Dec 2026).md`) with dates. Prepare the next week's candidates automatically. Then remove every verse that now has a date in a Week note from `Candidates.md`, so a used verse never stays in the list.
+4. On update: move approved ones up, write the translations (each at most 350 characters), build the Week note (Wednesday to Tuesday; first set 4 to 8 Dec 2026 = `Week 2026-49 (Dec 2026).md`) with dates. Prepare the next week's candidates automatically. Then remove every verse that now has a date in a Week note from `Candidates.md`, so a used verse never stays in the list.
 5. Date rules as Theravada: same theme not within 4 days, different themes in a week.
 
 ## Source names (Vajrayana only; modelled on Udanavarga-rails)
@@ -107,7 +107,7 @@ Master list with full colophon titles and full Sanskrit: `3-TRANSFORMATIONS/Vajr
 - Punctuation: in `Candidates.md` keep the Tibetan exactly as in the source. Only after Tenzin approves a verse, in the Week card, a ཚིགས་བཅད། stanza (equal-length lines) gets a double shad `།།` at the end of every line, with one exception for lines ending in ག, ཀ or ཤ (see the shad rule at the end of this file). Do not do this for ཚིགས་ལྷུག verses.
 
 ## Week names
-Weeks are named `Week <number> (<Mon> <YYYY>)`: Week 49 (Dec 2026) = 4 to 8 Dec 2026, then Week 50 (Dec 2026), and so on. A week spanning two months takes the month with more of its days; across two years, the year with more of its days, and the number restarts at 1.
+Weeks are named `Week <YYYY>-<NN> (<Mon> <YYYY>)`: Week 2026-49 (Dec 2026) = 4 to 8 Dec 2026, then Week 2026-50 (Dec 2026), and so on. A week spanning two months takes the month with more of its days; across two years, the year with more of its days, and the number restarts at 1. File names put the year before a two-digit week number so they sort by date: `Week 2026-52 (Dec 2026)`, then `Week 2027-01 (Jan 2027)` (Tenzin, 28 Dec 2026).
 
 - Capitals: every line of the English verse starts with a capital letter, also in the middle of a sentence (for example `Those who are never content` / `Are dissatisfied even in a heavenly palace.`), in candidates and Week notes alike. No double quotation marks in English text.
 - No `~` sign anywhere: the source name is simply the last line of each verse block, with no prefix.

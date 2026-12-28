@@ -11,7 +11,7 @@ One Pali verse a day, taken from every Pali text in `1-SOURCES/Text/Pali Source 
 
 ## Where things are
 - `3-TRANSFORMATIONS/Theravada/Candidates.md`: the one file Tenzin works in. Section **Approved** (ready for a week) and **To decide**.
-- `3-TRANSFORMATIONS/Theravada/Week N (Mon YYYY).md`, e.g. `Week 49 (Dec 2026).md` = 4 to 8 Dec 2026: built by the script, with dates; later weeks run Wednesday to Tuesday.
+- `3-TRANSFORMATIONS/Theravada/Week YYYY-NN (Mon YYYY).md`, e.g. `Week 2026-49 (Dec 2026).md` = 4 to 8 Dec 2026: built by the script, with dates; later weeks run Wednesday to Tuesday.
 - `3-TRANSFORMATIONS/Theravada/Units/`: `pool.json` (every verse found by the scanner), `used.txt` (verses already used, never propose), `Board.md` (calendar, kept by the script), `Rejected.md`.
 - `3-TRANSFORMATIONS/Theravada/Rejected/Rejected.md`: rejected verses. `3-TRANSFORMATIONS/Theravada/On Hold/Held.md`: held verses with their date.
 - `3-TRANSFORMATIONS/used.md`: the human-readable used list for all three traditions.
@@ -55,7 +55,7 @@ Mahayana (Chinese source) and Vajrayana (Tibetan source) get their own skills on
 In every Week note the source name (e.g. `Dīgha Nikāya 31:4`, in each language's script) is the LAST line of each verse block, for the Pali and every translation, never above the verse.
 
 ## Week names
-Weeks are named `Week <number> (<Mon> <YYYY>)`. 4 to 8 Dec 2026 is Week 49 (Dec 2026), the next is Week 50 (Dec 2026), and so on. A week that spans two months takes the month with more of its days; across two years, the year with more of its days, and the number restarts at 1. The script does this (`wlabel`).
+Weeks are named `Week <YYYY>-<NN> (<Mon> <YYYY>)`. 4 to 8 Dec 2026 is Week 2026-49 (Dec 2026), the next is Week 2026-50 (Dec 2026), and so on. A week that spans two months takes the month with more of its days; across two years, the year with more of its days, and the number restarts at 1. The script does this (`wlabel`). File names put the year before a two-digit week number so they sort by date: `Week 2026-52 (Dec 2026)`, then `Week 2027-01 (Jan 2027)` (Tenzin, 28 Dec 2026).
 
 ## Shared rules (all three traditions)
 - Every line of the English (and Vietnamese) verse starts with a capital letter; no double quotation marks in English.

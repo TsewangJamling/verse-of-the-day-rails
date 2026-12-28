@@ -4,6 +4,9 @@ Record of every change to the three verse-board skills (`theravada-verse-board`,
 
 ## 28 Dec 2026
 
+**All three traditions**
+- Week files renamed to `Week <YYYY>-<NN> (<Mon> <YYYY>).md` so they sort by date (`build_board.py`, `check_used.py`, the three skills and `design.md` updated).
+
 **Vajrayana**
 - Added 10 short sūtra names chosen by Tenzin (Toh 100, 159, 180, 196, 214, 245, 263, 276, 310, 334) to `Sutra Short Names.md` and the table in the skill. Full Sanskrit titles still to be confirmed.
 - Chinese titles: Toh 196 changed to 《文殊師利巡行經》 (T470) and Toh 334 to 《出家緣經》 (T791); Tenzin accepted Claude's wording where no Chinese title was found.

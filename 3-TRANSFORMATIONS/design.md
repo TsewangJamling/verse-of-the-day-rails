@@ -45,7 +45,7 @@ sources: [chat]
 - 0-INBOX and 2-RAILS: left empty.
 
 ## Naming and layout rules (all three traditions)
-- Week files: `Week <number> (<Mon> <YYYY>).md`; 4 to 8 Dec 2026 = Week 49 (Dec 2026), then 50, 51 and so on. Month or year with the majority of the week's days; the number restarts at 1 in a new year.
+- Week files: `Week <YYYY>-<NN> (<Mon> <YYYY>).md`; 4 to 8 Dec 2026 = Week 2026-49 (Dec 2026), then 50, 51 and so on. Month or year with the majority of the week's days; the number restarts at 1 in a new year. File names put the year before a two-digit week number so they sort by date: `Week 2026-52 (Dec 2026)`, then `Week 2027-01 (Jan 2027)` (Tenzin, 28 Dec 2026).
 - The source name is the last line of every verse block (source verse and each translation). Theravada: e.g. `Dīgha Nikāya 31:4`. Mahayana: e.g. `Dharmapada (T210)`, never "Chinese Dharmapada". Vajrayana: short Tibetan name after the Tibetan verse, Sanskrit equivalent in the translations, with the table of approved names in its skill.
 - Every line of English (and Vietnamese) starts with a capital letter.
 - Tibetan: double shad `།།` on every line only in the Week card and only for ཚིགས་བཅད། stanzas; candidates keep the source punctuation. Verses of 4 to 6 lines; the Tibetan and every translation at most 350 characters.
