@@ -4,24 +4,6 @@ Best candidates for the coming weeks. Claude proposes; only you approve. Under *
 
 # Approved (ready for a week)
 
-## Toh 334 The Sūtra of Nandika · Protecting Life
-**Source:** Tibetan Kangyur (Degé) › Toh 334 · folio `p542` · spoken by the Buddha
-**Tibetan title:** འཕགས་པ་དགའ་བ་ཅན་གྱི་མདོ།
->Approved
-སྟོན་པས་གཞན་ཡང་འདི་སྐད་བཀའ་སྩལ་ཏོ།
-སྲོག་གཅོད་རྡེག་དང་འཆིང་བ་རྣམ་སྤངས་ཏེ།
-སེམས་ཅན་དག་ལ་ཕན་ཞིང་སྙིང་བརྩེ་བ།
-བདག་གི་ཚེ་སྐྱབས་དགའ་བ་ཇི་ལྟ་བར།།
-
-**English** (own draft from the Tibetan)
-Be kind and caring to all living beings;
-Give up killing, beating and binding.
-As you guard your own beloved life,
-Guard the lives of others too.
-Nandika sūtra
-
-_Check (28 Dec 2026): not used in a week yet. The Tibetan above begins with a narrative line and is missing the fourth line of the stanza. The Degé stanza is: སྲོག་གཅོད་རྡེག་དང་འཆིང་བ་རྣམ་སྤངས་ཏེ། སེམས་ཅན་དག་ལ་ཕན་ཞིང་སྙིང་བརྩེ་བ། བདག་གི་ཚེ་སྐྱབས་དགའ་བ་ཇི་ལྟ་བར། དེ་བཞིན་གཞན་རྣམས་ཀྱི་ནི་སྲོག་ཀྱང་བསྲུང་། Please confirm this correction._
-
 ## Toh 196 The Dwelling Place of Mañjuśrī · Mere Convention
 **Source:** Tibetan Kangyur (Degé) › Toh 196 · folio `p542` · spoken by the Buddha
 > Approved
@@ -93,6 +75,23 @@ Samyakcaryāvṛttagaganavarṇavinayakṣānti sūtra
 _Check: Sanskrit read from the colophon; the name is very long, so please choose a short name when you approve it._
 
 # To decide
+
+## Candidate · Toh 334 The Sūtra of Nandika · Protecting Life
+**Source:** Tibetan Kangyur (Degé) › Toh 334 · folio `p542` · spoken by the Buddha
+**Tibetan title:** འཕགས་པ་དགའ་བ་ཅན་གྱི་མདོ།
+སྲོག་གཅོད་རྡེག་དང་འཆིང་བ་རྣམ་སྤངས་ཏེ།
+སེམས་ཅན་དག་ལ་ཕན་ཞིང་སྙིང་བརྩེ་བ།
+བདག་གི་ཚེ་སྐྱབས་དགའ་བ་ཇི་ལྟ་བར།
+དེ་བཞིན་གཞན་རྣམས་ཀྱི་ནི་སྲོག་ཀྱང་བསྲུང་།
+
+**English** (own draft from the Tibetan)
+Be kind and caring to all living beings;
+Give up killing, beating and binding.
+As you guard your own beloved life,
+Guard the lives of others too.
+Nandika sūtra
+
+_Check: Tibetan corrected on 28 Dec 2026 to the full four lines from the Degé text. It needs your approval again._
 
 ## Candidate · Toh 54 The Exposition on the Universal Gateway · Illusory Form
 **Source:** Tibetan Kangyur (Degé) › Toh 54 · folio `p374` · spoken by the Buddha

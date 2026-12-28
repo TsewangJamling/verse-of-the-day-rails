@@ -86,16 +86,16 @@ Master list with full colophon titles and full Sanskrit: `3-TRANSFORMATIONS/Vajr
 | 145 | དཀོན་མཆོག་ཏ་ལ་ལའི་གཟུངས། | Ratnolkādhāraṇī | 《寶炬陀羅尼經》 (flagged, own wording) |
 | 151 | སྤོབས་པའི་བློ་གྲོས་ཀྱིས་ཞུས་པའི་མདོ། | Pratibhānamatiparipṛcchā sūtra | 《辯慧所問經》 (flagged, own wording) |
 | 257 | ཉི་མའི་སྙིང་པོའི་མདོ། | Sūryagarbha sūtra | 《日藏經》 (flagged, own wording) |
-| 100 | སངས་རྒྱས་ཐམས་ཅད་ཀྱི་ཡུལ་ལ་འཇུག་པའི་ཡེ་ཤེས་སྣང་བའི་རྒྱན་གྱི་མདོ། | Sarvabuddhaviṣayāvatārajñānālokālaṃkāra sūtra | 《度一切諸佛境界智嚴經》 (to confirm) |
-| 159 | ཚངས་པས་བྱིན་གྱིས་ཞུས་པའི་མདོ། | Brahmadattaparipṛcchā sūtra | 《梵施所問經》 (flagged, own wording) |
-| 180 | ཆོས་ཐམས་ཅད་འབྱུང་བ་མེད་པར་བསྟན་པའི་མདོ། | Sarvadharmāpravṛttinirdeśa sūtra | 《諸法無行經》 (to confirm) |
-| 196 | འཇམ་དཔལ་གནས་པའི་མདོ། | Mañjuśrīvihāra sūtra | 《文殊住處經》 (flagged, own wording) |
-| 214 | རྒྱལ་པོ་ལ་གདམས་པའི་མདོ། | Rājadeśa sūtra | 《教授國王經》 (flagged, own wording) |
-| 245 | ཆོས་ཀྱི་ཕུང་པོའི་མདོ། | Dharmaskandha sūtra | 《法蘊經》 (flagged, own wording) |
-| 263 | ཡང་དག་པར་སྤྱོད་པའི་ཚུལ་ནམ་མཁའི་མདོག་གིས་འདུལ་བའི་བཟོད་པའི་མདོ། | Samyakcaryāvṛttagaganavarṇavinayakṣānti sūtra | 《虛空色調伏忍經》 (flagged, own wording) |
-| 276 | སངས་རྒྱས་མི་སྤང་བའི་མདོ། | Buddhākṣepana sūtra | 《不捨佛經》 (flagged, own wording) |
-| 310 | མི་རྟག་པ་ཉིད་ཀྱི་མདོ། | Anityatā sūtra | 《無常經》 (flagged, to confirm) |
-| 334 | དགའ་བ་ཅན་གྱི་མདོ། | Nandika sūtra | 《難提迦經》 (flagged, own wording) |
+| 100 | སངས་རྒྱས་ཐམས་ཅད་ཀྱི་ཡུལ་ལ་འཇུག་པའི་ཡེ་ཤེས་སྣང་བའི་རྒྱན་གྱི་མདོ། | Sarvabuddhaviṣayāvatārajñānālokālaṃkāra sūtra | 《度一切諸佛境界智嚴經》 |
+| 159 | ཚངས་པས་བྱིན་གྱིས་ཞུས་པའི་མདོ། | Brahmadattaparipṛcchā sūtra | 《梵施所問經》 (own wording) |
+| 180 | ཆོས་ཐམས་ཅད་འབྱུང་བ་མེད་པར་བསྟན་པའི་མདོ། | Sarvadharmāpravṛttinirdeśa sūtra | 《諸法無行經》 |
+| 196 | འཇམ་དཔལ་གནས་པའི་མདོ། | Mañjuśrīvihāra sūtra | 《文殊師利巡行經》 |
+| 214 | རྒྱལ་པོ་ལ་གདམས་པའི་མདོ། | Rājadeśa sūtra | 《教授國王經》 (own wording) |
+| 245 | ཆོས་ཀྱི་ཕུང་པོའི་མདོ། | Dharmaskandha sūtra | 《法蘊經》 (own wording) |
+| 263 | ཡང་དག་པར་སྤྱོད་པའི་ཚུལ་ནམ་མཁའི་མདོག་གིས་འདུལ་བའི་བཟོད་པའི་མདོ། | Samyakcaryāvṛttagaganavarṇavinayakṣānti sūtra | 《虛空色調伏忍經》 (own wording) |
+| 276 | སངས་རྒྱས་མི་སྤང་བའི་མདོ། | Buddhākṣepana sūtra | 《不捨佛經》 (own wording) |
+| 310 | མི་རྟག་པ་ཉིད་ཀྱི་མདོ། | Anityatā sūtra | 《無常經》 |
+| 334 | དགའ་བ་ཅན་གྱི་མདོ། | Nandika sūtra | 《出家緣經》 |
 
 ## Translation rules (from Udanavarga-rails, `tibetan-verse-translation`)
 0. **84000 check (every verse, every time, before any English is written; Tenzin, 15 Dec 2026).** Open `1-SOURCES/Translations/en-toh<N>-84000.md` for the Toh. It is reference only: read it, never copy or adapt it. Use it once, to (a) find the verse and its context (who speaks, to whom, in what episode), (b) understand the meaning, including its notes (edition variants, tentative renderings), (c) see how a Western translator reads the Tibetan, and (d) take the **English title** for the Week-card heading from it (the title without "The Noble Great Vehicle Sūtra" / "The Noble Mahāyāna Sūtra"; never invent a title). Then write our own English from the Tibetan, in our own words. If the Degé Tibetan and 84000 differ (a variant reading in its notes), follow the Degé, keep our English true to it, and tell Tenzin in chat. If no 84000 file exists, say so in the candidate so the verse gets a closer check. Do this at the candidate stage and again before building the Week card; the check is part of the routine, not optional.

@@ -6,6 +6,8 @@ Record of every change to the three verse-board skills (`theravada-verse-board`,
 
 **Vajrayana**
 - Added 10 short sūtra names chosen by Tenzin (Toh 100, 159, 180, 196, 214, 245, 263, 276, 310, 334) to `Sutra Short Names.md` and the table in the skill. Full Sanskrit titles still to be confirmed.
+- Chinese titles: Toh 196 changed to 《文殊師利巡行經》 (T470) and Toh 334 to 《出家緣經》 (T791); Tenzin accepted Claude's wording where no Chinese title was found.
+- Toh 334: Tibetan corrected to the full stanza and moved back to To decide for re-approval.
 
 ## 21 Dec 2026
 
